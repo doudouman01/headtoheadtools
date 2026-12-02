@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ArticleSchema from "@/components/ArticleSchema";
 
 export const metadata: Metadata = {
   title: "Toast vs Square for Restaurants (2026): Which POS Is Right for You?",
@@ -13,6 +14,13 @@ export const metadata: Metadata = {
 export default function ToastVsSquarePage() {
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
+      <ArticleSchema
+        title="Toast vs Square for Restaurants (2026): Which POS Is Right for You?"
+        description="An honest, side-by-side comparison of Toast and Square POS for restaurants. We break down pricing, features, hardware, and which is best for your restaurant type."
+        url="https://headtoheadtools.com/restaurants/toast-vs-square"
+        datePublished="2026-12-01"
+        dateModified="2026-12-01"
+      />
       {/* Breadcrumb */}
       <nav className="pt-6 pb-2 text-sm text-gray-400">
         <Link href="/" className="hover:text-blue-600">Home</Link>

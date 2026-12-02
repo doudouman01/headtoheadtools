@@ -10,6 +10,16 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://headtoheadtools.com/salons" },
 };
 
+const articles = [
+  {
+    slug: "vagaro-vs-fresha",
+    title: "Vagaro vs Fresha (2026): Best Booking Software for Salons",
+    excerpt:
+      "The two most popular salon booking platforms compared on pricing, features, payment processing, and which is best for your salon.",
+    type: "comparison" as const,
+  },
+];
+
 export default function SalonsPage() {
-  return <SectorHub sector={sector} articles={[]} />;
+  return <SectorHub sector={sector} articles={articles} />;
 }
