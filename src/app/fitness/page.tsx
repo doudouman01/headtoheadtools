@@ -1,0 +1,24 @@
+import type { Metadata } from "next";
+import { getSector } from "@/lib/sectors";
+import SectorHub from "@/components/SectorHub";
+
+const sector = getSector("fitness")!;
+
+export const metadata: Metadata = {
+  title: `Best Software for ${sector.name} — Membership & Class Booking`,
+  description: sector.description,
+  alternates: { canonical: "https://headtoheadtools.com/fitness" },
+};
+
+const articles = [
+  {
+    slug: "mindbody-vs-gymdesk",
+    title: "Mindbody vs Gymdesk (2026): Best Software for Fitness Studios & Gyms",
+    excerpt: "Two popular gym management platforms compared on membership tools, class booking, pricing, and which fits your fitness business.",
+    type: "comparison" as const,
+  },
+];
+
+export default function FitnessPage() {
+  return <SectorHub sector={sector} articles={articles} />;
+}
