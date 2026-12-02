@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
+import ArticleExtras from "@/components/ArticleExtras";
+import CtaButton from "@/components/CtaButton";
 
 export const metadata: Metadata = {
   title: "Klaviyo vs Omnisend (2026): Best Email Marketing for E-Commerce",
@@ -84,6 +86,11 @@ export default function KlaviyoVsOmnisend() {
         <h2 className="text-xl font-bold mb-3">Our Verdict</h2>
         <p className="text-gray-300 leading-relaxed"><strong className="text-white">Klaviyo</strong> is the best email platform for e-commerce if you can afford it and will actually use the advanced features. <strong className="text-white">Omnisend</strong> delivers 80% of Klaviyo&apos;s value at 60% of the cost — and the included SMS and push notifications make it the better all-around deal for most stores. Start with Omnisend, upgrade to Klaviyo when your revenue justifies it.</p>
       </section>
+      <section className="my-10 flex flex-wrap gap-4 justify-center">
+        <CtaButton label="Try Klaviyo Free" href="https://www.klaviyo.com" color="indigo" />
+        <CtaButton label="Try Omnisend Free" href="https://www.omnisend.com" color="green" />
+      </section>
+      <ArticleExtras url="https://headtoheadtools.com/ecommerce/klaviyo-vs-omnisend" title="Klaviyo vs Omnisend" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
   );

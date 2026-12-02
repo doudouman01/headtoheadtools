@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
+import ArticleExtras from "@/components/ArticleExtras";
+import CtaButton from "@/components/CtaButton";
 
 export const metadata: Metadata = {
   title: "Dentrix vs Open Dental (2026): Best Dental Practice Management Software",
@@ -84,6 +86,11 @@ export default function DentrixVsOpenDental() {
         <h2 className="text-xl font-bold mb-3">Our Verdict</h2>
         <p className="text-gray-300 leading-relaxed"><strong className="text-white">Dentrix</strong> remains the safe, established choice for traditional solo practices. <strong className="text-white">Open Dental</strong> is the smarter pick for practices prioritizing cost control, flexibility, and scalability. The dental industry is shifting toward Open Dental — it&apos;s the fastest-growing practice management system for a reason.</p>
       </section>
+      <section className="my-10 flex flex-wrap gap-4 justify-center">
+        <CtaButton label="Explore Dentrix" href="https://www.dentrix.com" color="cyan" />
+        <CtaButton label="Try Open Dental" href="https://www.opendental.com" color="green" />
+      </section>
+      <ArticleExtras url="https://headtoheadtools.com/dentists/dentrix-vs-open-dental" title="Dentrix vs Open Dental" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
   );

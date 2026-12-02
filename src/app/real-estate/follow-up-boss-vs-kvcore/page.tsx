@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
+import ArticleExtras from "@/components/ArticleExtras";
 
 export const metadata: Metadata = {
   title: "Follow Up Boss vs kvCORE (2026): Best CRM for Real Estate Agents",
@@ -144,6 +145,7 @@ export default function FUBvsKvcore() {
         </div>
       </section>
 
+      <ArticleExtras url="https://headtoheadtools.com/real-estate/follow-up-boss-vs-kvcore" title="Follow Up Boss vs kvCORE" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
           <strong>Disclosure:</strong> This article may contain affiliate links.{" "}

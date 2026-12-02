@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { sectors } from "@/lib/sectors";
+import SearchBar from "./SearchBar";
+import DarkModeToggle from "./DarkModeToggle";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -37,6 +39,9 @@ export default function Header() {
               About
             </Link>
           </nav>
+          <div className="flex items-center gap-2">
+            <SearchBar />
+            <DarkModeToggle />
           <button
             className="md:hidden p-2 text-gray-600 hover:bg-gray-100 rounded-lg transition-colors"
             aria-label="Toggle menu"
@@ -52,6 +57,7 @@ export default function Header() {
               </svg>
             )}
           </button>
+          </div>
         </div>
       </div>
       {menuOpen && (

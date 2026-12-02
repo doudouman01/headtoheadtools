@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
+import ArticleExtras from "@/components/ArticleExtras";
 
 export const metadata: Metadata = {
   title: "HoneyBook vs Dubsado (2026): Best CRM for Coaches & Therapists",
@@ -168,6 +169,7 @@ export default function HoneyBookVsDubsado() {
         </div>
       </section>
 
+      <ArticleExtras url="https://headtoheadtools.com/coaches/honeybook-vs-dubsado" title="HoneyBook vs Dubsado for Coaches" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
           <strong>Disclosure:</strong> This article may contain affiliate links.{" "}

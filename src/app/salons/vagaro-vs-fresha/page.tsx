@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
+import ArticleExtras from "@/components/ArticleExtras";
 
 export const metadata: Metadata = {
   title: "Vagaro vs Fresha (2026): Best Booking Software for Salons",
@@ -173,6 +174,7 @@ export default function VagaroVsFresha() {
         </div>
       </section>
 
+      <ArticleExtras url="https://headtoheadtools.com/salons/vagaro-vs-fresha" title="Vagaro vs Fresha for Salons" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
           <strong>Disclosure:</strong> This article may contain affiliate links. If you sign up through one of our links, we may earn a commission at no extra cost to you.{" "}

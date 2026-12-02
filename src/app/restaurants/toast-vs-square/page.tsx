@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
+import ArticleExtras from "@/components/ArticleExtras";
 
 export const metadata: Metadata = {
   title: "Toast vs Square for Restaurants (2026): Which POS Is Right for You?",
@@ -202,6 +203,7 @@ export default function ToastVsSquarePage() {
       </section>
 
       {/* Disclosure */}
+      <ArticleExtras url="https://headtoheadtools.com/restaurants/toast-vs-square" title="Toast vs Square for Restaurants" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
           <strong>Disclosure:</strong> This article may contain affiliate links.

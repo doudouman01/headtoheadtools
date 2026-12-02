@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
+import ArticleExtras from "@/components/ArticleExtras";
+import CtaButton from "@/components/CtaButton";
 
 export const metadata: Metadata = {
   title: "Pic-Time vs ShootProof (2026): Best Gallery Software for Photographers",
@@ -84,6 +86,11 @@ export default function PicTimeVsShootProof() {
         <h2 className="text-xl font-bold mb-3">Our Verdict</h2>
         <p className="text-gray-300 leading-relaxed"><strong className="text-white">Pic-Time</strong> wins on gallery design and modern features — if your brand matters as much as your workflow, it&apos;s the better choice. <strong className="text-white">ShootProof</strong> wins as an all-in-one business tool — contracts, invoicing, and print sales all under one roof. Most wedding photographers are moving toward Pic-Time; most volume studios stick with ShootProof.</p>
       </section>
+      <section className="my-10 flex flex-wrap gap-4 justify-center">
+        <CtaButton label="Try Pic-Time Free" href="https://www.pic-time.com" color="amber" />
+        <CtaButton label="Try ShootProof" href="https://www.shootproof.com" color="green" />
+      </section>
+      <ArticleExtras url="https://headtoheadtools.com/photographers/pic-time-vs-shootproof" title="Pic-Time vs ShootProof" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
   );

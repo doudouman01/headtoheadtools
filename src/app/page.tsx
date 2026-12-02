@@ -1,5 +1,6 @@
 import { sectors } from "@/lib/sectors";
 import SectorCard from "@/components/SectorCard";
+import NewsletterSignup from "@/components/NewsletterSignup";
 import Link from "next/link";
 
 export default function HomePage() {
@@ -46,7 +47,7 @@ export default function HomePage() {
       <section className="bg-white border-b border-gray-100">
         <div className="max-w-4xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <div className="text-2xl font-bold text-gray-900">4</div>
+            <div className="text-2xl font-bold text-gray-900">9</div>
             <div className="text-xs text-gray-500 mt-0.5">Industries</div>
           </div>
           <div>
@@ -126,22 +127,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CTA */}
+      {/* Newsletter */}
       <section className="py-20 px-4">
-        <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-            Ready to Find Your Perfect Tool?
-          </h2>
-          <p className="text-gray-500 mb-8 max-w-lg mx-auto">
-            Pick your industry above and start comparing — it takes 5 minutes to
-            find a tool that could save you hours every week.
-          </p>
-          <a
-            href="#industries"
-            className="inline-flex items-center justify-center px-8 py-3.5 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors shadow-lg shadow-blue-200"
-          >
-            Browse All Comparisons
-          </a>
+        <div className="max-w-2xl mx-auto">
+          <NewsletterSignup />
         </div>
       </section>
 

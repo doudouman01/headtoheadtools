@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
+import ArticleExtras from "@/components/ArticleExtras";
+import CtaButton from "@/components/CtaButton";
 
 export const metadata: Metadata = {
   title: "Mindbody vs Gymdesk (2026): Best Fitness Studio Management Software",
@@ -84,6 +86,11 @@ export default function MindbodyVsGymdesk() {
         <h2 className="text-xl font-bold mb-3">Our Verdict</h2>
         <p className="text-gray-300 leading-relaxed"><strong className="text-white">Mindbody</strong> is worth it if the marketplace brings you enough new clients to justify the price. <strong className="text-white">Gymdesk</strong> is the smarter choice for gyms and martial arts schools that get clients through word-of-mouth and don&apos;t need a discovery platform. If you&apos;re spending $300+/month on Mindbody and most clients find you through Google, the switch to Gymdesk is a no-brainer.</p>
       </section>
+      <section className="my-10 flex flex-wrap gap-4 justify-center">
+        <CtaButton label="Try Mindbody" href="https://www.mindbodyonline.com" color="orange" />
+        <CtaButton label="Try Gymdesk Free" href="https://www.gymdesk.com" color="green" />
+      </section>
+      <ArticleExtras url="https://headtoheadtools.com/fitness/mindbody-vs-gymdesk" title="Mindbody vs Gymdesk" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
   );
