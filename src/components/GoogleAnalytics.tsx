@@ -1,20 +1,20 @@
 import Script from "next/script";
 
-const GTM_ID = "GTM-MF4SC4D4";
+const GA_ID = "G-PFB29PVH85";
 
 export default function GoogleAnalytics() {
   return (
     <>
       <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${GTM_ID}`}
+        src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
         strategy="afterInteractive"
       />
-      <Script id="gtm-init" strategy="afterInteractive">
+      <Script id="ga4-init" strategy="afterInteractive">
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', '${GTM_ID}');
+          gtag('config', '${GA_ID}');
         `}
       </Script>
     </>
