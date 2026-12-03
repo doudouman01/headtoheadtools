@@ -59,6 +59,24 @@ const articles = [
     excerpt: "Deep customization vs polished simplicity — contracts, workflows, pricing, and which fits your booking style.",
     type: "comparison" as const,
   },
+  {
+    slug: "aftershoot-vs-imagen",
+    title: "Aftershoot vs Imagen (2026): Best AI Photo Editing & Culling Software",
+    excerpt: "The two AI tools reshaping photography — culling accuracy, editing quality, pricing models, and which saves you more hours.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "sprout-studio-vs-honeybook",
+    title: "Sprout Studio vs HoneyBook (2026): Best All-in-One for Photographers",
+    excerpt: "The photography-native all-in-one vs the creative business powerhouse — which platform truly replaces all your other tools?",
+    type: "comparison" as const,
+  },
+  {
+    slug: "pixellu-vs-pic-time",
+    title: "Pixellu vs Pic-Time (2026): Best Gallery & Album Design for Photographers",
+    excerpt: "Album design powerhouse vs gallery delivery specialist — design tools, client experience, and upsell revenue potential.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function PhotographersPage() {

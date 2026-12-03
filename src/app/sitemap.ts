@@ -34,6 +34,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/photographers/lightroom-vs-capture-one`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/photographers/cloudspot-vs-pic-time`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/photographers/dubsado-vs-honeybook`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/photographers/aftershoot-vs-imagen`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/photographers/sprout-studio-vs-honeybook`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/photographers/pixellu-vs-pic-time`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/fitness/mindbody-vs-gymdesk`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/ecommerce/klaviyo-vs-omnisend`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
   ];

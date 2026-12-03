@@ -142,6 +142,10 @@ export const sectors: Sector[] = [
       "Studio Ninja",
       "Lightroom",
       "Capture One",
+      "Aftershoot",
+      "Imagen",
+      "Sprout Studio",
+      "Pixellu",
     ],
   },
   {
