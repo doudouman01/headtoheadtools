@@ -132,14 +132,14 @@ export const sectors: Sector[] = [
     icon: "📸",
     color: "bg-amber-50 border-amber-200 text-amber-800",
     tools: [
-      "HoneyBook",
-      "Dubsado",
       "Pic-Time",
       "ShootProof",
       "Pixieset",
+      "SmugMug",
+      "HoneyBook",
       "Studio Ninja",
-      "Sprout Studio",
       "CloudSpot",
+      "Sprout Studio",
     ],
   },
   {
