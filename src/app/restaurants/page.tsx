@@ -18,6 +18,20 @@ const articles = [
       "Two of the most popular restaurant POS systems compared on pricing, features, hardware, and which is best for your restaurant type.",
     type: "comparison" as const,
   },
+  {
+    slug: "toast-vs-touchbistro",
+    title: "Toast vs TouchBistro (2026): Restaurant POS Showdown",
+    excerpt:
+      "Android vs iPad POS — compare pricing, hardware, features, online ordering, and AI tools to find the right fit for your restaurant.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "square-vs-clover",
+    title: "Square vs Clover for Restaurants (2026): Which POS Wins?",
+    excerpt:
+      "Square's simplicity vs Clover's customizable hardware — a detailed comparison of pricing, features, and ease of use for restaurant owners.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function RestaurantsPage() {

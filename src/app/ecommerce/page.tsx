@@ -17,6 +17,18 @@ const articles = [
     excerpt: "Two top e-commerce email platforms compared on automation, pricing, Shopify integration, and which fits your store size.",
     type: "comparison" as const,
   },
+  {
+    slug: "klaviyo-vs-mailchimp",
+    title: "Klaviyo vs Mailchimp (2026): E-commerce Email Marketing Compared",
+    excerpt: "E-commerce specialist vs all-purpose email giant — compare pricing, automation, segmentation, and Shopify integration.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "yotpo-vs-judgeme",
+    title: "Yotpo vs Judge.me (2026): Product Review Platforms Compared",
+    excerpt: "Enterprise review suite vs affordable Shopify-native reviews — compare pricing, features, SEO benefits, and UGC tools.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function EcommercePage() {

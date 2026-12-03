@@ -51,7 +51,7 @@ export default function HomePage() {
             <div className="text-xs text-gray-500 mt-0.5">Industries</div>
           </div>
           <div>
-            <div className="text-2xl font-bold text-gray-900">30+</div>
+            <div className="text-2xl font-bold text-gray-900">70+</div>
             <div className="text-xs text-gray-500 mt-0.5">Tools Compared</div>
           </div>
           <div>

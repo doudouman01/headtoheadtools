@@ -18,6 +18,20 @@ const articles = [
       "The two most popular client management platforms compared on pricing, ease of use, automations, and which fits coaches and therapists best.",
     type: "comparison" as const,
   },
+  {
+    slug: "simplepractice-vs-practice-better",
+    title: "SimplePractice vs Practice Better (2026): Which EHR Platform Wins?",
+    excerpt:
+      "Insurance-first EHR vs wellness practice platform — compare pricing, AI charting, telehealth, and group practice costs.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "paperbell-vs-coachaccountable",
+    title: "Paperbell vs CoachAccountable (2026): Coaching Platforms Compared",
+    excerpt:
+      "Package selling vs accountability tracking — compare pricing, features, and which coaching platform fits your practice.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function CoachesPage() {

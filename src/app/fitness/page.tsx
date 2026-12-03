@@ -17,6 +17,18 @@ const articles = [
     excerpt: "Two popular gym management platforms compared on membership tools, class booking, pricing, and which fits your fitness business.",
     type: "comparison" as const,
   },
+  {
+    slug: "mindbody-vs-wellnessliving",
+    title: "Mindbody vs WellnessLiving (2026): Gym & Studio Software Compared",
+    excerpt: "The industry giant vs the value challenger — compare pricing, features, app marketplace, and customer reviews for fitness businesses.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "zen-planner-vs-glofox",
+    title: "Zen Planner vs Glofox (2026): Gym Management Software Showdown",
+    excerpt: "Two gym-focused platforms compared on membership management, class scheduling, mobile apps, and pricing for fitness studios.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function FitnessPage() {

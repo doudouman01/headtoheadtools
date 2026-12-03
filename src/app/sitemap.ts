@@ -39,6 +39,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/photographers/pixellu-vs-pic-time`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/fitness/mindbody-vs-gymdesk`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/ecommerce/klaviyo-vs-omnisend`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    // New articles — December 2026
+    { url: `${base}/restaurants/toast-vs-touchbistro`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/restaurants/square-vs-clover`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/salons/booksy-vs-vagaro`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/salons/glossgenius-vs-fresha`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/coaches/simplepractice-vs-practice-better`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/coaches/paperbell-vs-coachaccountable`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/real-estate/liondesk-vs-wise-agent`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/real-estate/chime-vs-sierra-interactive`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/freelancers/bonsai-vs-honeybook`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/freelancers/quickbooks-vs-xero`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/dentists/carestack-vs-curve-dental`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/dentists/eaglesoft-vs-dentrix`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/fitness/mindbody-vs-wellnessliving`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/fitness/zen-planner-vs-glofox`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/ecommerce/klaviyo-vs-mailchimp`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/ecommerce/yotpo-vs-judgeme`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
   ];
 
   return [...staticPages, ...sectorPages, ...articles];

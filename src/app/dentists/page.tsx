@@ -17,6 +17,18 @@ const articles = [
     excerpt: "The two most used dental software platforms compared on features, pricing, cloud vs server, and which fits your practice.",
     type: "comparison" as const,
   },
+  {
+    slug: "carestack-vs-curve-dental",
+    title: "CareStack vs Curve Dental (2026): Cloud Dental Software Compared",
+    excerpt: "Two cloud-native dental practice management systems compared on pricing, features, multi-location support, and ease of use.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "eaglesoft-vs-dentrix",
+    title: "Eaglesoft vs Dentrix (2026): Traditional Dental Software Showdown",
+    excerpt: "The two legacy dental software giants compared — features, imaging, pricing, and which fits solo vs multi-location practices.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function DentistsPage() {
