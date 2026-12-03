@@ -41,6 +41,24 @@ const articles = [
     excerpt: "Unlimited storage with portfolio site vs focused proofing with business tools — which platform earns you more?",
     type: "comparison" as const,
   },
+  {
+    slug: "lightroom-vs-capture-one",
+    title: "Lightroom vs Capture One (2026): Best Photo Editing Software",
+    excerpt: "The industry standard vs the professional powerhouse — RAW processing, color science, tethering, pricing, and total cost of ownership.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "cloudspot-vs-pic-time",
+    title: "CloudSpot vs Pic-Time (2026): Best Gallery Platform for Photographers",
+    excerpt: "All-in-one CRM gallery vs design-first gallery — client management, presentation, and which makes your life easier.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "dubsado-vs-honeybook",
+    title: "Dubsado vs HoneyBook (2026): Best CRM for Photographers",
+    excerpt: "Deep customization vs polished simplicity — contracts, workflows, pricing, and which fits your booking style.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function PhotographersPage() {
