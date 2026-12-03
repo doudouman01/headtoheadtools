@@ -5,18 +5,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://headtoheadtools.com";
   const now = new Date().toISOString();
 
-  const staticPages = [
-    { url: base, lastModified: now, changeFrequency: "weekly" as const, priority: 1 },
-    { url: `${base}/about`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.5 },
-    { url: `${base}/disclosure`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.3 },
+  const staticPages: MetadataRoute.Sitemap = [
+    { url: base, lastModified: now, changeFrequency: "weekly", priority: 1 },
+    { url: `${base}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${base}/disclosure`, lastModified: now, changeFrequency: "yearly", priority: 0.3 },
   ];
 
-  const sectorPages = sectors.map((sector) => ({
+  const sectorPages: MetadataRoute.Sitemap = sectors.map((sector) => ({
     url: `${base}/${sector.slug}`,
     lastModified: now,
-    changeFrequency: "weekly" as const,
+    changeFrequency: "weekly",
     priority: 0.9,
   }));
 
-  return [...staticPages, ...sectorPages];
+  // All comparison articles
+  const articles: MetadataRoute.Sitemap = [
+    { url: `${base}/restaurants/toast-vs-square`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/salons/vagaro-vs-fresha`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/coaches/honeybook-vs-dubsado`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/real-estate/follow-up-boss-vs-kvcore`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/freelancers/freshbooks-vs-wave`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/dentists/dentrix-vs-open-dental`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/photographers/pic-time-vs-shootproof`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/fitness/mindbody-vs-gymdesk`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/ecommerce/klaviyo-vs-omnisend`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+  ];
+
+  return [...staticPages, ...sectorPages, ...articles];
 }
