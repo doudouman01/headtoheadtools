@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Sector } from "@/lib/sectors";
 
 interface Article {
@@ -14,6 +15,17 @@ const typeLabels: Record<Article["type"], string> = {
   alternatives: "🔄 Alternatives",
   pricing: "💰 Pricing",
 };
+
+function findArticlesForTool(tool: string, articles: Article[]): Article[] {
+  const toolLower = tool.toLowerCase().replace(/[^a-z0-9]/g, "");
+  return articles.filter((a) => {
+    const slugParts = a.slug.toLowerCase().replace(/[^a-z0-9-]/g, "").split("-vs-");
+    return slugParts.some((part) => {
+      const partClean = part.replace(/-/g, "");
+      return partClean.includes(toolLower) || toolLower.includes(partClean);
+    });
+  });
+}
 
 export default function SectorHub({
   sector,
@@ -43,15 +55,30 @@ export default function SectorHub({
           Tools We Compare
         </h2>
         <div className="flex flex-wrap gap-2">
-          {sector.tools.map((tool) => (
-            <span
-              key={tool}
-              className="px-3 py-1.5 bg-gray-100 text-gray-700 rounded-full text-sm font-medium"
-            >
-              {tool}
-            </span>
-          ))}
+          {sector.tools.map((tool) => {
+            const matched = findArticlesForTool(tool, articles);
+            if (matched.length > 0) {
+              return (
+                <Link
+                  key={tool}
+                  href={`/${sector.slug}/${matched[0].slug}`}
+                  className="px-3 py-1.5 bg-blue-50 text-blue-700 rounded-full text-sm font-medium hover:bg-blue-100 transition-colors cursor-pointer"
+                >
+                  {tool}
+                </Link>
+              );
+            }
+            return (
+              <span
+                key={tool}
+                className="px-3 py-1.5 bg-gray-100 text-gray-400 rounded-full text-sm font-medium"
+              >
+                {tool}
+              </span>
+            );
+          })}
         </div>
+        <p className="text-xs text-gray-400 mt-3">Click a tool to read its comparison article. Gray tools are coming soon.</p>
       </section>
 
       {/* Articles */}
@@ -62,7 +89,7 @@ export default function SectorHub({
         {articles.length > 0 ? (
           <div className="grid gap-4">
             {articles.map((article) => (
-              <a
+              <Link
                 key={article.slug}
                 href={`/${sector.slug}/${article.slug}`}
                 className="block p-5 border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-sm transition-all"
@@ -74,7 +101,7 @@ export default function SectorHub({
                   {article.title}
                 </h3>
                 <p className="text-sm text-gray-500 mt-1">{article.excerpt}</p>
-              </a>
+              </Link>
             ))}
           </div>
         ) : (
