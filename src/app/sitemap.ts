@@ -27,6 +27,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/freelancers/freshbooks-vs-wave`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/dentists/dentrix-vs-open-dental`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/photographers/pic-time-vs-shootproof`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/photographers/pixieset-vs-pic-time`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/photographers/honeybook-vs-studio-ninja`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/photographers/shootproof-vs-pixieset`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/photographers/smugmug-vs-shootproof`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/fitness/mindbody-vs-gymdesk`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/ecommerce/klaviyo-vs-omnisend`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
   ];
