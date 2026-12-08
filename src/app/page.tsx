@@ -47,11 +47,11 @@ export default function HomePage() {
       <section className="bg-white border-b border-gray-100">
         <div className="max-w-4xl mx-auto px-4 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <div className="text-2xl font-bold text-gray-900">9</div>
+            <div className="text-2xl font-bold text-gray-900">21</div>
             <div className="text-xs text-gray-500 mt-0.5">Industries</div>
           </div>
           <div>
-            <div className="text-2xl font-bold text-gray-900">70+</div>
+            <div className="text-2xl font-bold text-gray-900">150+</div>
             <div className="text-xs text-gray-500 mt-0.5">Tools Compared</div>
           </div>
           <div>

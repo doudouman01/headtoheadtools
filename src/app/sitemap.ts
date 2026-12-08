@@ -56,6 +56,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/fitness/zen-planner-vs-glofox`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/ecommerce/klaviyo-vs-mailchimp`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/ecommerce/yotpo-vs-judgeme`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    // New sectors — December 2026 expansion
+    { url: `${base}/email-marketing/activecampaign-vs-mailchimp`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/project-management/asana-vs-monday`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/accounting/quickbooks-vs-xero`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/online-courses/teachable-vs-thinkific`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/crm/hubspot-vs-pipedrive`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/legal/clio-vs-practicepanther`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/field-service/housecall-pro-vs-jobber`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/property-management/buildium-vs-appfolio`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/website-builders/webflow-vs-squarespace`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/helpdesk/zendesk-vs-freshdesk`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/hr-payroll/gusto-vs-adp`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/ai-seo-tools/semrush-vs-ahrefs`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
   ];
 
   return [...staticPages, ...sectorPages, ...articles];
