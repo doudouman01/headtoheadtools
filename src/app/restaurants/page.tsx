@@ -7,7 +7,7 @@ const sector = getSector("restaurants")!;
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — POS, Ordering & Management`,
   description: sector.description,
-  alternates: { canonical: "https://headtoheadtools.com/restaurants" },
+  alternates: { canonical: "https://www.headtoheadtools.com/restaurants" },
 };
 
 const articles = [

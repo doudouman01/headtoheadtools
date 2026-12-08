@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     "Klaviyo vs Mailchimp for e-commerce — a detailed comparison of pricing, features, automation, and which email marketing platform grows your online store faster.",
   alternates: {
-    canonical: "https://headtoheadtools.com/ecommerce/klaviyo-vs-mailchimp",
+    canonical: "https://www.headtoheadtools.com/ecommerce/klaviyo-vs-mailchimp",
   },
 };
 
@@ -19,7 +19,7 @@ export default function KlaviyoVsMailchimpPage() {
       <ArticleSchema
         title="Klaviyo vs Mailchimp (2026): E-commerce Email Marketing Compared"
         description="Klaviyo vs Mailchimp for e-commerce — a detailed comparison of pricing, features, automation, and which platform grows your store faster."
-        url="https://headtoheadtools.com/ecommerce/klaviyo-vs-mailchimp"
+        url="https://www.headtoheadtools.com/ecommerce/klaviyo-vs-mailchimp"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -205,7 +205,7 @@ export default function KlaviyoVsMailchimpPage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/ecommerce/klaviyo-vs-mailchimp" title="Klaviyo vs Mailchimp (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/ecommerce/klaviyo-vs-mailchimp" title="Klaviyo vs Mailchimp (2026)" />
 
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">
         <strong>Affiliate Disclosure:</strong> Some links in this article may be affiliate links. If you sign up through our links, we may earn a commission at no extra cost to you. We only recommend tools we genuinely believe in. See our{" "}

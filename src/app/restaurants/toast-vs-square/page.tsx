@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "An honest, side-by-side comparison of Toast and Square POS for restaurants. We break down pricing, features, hardware, and which is best for your restaurant type.",
   alternates: {
-    canonical: "https://headtoheadtools.com/restaurants/toast-vs-square",
+    canonical: "https://www.headtoheadtools.com/restaurants/toast-vs-square",
   },
 };
 
@@ -18,7 +18,7 @@ export default function ToastVsSquarePage() {
       <ArticleSchema
         title="Toast vs Square for Restaurants (2026): Which POS Is Right for You?"
         description="An honest, side-by-side comparison of Toast and Square POS for restaurants. We break down pricing, features, hardware, and which is best for your restaurant type."
-        url="https://headtoheadtools.com/restaurants/toast-vs-square"
+        url="https://www.headtoheadtools.com/restaurants/toast-vs-square"
         datePublished="2026-12-01"
         dateModified="2026-12-01"
       />
@@ -203,7 +203,7 @@ export default function ToastVsSquarePage() {
       </section>
 
       {/* Disclosure */}
-      <ArticleExtras url="https://headtoheadtools.com/restaurants/toast-vs-square" title="Toast vs Square for Restaurants" />
+      <ArticleExtras url="https://www.headtoheadtools.com/restaurants/toast-vs-square" title="Toast vs Square for Restaurants" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
           <strong>Disclosure:</strong> This article may contain affiliate links.

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Square vs Clover — a detailed comparison of pricing, features, hardware, and ease of use for restaurant owners. Find out which POS fits your business best.",
   alternates: {
-    canonical: "https://headtoheadtools.com/restaurants/square-vs-clover",
+    canonical: "https://www.headtoheadtools.com/restaurants/square-vs-clover",
   },
 };
 
@@ -18,7 +18,7 @@ export default function SquareVsCloverPage() {
       <ArticleSchema
         title="Square vs Clover for Restaurants (2026): Which POS Wins?"
         description="Square vs Clover — a detailed comparison of pricing, features, hardware, and ease of use for restaurant owners."
-        url="https://headtoheadtools.com/restaurants/square-vs-clover"
+        url="https://www.headtoheadtools.com/restaurants/square-vs-clover"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -184,7 +184,7 @@ export default function SquareVsCloverPage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/restaurants/square-vs-clover" title="Square vs Clover for Restaurants (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/restaurants/square-vs-clover" title="Square vs Clover for Restaurants (2026)" />
 
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">
         <strong>Affiliate Disclosure:</strong> Some links in this article may be affiliate links. If you sign up through our links, we may earn a commission at no extra cost to you. We only recommend tools we genuinely believe in. See our{" "}

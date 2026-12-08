@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     "An honest, side-by-side comparison of Toast and TouchBistro POS systems. We compare pricing, hardware, features, and which is best for your restaurant type.",
   alternates: {
-    canonical: "https://headtoheadtools.com/restaurants/toast-vs-touchbistro",
+    canonical: "https://www.headtoheadtools.com/restaurants/toast-vs-touchbistro",
   },
 };
 
@@ -19,7 +19,7 @@ export default function ToastVsTouchBistroPage() {
       <ArticleSchema
         title="Toast vs TouchBistro (2026): Restaurant POS Showdown"
         description="An honest, side-by-side comparison of Toast and TouchBistro POS systems. We compare pricing, hardware, features, and which is best for your restaurant type."
-        url="https://headtoheadtools.com/restaurants/toast-vs-touchbistro"
+        url="https://www.headtoheadtools.com/restaurants/toast-vs-touchbistro"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -205,7 +205,7 @@ export default function ToastVsTouchBistroPage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/restaurants/toast-vs-touchbistro" title="Toast vs TouchBistro (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/restaurants/toast-vs-touchbistro" title="Toast vs TouchBistro (2026)" />
 
       {/* Disclosure */}
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">

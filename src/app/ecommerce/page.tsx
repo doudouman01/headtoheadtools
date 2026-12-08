@@ -7,7 +7,7 @@ const sector = getSector("ecommerce")!;
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — Email Marketing & Conversion`,
   description: sector.description,
-  alternates: { canonical: "https://headtoheadtools.com/ecommerce" },
+  alternates: { canonical: "https://www.headtoheadtools.com/ecommerce" },
 };
 
 const articles = [

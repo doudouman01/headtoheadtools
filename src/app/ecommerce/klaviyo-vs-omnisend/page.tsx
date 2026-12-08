@@ -7,13 +7,13 @@ import CtaButton from "@/components/CtaButton";
 export const metadata: Metadata = {
   title: "Klaviyo vs Omnisend (2026): Best Email Marketing for E-Commerce",
   description: "Klaviyo vs Omnisend compared for e-commerce stores. Email automation, SMS, pricing, and which platform grows your online store faster.",
-  alternates: { canonical: "https://headtoheadtools.com/ecommerce/klaviyo-vs-omnisend" },
+  alternates: { canonical: "https://www.headtoheadtools.com/ecommerce/klaviyo-vs-omnisend" },
 };
 
 export default function KlaviyoVsOmnisend() {
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
-      <ArticleSchema title="Klaviyo vs Omnisend (2026): Best Email Marketing for E-Commerce" description="Klaviyo vs Omnisend compared for e-commerce stores." url="https://headtoheadtools.com/ecommerce/klaviyo-vs-omnisend" datePublished="2026-12-02" dateModified="2026-12-02" />
+      <ArticleSchema title="Klaviyo vs Omnisend (2026): Best Email Marketing for E-Commerce" description="Klaviyo vs Omnisend compared for e-commerce stores." url="https://www.headtoheadtools.com/ecommerce/klaviyo-vs-omnisend" datePublished="2026-12-02" dateModified="2026-12-02" />
       <nav className="pt-6 pb-2 text-sm text-gray-400"><Link href="/" className="hover:text-blue-600">Home</Link><span className="mx-2">/</span><Link href="/ecommerce" className="hover:text-blue-600">E-Commerce</Link><span className="mx-2">/</span><span className="text-gray-600">Klaviyo vs Omnisend</span></nav>
       <header className="py-8 border-b border-gray-100">
         <span className="inline-block text-xs font-semibold text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full mb-4">⚔️ Head-to-Head Comparison</span>
@@ -90,7 +90,7 @@ export default function KlaviyoVsOmnisend() {
         <CtaButton label="Try Klaviyo Free" href="https://www.klaviyo.com" color="indigo" />
         <CtaButton label="Try Omnisend Free" href="https://www.omnisend.com" color="green" />
       </section>
-      <ArticleExtras url="https://headtoheadtools.com/ecommerce/klaviyo-vs-omnisend" title="Klaviyo vs Omnisend" />
+      <ArticleExtras url="https://www.headtoheadtools.com/ecommerce/klaviyo-vs-omnisend" title="Klaviyo vs Omnisend" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
   );

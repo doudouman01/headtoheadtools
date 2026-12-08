@@ -7,7 +7,7 @@ const sector = getSector("coaches")!;
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — CRM & Practice Management`,
   description: sector.description,
-  alternates: { canonical: "https://headtoheadtools.com/coaches" },
+  alternates: { canonical: "https://www.headtoheadtools.com/coaches" },
 };
 
 const articles = [

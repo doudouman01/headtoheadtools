@@ -7,13 +7,13 @@ import CtaButton from "@/components/CtaButton";
 export const metadata: Metadata = {
   title: "Sprout Studio vs HoneyBook (2026): Best All-in-One for Photographers",
   description: "Sprout Studio vs HoneyBook compared for photographers. CRM, galleries, booking, pricing, and which all-in-one platform runs your photo business better.",
-  alternates: { canonical: "https://headtoheadtools.com/photographers/sprout-studio-vs-honeybook" },
+  alternates: { canonical: "https://www.headtoheadtools.com/photographers/sprout-studio-vs-honeybook" },
 };
 
 export default function SproutStudioVsHoneyBook() {
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
-      <ArticleSchema title="Sprout Studio vs HoneyBook (2026): Best All-in-One for Photographers" description="Sprout Studio vs HoneyBook compared." url="https://headtoheadtools.com/photographers/sprout-studio-vs-honeybook" datePublished="2026-12-02" dateModified="2026-12-02" />
+      <ArticleSchema title="Sprout Studio vs HoneyBook (2026): Best All-in-One for Photographers" description="Sprout Studio vs HoneyBook compared." url="https://www.headtoheadtools.com/photographers/sprout-studio-vs-honeybook" datePublished="2026-12-02" dateModified="2026-12-02" />
       <nav className="pt-6 pb-2 text-sm text-gray-400"><Link href="/" className="hover:text-blue-600">Home</Link><span className="mx-2">/</span><Link href="/photographers" className="hover:text-blue-600">Photographers</Link><span className="mx-2">/</span><span className="text-gray-600">Sprout Studio vs HoneyBook</span></nav>
       <header className="py-8 border-b border-gray-100">
         <span className="inline-block text-xs font-semibold text-amber-600 bg-amber-50 px-3 py-1 rounded-full mb-4">⚔️ Head-to-Head Comparison</span>
@@ -91,7 +91,7 @@ export default function SproutStudioVsHoneyBook() {
         <CtaButton label="Try Sprout Studio" href="https://sproutstudio.com" color="green" />
         <CtaButton label="Try HoneyBook Free" href="https://www.honeybook.com" color="amber" />
       </section>
-      <ArticleExtras url="https://headtoheadtools.com/photographers/sprout-studio-vs-honeybook" title="Sprout Studio vs HoneyBook" />
+      <ArticleExtras url="https://www.headtoheadtools.com/photographers/sprout-studio-vs-honeybook" title="Sprout Studio vs HoneyBook" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
   );

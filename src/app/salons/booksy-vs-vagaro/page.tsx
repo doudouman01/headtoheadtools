@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     "An honest, side-by-side comparison of Booksy and Vagaro for salons and spas. We break down pricing, booking features, marketing tools, and which platform fits your business.",
   alternates: {
-    canonical: "https://headtoheadtools.com/salons/booksy-vs-vagaro",
+    canonical: "https://www.headtoheadtools.com/salons/booksy-vs-vagaro",
   },
 };
 
@@ -19,7 +19,7 @@ export default function BooksyVsVagaroPage() {
       <ArticleSchema
         title="Booksy vs Vagaro (2026): Salon Booking Software Compared"
         description="An honest, side-by-side comparison of Booksy and Vagaro for salons and spas. We break down pricing, booking features, marketing tools, and which platform fits your business."
-        url="https://headtoheadtools.com/salons/booksy-vs-vagaro"
+        url="https://www.headtoheadtools.com/salons/booksy-vs-vagaro"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -208,7 +208,7 @@ export default function BooksyVsVagaroPage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/salons/booksy-vs-vagaro" title="Booksy vs Vagaro (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/salons/booksy-vs-vagaro" title="Booksy vs Vagaro (2026)" />
 
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">
         <strong>Affiliate Disclosure:</strong> Some links in this article may be affiliate links. If you sign up through our links, we may earn a commission at no extra cost to you. We only recommend tools we genuinely believe in. See our{" "}

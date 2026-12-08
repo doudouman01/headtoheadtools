@@ -7,13 +7,13 @@ import CtaButton from "@/components/CtaButton";
 export const metadata: Metadata = {
   title: "ShootProof vs Pixieset (2026): Best Online Gallery for Photographers",
   description: "ShootProof vs Pixieset compared for photographers. Client galleries, print sales, pricing, storage, and which platform helps you sell more prints.",
-  alternates: { canonical: "https://headtoheadtools.com/photographers/shootproof-vs-pixieset" },
+  alternates: { canonical: "https://www.headtoheadtools.com/photographers/shootproof-vs-pixieset" },
 };
 
 export default function ShootProofVsPixieset() {
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
-      <ArticleSchema title="ShootProof vs Pixieset (2026): Best Online Gallery for Photographers" description="ShootProof vs Pixieset compared." url="https://headtoheadtools.com/photographers/shootproof-vs-pixieset" datePublished="2026-12-02" dateModified="2026-12-02" />
+      <ArticleSchema title="ShootProof vs Pixieset (2026): Best Online Gallery for Photographers" description="ShootProof vs Pixieset compared." url="https://www.headtoheadtools.com/photographers/shootproof-vs-pixieset" datePublished="2026-12-02" dateModified="2026-12-02" />
       <nav className="pt-6 pb-2 text-sm text-gray-400"><Link href="/" className="hover:text-blue-600">Home</Link><span className="mx-2">/</span><Link href="/photographers" className="hover:text-blue-600">Photographers</Link><span className="mx-2">/</span><span className="text-gray-600">ShootProof vs Pixieset</span></nav>
       <header className="py-8 border-b border-gray-100">
         <span className="inline-block text-xs font-semibold text-amber-600 bg-amber-50 px-3 py-1 rounded-full mb-4">⚔️ Head-to-Head Comparison</span>
@@ -90,7 +90,7 @@ export default function ShootProofVsPixieset() {
         <CtaButton label="Try ShootProof" href="https://www.shootproof.com" color="amber" />
         <CtaButton label="Try Pixieset Free" href="https://pixieset.com" color="green" />
       </section>
-      <ArticleExtras url="https://headtoheadtools.com/photographers/shootproof-vs-pixieset" title="ShootProof vs Pixieset for Photographers" />
+      <ArticleExtras url="https://www.headtoheadtools.com/photographers/shootproof-vs-pixieset" title="ShootProof vs Pixieset for Photographers" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
   );

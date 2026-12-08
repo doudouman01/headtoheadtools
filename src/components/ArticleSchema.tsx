@@ -22,7 +22,7 @@ export default function ArticleSchema({
     publisher: {
       "@type": "Organization",
       name: "HeadToHeadTools",
-      url: "https://headtoheadtools.com",
+      url: "https://www.headtoheadtools.com",
     },
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
   };

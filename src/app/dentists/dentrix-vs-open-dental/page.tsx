@@ -7,13 +7,13 @@ import CtaButton from "@/components/CtaButton";
 export const metadata: Metadata = {
   title: "Dentrix vs Open Dental (2026): Best Dental Practice Management Software",
   description: "Dentrix vs Open Dental compared for dental practices. Features, pricing, ease of use, and which is best for your clinic.",
-  alternates: { canonical: "https://headtoheadtools.com/dentists/dentrix-vs-open-dental" },
+  alternates: { canonical: "https://www.headtoheadtools.com/dentists/dentrix-vs-open-dental" },
 };
 
 export default function DentrixVsOpenDental() {
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
-      <ArticleSchema title="Dentrix vs Open Dental (2026): Best Dental Practice Management Software" description="Dentrix vs Open Dental compared for dental practices." url="https://headtoheadtools.com/dentists/dentrix-vs-open-dental" datePublished="2026-12-02" dateModified="2026-12-02" />
+      <ArticleSchema title="Dentrix vs Open Dental (2026): Best Dental Practice Management Software" description="Dentrix vs Open Dental compared for dental practices." url="https://www.headtoheadtools.com/dentists/dentrix-vs-open-dental" datePublished="2026-12-02" dateModified="2026-12-02" />
       <nav className="pt-6 pb-2 text-sm text-gray-400"><Link href="/" className="hover:text-blue-600">Home</Link><span className="mx-2">/</span><Link href="/dentists" className="hover:text-blue-600">Dentists</Link><span className="mx-2">/</span><span className="text-gray-600">Dentrix vs Open Dental</span></nav>
       <header className="py-8 border-b border-gray-100">
         <span className="inline-block text-xs font-semibold text-cyan-600 bg-cyan-50 px-3 py-1 rounded-full mb-4">⚔️ Head-to-Head Comparison</span>
@@ -90,7 +90,7 @@ export default function DentrixVsOpenDental() {
         <CtaButton label="Explore Dentrix" href="https://www.dentrix.com" color="cyan" />
         <CtaButton label="Try Open Dental" href="https://www.opendental.com" color="green" />
       </section>
-      <ArticleExtras url="https://headtoheadtools.com/dentists/dentrix-vs-open-dental" title="Dentrix vs Open Dental" />
+      <ArticleExtras url="https://www.headtoheadtools.com/dentists/dentrix-vs-open-dental" title="Dentrix vs Open Dental" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
   );

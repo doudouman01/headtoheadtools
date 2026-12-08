@@ -6,7 +6,7 @@ import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://headtoheadtools.com"),
+  metadataBase: new URL("https://www.headtoheadtools.com"),
   title: {
     default: "HeadToHeadTools — Honest SaaS Comparisons for Every Industry",
     template: "%s | HeadToHeadTools",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://headtoheadtools.com",
+    url: "https://www.headtoheadtools.com",
     siteName: "HeadToHeadTools",
     title: "HeadToHeadTools — Honest SaaS Comparisons for Every Industry",
     description:
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
       "Side-by-side SaaS comparisons built for real professionals.",
   },
   robots: { index: true, follow: true },
-  alternates: { canonical: "https://headtoheadtools.com" },
+  alternates: { canonical: "https://www.headtoheadtools.com" },
   icons: { icon: "/favicon.svg" },
 };
 

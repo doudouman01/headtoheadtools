@@ -7,7 +7,7 @@ const sector = getSector("dentists")!;
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — Practice Management & Scheduling`,
   description: sector.description,
-  alternates: { canonical: "https://headtoheadtools.com/dentists" },
+  alternates: { canonical: "https://www.headtoheadtools.com/dentists" },
 };
 
 const articles = [

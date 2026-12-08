@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "Paperbell vs CoachAccountable — a detailed comparison for coaches. We compare pricing, scheduling, packaging, client management, and which platform fits your coaching business.",
   alternates: {
     canonical:
-      "https://headtoheadtools.com/coaches/paperbell-vs-coachaccountable",
+      "https://www.headtoheadtools.com/coaches/paperbell-vs-coachaccountable",
   },
 };
 
@@ -20,7 +20,7 @@ export default function PaperbellVsCoachAccountablePage() {
       <ArticleSchema
         title="Paperbell vs CoachAccountable (2026): Which Coaching Platform Is Right for You?"
         description="Paperbell vs CoachAccountable — a detailed comparison for coaches on pricing, scheduling, packaging, and client management."
-        url="https://headtoheadtools.com/coaches/paperbell-vs-coachaccountable"
+        url="https://www.headtoheadtools.com/coaches/paperbell-vs-coachaccountable"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -435,7 +435,7 @@ export default function PaperbellVsCoachAccountablePage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/coaches/paperbell-vs-coachaccountable" title="Paperbell vs CoachAccountable (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/coaches/paperbell-vs-coachaccountable" title="Paperbell vs CoachAccountable (2026)" />
 
       {/* Disclosure */}
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">

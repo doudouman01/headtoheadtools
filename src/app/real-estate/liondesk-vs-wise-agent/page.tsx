@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "An honest, side-by-side comparison of LionDesk and Wise Agent CRMs for real estate agents. We break down pricing, features, automation, and which fits your business.",
   alternates: {
-    canonical: "https://headtoheadtools.com/real-estate/liondesk-vs-wise-agent",
+    canonical: "https://www.headtoheadtools.com/real-estate/liondesk-vs-wise-agent",
   },
 };
 
@@ -18,7 +18,7 @@ export default function LionDeskVsWiseAgentPage() {
       <ArticleSchema
         title="LionDesk vs Wise Agent (2026): Real Estate CRM Comparison"
         description="An honest, side-by-side comparison of LionDesk and Wise Agent CRMs for real estate agents. We break down pricing, features, automation, and which fits your business."
-        url="https://headtoheadtools.com/real-estate/liondesk-vs-wise-agent"
+        url="https://www.headtoheadtools.com/real-estate/liondesk-vs-wise-agent"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -204,7 +204,7 @@ export default function LionDeskVsWiseAgentPage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/real-estate/liondesk-vs-wise-agent" title="LionDesk vs Wise Agent (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/real-estate/liondesk-vs-wise-agent" title="LionDesk vs Wise Agent (2026)" />
 
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">
         <strong>Affiliate Disclosure:</strong> Some links in this article may be affiliate links. If you sign up through our links, we may earn a commission at no extra cost to you. We only recommend tools we genuinely believe in. See our{" "}

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Follow Up Boss vs kvCORE compared for real estate agents and teams. Lead management, automation, pricing, and which CRM fits your business model.",
   alternates: {
-    canonical: "https://headtoheadtools.com/real-estate/follow-up-boss-vs-kvcore",
+    canonical: "https://www.headtoheadtools.com/real-estate/follow-up-boss-vs-kvcore",
   },
 };
 
@@ -18,7 +18,7 @@ export default function FUBvsKvcore() {
       <ArticleSchema
         title="Follow Up Boss vs kvCORE (2026): Best CRM for Real Estate Agents"
         description="Follow Up Boss vs kvCORE compared for real estate agents and teams."
-        url="https://headtoheadtools.com/real-estate/follow-up-boss-vs-kvcore"
+        url="https://www.headtoheadtools.com/real-estate/follow-up-boss-vs-kvcore"
         datePublished="2026-12-01"
         dateModified="2026-12-01"
       />
@@ -145,7 +145,7 @@ export default function FUBvsKvcore() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/real-estate/follow-up-boss-vs-kvcore" title="Follow Up Boss vs kvCORE" />
+      <ArticleExtras url="https://www.headtoheadtools.com/real-estate/follow-up-boss-vs-kvcore" title="Follow Up Boss vs kvCORE" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
           <strong>Disclosure:</strong> This article may contain affiliate links.{" "}

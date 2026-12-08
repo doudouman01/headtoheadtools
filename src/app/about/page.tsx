@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "About Us",
   description:
     "Learn about HeadToHeadTools — who we are and why we build honest SaaS comparisons for professionals.",
-  alternates: { canonical: "https://headtoheadtools.com/about" },
+  alternates: { canonical: "https://www.headtoheadtools.com/about" },
 };
 
 export default function AboutPage() {

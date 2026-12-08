@@ -7,7 +7,7 @@ const sector = getSector("real-estate")!;
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — CRM, Lead Gen & AI Tools`,
   description: sector.description,
-  alternates: { canonical: "https://headtoheadtools.com/real-estate" },
+  alternates: { canonical: "https://www.headtoheadtools.com/real-estate" },
 };
 
 const articles = [

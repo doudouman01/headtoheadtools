@@ -7,7 +7,7 @@ const sector = getSector("freelancers")!;
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — Invoicing & Business Management`,
   description: sector.description,
-  alternates: { canonical: "https://headtoheadtools.com/freelancers" },
+  alternates: { canonical: "https://www.headtoheadtools.com/freelancers" },
 };
 
 const articles = [

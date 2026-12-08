@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     "Yotpo vs Judge.me — an honest comparison of e-commerce product review platforms. We break down pricing, features, integrations, and which is best for your store.",
   alternates: {
-    canonical: "https://headtoheadtools.com/ecommerce/yotpo-vs-judgeme",
+    canonical: "https://www.headtoheadtools.com/ecommerce/yotpo-vs-judgeme",
   },
 };
 
@@ -19,7 +19,7 @@ export default function YotpoVsJudgeMePage() {
       <ArticleSchema
         title="Yotpo vs Judge.me (2026): Product Review Platforms Compared"
         description="Yotpo vs Judge.me — an honest comparison of e-commerce product review platforms."
-        url="https://headtoheadtools.com/ecommerce/yotpo-vs-judgeme"
+        url="https://www.headtoheadtools.com/ecommerce/yotpo-vs-judgeme"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -205,7 +205,7 @@ export default function YotpoVsJudgeMePage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/ecommerce/yotpo-vs-judgeme" title="Yotpo vs Judge.me (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/ecommerce/yotpo-vs-judgeme" title="Yotpo vs Judge.me (2026)" />
 
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">
         <strong>Affiliate Disclosure:</strong> Some links in this article may be affiliate links. If you sign up through our links, we may earn a commission at no extra cost to you. We only recommend tools we genuinely believe in. See our{" "}

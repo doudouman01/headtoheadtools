@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/_next/"],
       },
     ],
-    sitemap: "https://headtoheadtools.com/sitemap.xml",
+    sitemap: "https://www.headtoheadtools.com/sitemap.xml",
   };
 }

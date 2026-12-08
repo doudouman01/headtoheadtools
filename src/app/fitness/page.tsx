@@ -7,7 +7,7 @@ const sector = getSector("fitness")!;
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — Membership & Class Booking`,
   description: sector.description,
-  alternates: { canonical: "https://headtoheadtools.com/fitness" },
+  alternates: { canonical: "https://www.headtoheadtools.com/fitness" },
 };
 
 const articles = [

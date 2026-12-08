@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "HoneyBook vs Dubsado compared for coaches, therapists, and wellness professionals. Pricing, workflows, client portals, and which fits your practice.",
   alternates: {
-    canonical: "https://headtoheadtools.com/coaches/honeybook-vs-dubsado",
+    canonical: "https://www.headtoheadtools.com/coaches/honeybook-vs-dubsado",
   },
 };
 
@@ -18,7 +18,7 @@ export default function HoneyBookVsDubsado() {
       <ArticleSchema
         title="HoneyBook vs Dubsado (2026): Best CRM for Coaches & Therapists"
         description="HoneyBook vs Dubsado compared for coaches, therapists, and wellness professionals."
-        url="https://headtoheadtools.com/coaches/honeybook-vs-dubsado"
+        url="https://www.headtoheadtools.com/coaches/honeybook-vs-dubsado"
         datePublished="2026-12-01"
         dateModified="2026-12-01"
       />
@@ -169,7 +169,7 @@ export default function HoneyBookVsDubsado() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/coaches/honeybook-vs-dubsado" title="HoneyBook vs Dubsado for Coaches" />
+      <ArticleExtras url="https://www.headtoheadtools.com/coaches/honeybook-vs-dubsado" title="HoneyBook vs Dubsado for Coaches" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
           <strong>Disclosure:</strong> This article may contain affiliate links.{" "}

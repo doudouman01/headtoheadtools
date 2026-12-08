@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Chime vs Sierra Interactive — a detailed comparison of two premium real estate platforms. We compare IDX websites, lead generation, CRM features, and pricing.",
   alternates: {
-    canonical: "https://headtoheadtools.com/real-estate/chime-vs-sierra-interactive",
+    canonical: "https://www.headtoheadtools.com/real-estate/chime-vs-sierra-interactive",
   },
 };
 
@@ -18,7 +18,7 @@ export default function ChimeVsSierraInteractivePage() {
       <ArticleSchema
         title="Chime vs Sierra Interactive (2026): Real Estate Platform Comparison"
         description="Chime vs Sierra Interactive — a detailed comparison of two premium real estate platforms. We compare IDX websites, lead generation, CRM features, and pricing."
-        url="https://headtoheadtools.com/real-estate/chime-vs-sierra-interactive"
+        url="https://www.headtoheadtools.com/real-estate/chime-vs-sierra-interactive"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -207,7 +207,7 @@ export default function ChimeVsSierraInteractivePage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/real-estate/chime-vs-sierra-interactive" title="Chime vs Sierra Interactive (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/real-estate/chime-vs-sierra-interactive" title="Chime vs Sierra Interactive (2026)" />
 
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">
         <strong>Affiliate Disclosure:</strong> Some links in this article may be affiliate links. If you sign up through our links, we may earn a commission at no extra cost to you. We only recommend tools we genuinely believe in. See our{" "}

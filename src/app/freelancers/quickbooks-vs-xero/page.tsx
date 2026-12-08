@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "QuickBooks vs Xero — a detailed comparison for freelancers and small businesses. We compare pricing, features, ease of use, and which accounting tool fits your needs.",
   alternates: {
-    canonical: "https://headtoheadtools.com/freelancers/quickbooks-vs-xero",
+    canonical: "https://www.headtoheadtools.com/freelancers/quickbooks-vs-xero",
   },
 };
 
@@ -18,7 +18,7 @@ export default function QuickBooksVsXeroPage() {
       <ArticleSchema
         title="QuickBooks vs Xero (2026): Accounting Software Compared"
         description="QuickBooks vs Xero — a detailed comparison for freelancers and small businesses. We compare pricing, features, ease of use, and which accounting tool fits your needs."
-        url="https://headtoheadtools.com/freelancers/quickbooks-vs-xero"
+        url="https://www.headtoheadtools.com/freelancers/quickbooks-vs-xero"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -205,7 +205,7 @@ export default function QuickBooksVsXeroPage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/freelancers/quickbooks-vs-xero" title="QuickBooks vs Xero (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/freelancers/quickbooks-vs-xero" title="QuickBooks vs Xero (2026)" />
 
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">
         <strong>Affiliate Disclosure:</strong> Some links in this article may be affiliate links. If you sign up through our links, we may earn a commission at no extra cost to you. We only recommend tools we genuinely believe in. See our{" "}

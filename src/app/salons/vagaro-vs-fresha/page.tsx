@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Vagaro vs Fresha compared for hair salons, barbershops, and spas. We break down pricing, booking features, payment processing, and which is best for your salon.",
   alternates: {
-    canonical: "https://headtoheadtools.com/salons/vagaro-vs-fresha",
+    canonical: "https://www.headtoheadtools.com/salons/vagaro-vs-fresha",
   },
 };
 
@@ -18,7 +18,7 @@ export default function VagaroVsFresha() {
       <ArticleSchema
         title="Vagaro vs Fresha (2026): Best Booking Software for Salons"
         description="Vagaro vs Fresha compared for hair salons, barbershops, and spas."
-        url="https://headtoheadtools.com/salons/vagaro-vs-fresha"
+        url="https://www.headtoheadtools.com/salons/vagaro-vs-fresha"
         datePublished="2026-12-01"
         dateModified="2026-12-01"
       />
@@ -174,7 +174,7 @@ export default function VagaroVsFresha() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/salons/vagaro-vs-fresha" title="Vagaro vs Fresha for Salons" />
+      <ArticleExtras url="https://www.headtoheadtools.com/salons/vagaro-vs-fresha" title="Vagaro vs Fresha for Salons" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
           <strong>Disclosure:</strong> This article may contain affiliate links. If you sign up through one of our links, we may earn a commission at no extra cost to you.{" "}

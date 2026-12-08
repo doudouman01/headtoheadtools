@@ -7,13 +7,13 @@ import CtaButton from "@/components/CtaButton";
 export const metadata: Metadata = {
   title: "FreshBooks vs Wave (2026): Best Accounting Software for Freelancers",
   description: "FreshBooks vs Wave compared for freelancers. Invoicing, expense tracking, pricing, tax prep — and which is best for your freelance business.",
-  alternates: { canonical: "https://headtoheadtools.com/freelancers/freshbooks-vs-wave" },
+  alternates: { canonical: "https://www.headtoheadtools.com/freelancers/freshbooks-vs-wave" },
 };
 
 export default function FreshBooksVsWave() {
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
-      <ArticleSchema title="FreshBooks vs Wave (2026): Best Accounting Software for Freelancers" description="FreshBooks vs Wave compared for freelancers." url="https://headtoheadtools.com/freelancers/freshbooks-vs-wave" datePublished="2026-12-02" dateModified="2026-12-02" />
+      <ArticleSchema title="FreshBooks vs Wave (2026): Best Accounting Software for Freelancers" description="FreshBooks vs Wave compared for freelancers." url="https://www.headtoheadtools.com/freelancers/freshbooks-vs-wave" datePublished="2026-12-02" dateModified="2026-12-02" />
       <nav className="pt-6 pb-2 text-sm text-gray-400"><Link href="/" className="hover:text-blue-600">Home</Link><span className="mx-2">/</span><Link href="/freelancers" className="hover:text-blue-600">Freelancers</Link><span className="mx-2">/</span><span className="text-gray-600">FreshBooks vs Wave</span></nav>
       <header className="py-8 border-b border-gray-100">
         <span className="inline-block text-xs font-semibold text-blue-600 bg-blue-50 px-3 py-1 rounded-full mb-4">⚔️ Head-to-Head Comparison</span>
@@ -90,7 +90,7 @@ export default function FreshBooksVsWave() {
         <CtaButton label="Try FreshBooks Free" href="https://www.freshbooks.com" color="blue" />
         <CtaButton label="Try Wave Free" href="https://www.waveapps.com" color="green" />
       </section>
-      <ArticleExtras url="https://headtoheadtools.com/freelancers/freshbooks-vs-wave" title="FreshBooks vs Wave for Freelancers" />
+      <ArticleExtras url="https://www.headtoheadtools.com/freelancers/freshbooks-vs-wave" title="FreshBooks vs Wave for Freelancers" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
   );

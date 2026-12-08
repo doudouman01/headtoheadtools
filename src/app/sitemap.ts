@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { sectors } from "@/lib/sectors";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://headtoheadtools.com";
+  const base = "https://www.headtoheadtools.com";
   const now = new Date().toISOString();
 
   const staticPages: MetadataRoute.Sitemap = [

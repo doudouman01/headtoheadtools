@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     "An honest comparison of SimplePractice and Practice Better for therapists, coaches, and wellness professionals. We break down pricing, features, telehealth, and which fits your practice.",
   alternates: {
     canonical:
-      "https://headtoheadtools.com/coaches/simplepractice-vs-practice-better",
+      "https://www.headtoheadtools.com/coaches/simplepractice-vs-practice-better",
   },
 };
 
@@ -20,7 +20,7 @@ export default function SimplePracticeVsPracticeBetterPage() {
       <ArticleSchema
         title="SimplePractice vs Practice Better (2026): Which Practice Management Platform Wins?"
         description="An honest comparison of SimplePractice and Practice Better for therapists, coaches, and wellness professionals."
-        url="https://headtoheadtools.com/coaches/simplepractice-vs-practice-better"
+        url="https://www.headtoheadtools.com/coaches/simplepractice-vs-practice-better"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -445,7 +445,7 @@ export default function SimplePracticeVsPracticeBetterPage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/coaches/simplepractice-vs-practice-better" title="SimplePractice vs Practice Better (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/coaches/simplepractice-vs-practice-better" title="SimplePractice vs Practice Better (2026)" />
 
       {/* Disclosure */}
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">

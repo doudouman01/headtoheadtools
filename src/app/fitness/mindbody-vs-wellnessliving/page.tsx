@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     "An honest comparison of Mindbody and WellnessLiving for gyms, studios, and wellness businesses. We break down pricing, features, and which platform fits your business.",
   alternates: {
-    canonical: "https://headtoheadtools.com/fitness/mindbody-vs-wellnessliving",
+    canonical: "https://www.headtoheadtools.com/fitness/mindbody-vs-wellnessliving",
   },
 };
 
@@ -19,7 +19,7 @@ export default function MindbodyVsWellnessLivingPage() {
       <ArticleSchema
         title="Mindbody vs WellnessLiving (2026): Gym & Studio Software Compared"
         description="An honest comparison of Mindbody and WellnessLiving for gyms, studios, and wellness businesses."
-        url="https://headtoheadtools.com/fitness/mindbody-vs-wellnessliving"
+        url="https://www.headtoheadtools.com/fitness/mindbody-vs-wellnessliving"
         datePublished="2026-12-03"
         dateModified="2026-12-03"
       />
@@ -205,7 +205,7 @@ export default function MindbodyVsWellnessLivingPage() {
         </div>
       </section>
 
-      <ArticleExtras url="https://headtoheadtools.com/fitness/mindbody-vs-wellnessliving" title="Mindbody vs WellnessLiving (2026)" />
+      <ArticleExtras url="https://www.headtoheadtools.com/fitness/mindbody-vs-wellnessliving" title="Mindbody vs WellnessLiving (2026)" />
 
       <div className="my-10 p-4 bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl text-xs text-gray-500 dark:text-gray-400">
         <strong>Affiliate Disclosure:</strong> Some links in this article may be affiliate links. If you sign up through our links, we may earn a commission at no extra cost to you. We only recommend tools we genuinely believe in. See our{" "}

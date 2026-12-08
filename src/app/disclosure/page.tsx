@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: "Affiliate Disclosure",
   description:
     "HeadToHeadTools affiliate disclosure — how we earn revenue and how it affects our recommendations.",
-  alternates: { canonical: "https://headtoheadtools.com/disclosure" },
+  alternates: { canonical: "https://www.headtoheadtools.com/disclosure" },
 };
 
 export default function DisclosurePage() {

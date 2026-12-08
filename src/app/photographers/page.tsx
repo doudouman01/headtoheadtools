@@ -7,7 +7,7 @@ const sector = getSector("photographers")!;
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — CRM, Galleries & Booking`,
   description: sector.description,
-  alternates: { canonical: "https://headtoheadtools.com/photographers" },
+  alternates: { canonical: "https://www.headtoheadtools.com/photographers" },
 };
 
 const articles = [
