@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Yotpo vs Judge.me (2026): Product Review Platforms Compared — Features, Pricing & Verdict",
   description:
-    "Yotpo vs Judge.me — an honest comparison of e-commerce product review platforms. We break down pricing, features, integrations, and which is best for your store.",
+    "Yotpo vs Judge.me for e-commerce: product review platforms compared on pricing and features.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/ecommerce/yotpo-vs-judgeme",
   },
@@ -18,7 +18,7 @@ export default function YotpoVsJudgeMePage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Yotpo vs Judge.me (2026): Product Review Platforms Compared"
-        description="Yotpo vs Judge.me — an honest comparison of e-commerce product review platforms."
+        description="Yotpo vs Judge.me for e-commerce: product review platforms compared on pricing and features."
         url="https://www.headtoheadtools.com/ecommerce/yotpo-vs-judgeme"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

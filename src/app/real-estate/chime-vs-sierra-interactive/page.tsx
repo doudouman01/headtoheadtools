@@ -6,7 +6,7 @@ import ArticleExtras from "@/components/ArticleExtras";
 export const metadata: Metadata = {
   title: "Chime vs Sierra Interactive (2026): Real Estate Platform Comparison — Lead Gen, IDX & CRM",
   description:
-    "Chime vs Sierra Interactive — a detailed comparison of two premium real estate platforms. We compare IDX websites, lead generation, CRM features, and pricing.",
+    "Chime vs Sierra Interactive for real estate: IDX websites, lead gen, CRM, and pricing compared.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/real-estate/chime-vs-sierra-interactive",
   },
@@ -17,7 +17,7 @@ export default function ChimeVsSierraInteractivePage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Chime vs Sierra Interactive (2026): Real Estate Platform Comparison"
-        description="Chime vs Sierra Interactive — a detailed comparison of two premium real estate platforms. We compare IDX websites, lead generation, CRM features, and pricing."
+        description="Chime vs Sierra Interactive for real estate: IDX websites, lead gen, CRM, and pricing compared."
         url="https://www.headtoheadtools.com/real-estate/chime-vs-sierra-interactive"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

@@ -6,7 +6,7 @@ import ArticleExtras from "@/components/ArticleExtras";
 export const metadata: Metadata = {
   title: "Toast vs Square for Restaurants (2026): Which POS Is Right for You?",
   description:
-    "An honest, side-by-side comparison of Toast and Square POS for restaurants. We break down pricing, features, hardware, and which is best for your restaurant type.",
+    "Toast vs Square POS for restaurants: pricing, features, hardware compared. Which fits best?",
   alternates: {
     canonical: "https://www.headtoheadtools.com/restaurants/toast-vs-square",
   },
@@ -17,7 +17,7 @@ export default function ToastVsSquarePage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Toast vs Square for Restaurants (2026): Which POS Is Right for You?"
-        description="An honest, side-by-side comparison of Toast and Square POS for restaurants. We break down pricing, features, hardware, and which is best for your restaurant type."
+        description="Toast vs Square POS for restaurants: pricing, features, hardware compared. Which fits best?"
         url="https://www.headtoheadtools.com/restaurants/toast-vs-square"
         datePublished="2026-12-01"
         dateModified="2026-12-01"

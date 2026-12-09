@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Klaviyo vs Mailchimp (2026): E-commerce Email Marketing Compared — Features, Pricing & Verdict",
   description:
-    "Klaviyo vs Mailchimp for e-commerce — a detailed comparison of pricing, features, automation, and which email marketing platform grows your online store faster.",
+    "Klaviyo vs Mailchimp for e-commerce: pricing, automation, and features compared side by side.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/ecommerce/klaviyo-vs-mailchimp",
   },
@@ -18,7 +18,7 @@ export default function KlaviyoVsMailchimpPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Klaviyo vs Mailchimp (2026): E-commerce Email Marketing Compared"
-        description="Klaviyo vs Mailchimp for e-commerce — a detailed comparison of pricing, features, automation, and which platform grows your store faster."
+        description="Klaviyo vs Mailchimp for e-commerce: pricing, automation, and features compared side by side."
         url="https://www.headtoheadtools.com/ecommerce/klaviyo-vs-mailchimp"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

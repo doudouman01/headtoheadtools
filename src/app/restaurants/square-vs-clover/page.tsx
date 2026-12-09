@@ -6,7 +6,7 @@ import ArticleExtras from "@/components/ArticleExtras";
 export const metadata: Metadata = {
   title: "Square vs Clover for Restaurants (2026): Which POS Wins?",
   description:
-    "Square vs Clover — a detailed comparison of pricing, features, hardware, and ease of use for restaurant owners. Find out which POS fits your business best.",
+    "Square vs Clover POS for restaurants: pricing, features, hardware, and ease of use compared.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/restaurants/square-vs-clover",
   },
@@ -17,7 +17,7 @@ export default function SquareVsCloverPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Square vs Clover for Restaurants (2026): Which POS Wins?"
-        description="Square vs Clover — a detailed comparison of pricing, features, hardware, and ease of use for restaurant owners."
+        description="Square vs Clover POS for restaurants: pricing, features, hardware, and ease of use compared."
         url="https://www.headtoheadtools.com/restaurants/square-vs-clover"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

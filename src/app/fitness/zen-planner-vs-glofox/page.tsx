@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Zen Planner vs Glofox (2026): Gym Management Software Compared — Features, Pricing & Verdict",
   description:
-    "An honest comparison of Zen Planner and Glofox for gym and studio management. We break down pricing, features, and which platform suits your fitness business.",
+    "Zen Planner vs Glofox for gyms and studios: pricing, features, and best fit compared.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/fitness/zen-planner-vs-glofox",
   },
@@ -18,7 +18,7 @@ export default function ZenPlannerVsGlofoxPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Zen Planner vs Glofox (2026): Gym Management Software Compared"
-        description="An honest comparison of Zen Planner and Glofox for gym and studio management."
+        description="Zen Planner vs Glofox for gyms and studios: pricing, features, and best fit compared."
         url="https://www.headtoheadtools.com/fitness/zen-planner-vs-glofox"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

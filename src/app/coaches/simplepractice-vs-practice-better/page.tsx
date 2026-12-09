@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "SimplePractice vs Practice Better (2026): Which Practice Management Platform Wins?",
   description:
-    "An honest comparison of SimplePractice and Practice Better for therapists, coaches, and wellness professionals. We break down pricing, features, telehealth, and which fits your practice.",
+    "SimplePractice vs Practice Better for therapists and coaches: pricing, features, and telehealth compared.",
   alternates: {
     canonical:
       "https://www.headtoheadtools.com/coaches/simplepractice-vs-practice-better",
@@ -19,7 +19,7 @@ export default function SimplePracticeVsPracticeBetterPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="SimplePractice vs Practice Better (2026): Which Practice Management Platform Wins?"
-        description="An honest comparison of SimplePractice and Practice Better for therapists, coaches, and wellness professionals."
+        description="SimplePractice vs Practice Better for therapists and coaches: pricing, features, and telehealth compared."
         url="https://www.headtoheadtools.com/coaches/simplepractice-vs-practice-better"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

@@ -6,7 +6,7 @@ import ArticleExtras from "@/components/ArticleExtras";
 export const metadata: Metadata = {
   title: "LionDesk vs Wise Agent (2026): Real Estate CRM Comparison — Features, Pricing & Verdict",
   description:
-    "An honest, side-by-side comparison of LionDesk and Wise Agent CRMs for real estate agents. We break down pricing, features, automation, and which fits your business.",
+    "LionDesk vs Wise Agent CRM for real estate agents: pricing, features, and automation compared.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/real-estate/liondesk-vs-wise-agent",
   },
@@ -17,7 +17,7 @@ export default function LionDeskVsWiseAgentPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="LionDesk vs Wise Agent (2026): Real Estate CRM Comparison"
-        description="An honest, side-by-side comparison of LionDesk and Wise Agent CRMs for real estate agents. We break down pricing, features, automation, and which fits your business."
+        description="LionDesk vs Wise Agent CRM for real estate agents: pricing, features, and automation compared."
         url="https://www.headtoheadtools.com/real-estate/liondesk-vs-wise-agent"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

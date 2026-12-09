@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Toast vs TouchBistro (2026): Restaurant POS Showdown — Features, Pricing & Verdict",
   description:
-    "An honest, side-by-side comparison of Toast and TouchBistro POS systems. We compare pricing, hardware, features, and which is best for your restaurant type.",
+    "Toast vs TouchBistro POS compared: pricing, hardware, features, and which fits your restaurant.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/restaurants/toast-vs-touchbistro",
   },
@@ -18,7 +18,7 @@ export default function ToastVsTouchBistroPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Toast vs TouchBistro (2026): Restaurant POS Showdown"
-        description="An honest, side-by-side comparison of Toast and TouchBistro POS systems. We compare pricing, hardware, features, and which is best for your restaurant type."
+        description="Toast vs TouchBistro POS compared: pricing, hardware, features, and which fits your restaurant."
         url="https://www.headtoheadtools.com/restaurants/toast-vs-touchbistro"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

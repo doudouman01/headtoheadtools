@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Booksy vs Vagaro (2026): Salon Booking Software Compared — Pricing, Features & Verdict",
   description:
-    "An honest, side-by-side comparison of Booksy and Vagaro for salons and spas. We break down pricing, booking features, marketing tools, and which platform fits your business.",
+    "Booksy vs Vagaro for salons: pricing, booking, marketing tools compared. Find the best platform for your business.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/salons/booksy-vs-vagaro",
   },
@@ -18,7 +18,7 @@ export default function BooksyVsVagaroPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Booksy vs Vagaro (2026): Salon Booking Software Compared"
-        description="An honest, side-by-side comparison of Booksy and Vagaro for salons and spas. We break down pricing, booking features, marketing tools, and which platform fits your business."
+        description="Booksy vs Vagaro for salons: pricing, booking, marketing tools compared. Find the best platform for your business."
         url="https://www.headtoheadtools.com/salons/booksy-vs-vagaro"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

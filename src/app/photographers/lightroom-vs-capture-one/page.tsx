@@ -6,14 +6,14 @@ import CtaButton from "@/components/CtaButton";
 
 export const metadata: Metadata = {
   title: "Lightroom vs Capture One (2026): Best Photo Editing Software",
-  description: "Lightroom vs Capture One compared for photographers. RAW processing, color grading, tethering, pricing, catalog management, and which editor fits your workflow.",
+  description: "Lightroom vs Capture One for photographers: RAW processing, color grading, pricing, and best fit.",
   alternates: { canonical: "https://www.headtoheadtools.com/photographers/lightroom-vs-capture-one" },
 };
 
 export default function LightroomVsCaptureOne() {
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
-      <ArticleSchema title="Lightroom vs Capture One (2026): Best Photo Editing Software" description="Lightroom vs Capture One compared for photographers." url="https://www.headtoheadtools.com/photographers/lightroom-vs-capture-one" datePublished="2026-12-02" dateModified="2026-12-02" />
+      <ArticleSchema title="Lightroom vs Capture One (2026): Best Photo Editing Software" description="Lightroom vs Capture One for photographers: RAW processing, color grading, pricing, and best fit." url="https://www.headtoheadtools.com/photographers/lightroom-vs-capture-one" datePublished="2026-12-02" dateModified="2026-12-02" />
       <nav className="pt-6 pb-2 text-sm text-gray-400"><Link href="/" className="hover:text-blue-600">Home</Link><span className="mx-2">/</span><Link href="/photographers" className="hover:text-blue-600">Photographers</Link><span className="mx-2">/</span><span className="text-gray-600">Lightroom vs Capture One</span></nav>
       <header className="py-8 border-b border-gray-100">
         <span className="inline-block text-xs font-semibold text-amber-600 bg-amber-50 px-3 py-1 rounded-full mb-4">⚔️ Head-to-Head Comparison</span>

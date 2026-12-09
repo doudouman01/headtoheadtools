@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Paperbell vs CoachAccountable (2026): Which Coaching Platform Is Right for You?",
   description:
-    "Paperbell vs CoachAccountable — a detailed comparison for coaches. We compare pricing, scheduling, packaging, client management, and which platform fits your coaching business.",
+    "Paperbell vs CoachAccountable for coaches: pricing, scheduling, and client management compared.",
   alternates: {
     canonical:
       "https://www.headtoheadtools.com/coaches/paperbell-vs-coachaccountable",
@@ -19,7 +19,7 @@ export default function PaperbellVsCoachAccountablePage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Paperbell vs CoachAccountable (2026): Which Coaching Platform Is Right for You?"
-        description="Paperbell vs CoachAccountable — a detailed comparison for coaches on pricing, scheduling, packaging, and client management."
+        description="Paperbell vs CoachAccountable for coaches: pricing, scheduling, and client management compared."
         url="https://www.headtoheadtools.com/coaches/paperbell-vs-coachaccountable"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

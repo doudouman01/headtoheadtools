@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Mindbody vs WellnessLiving (2026): Gym & Studio Software Compared — Features, Pricing & Verdict",
   description:
-    "An honest comparison of Mindbody and WellnessLiving for gyms, studios, and wellness businesses. We break down pricing, features, and which platform fits your business.",
+    "Mindbody vs WellnessLiving for gyms and studios: pricing, features, and best fit compared.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/fitness/mindbody-vs-wellnessliving",
   },
@@ -18,7 +18,7 @@ export default function MindbodyVsWellnessLivingPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Mindbody vs WellnessLiving (2026): Gym & Studio Software Compared"
-        description="An honest comparison of Mindbody and WellnessLiving for gyms, studios, and wellness businesses."
+        description="Mindbody vs WellnessLiving for gyms and studios: pricing, features, and best fit compared."
         url="https://www.headtoheadtools.com/fitness/mindbody-vs-wellnessliving"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

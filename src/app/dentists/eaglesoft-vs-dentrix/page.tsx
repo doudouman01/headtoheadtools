@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "Eaglesoft vs Dentrix (2026): Which Dental Software Is Right for Your Practice?",
   description:
-    "An in-depth comparison of Eaglesoft and Dentrix — the two most popular server-based dental practice management systems. We compare features, pricing, and best fit.",
+    "Eaglesoft vs Dentrix: the two leading dental practice management systems compared on features and pricing.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/dentists/eaglesoft-vs-dentrix",
   },
@@ -18,7 +18,7 @@ export default function EaglesoftVsDentrixPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Eaglesoft vs Dentrix (2026): Which Dental Software Is Right for Your Practice?"
-        description="An in-depth comparison of Eaglesoft and Dentrix — the two most popular server-based dental practice management systems."
+        description="Eaglesoft vs Dentrix: the two leading dental practice management systems compared on features and pricing."
         url="https://www.headtoheadtools.com/dentists/eaglesoft-vs-dentrix"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "GlossGenius vs Fresha (2026): Salon Software Compared — Pricing, Features & Verdict",
   description:
-    "GlossGenius vs Fresha — an in-depth comparison for salon and spa owners. We compare pricing models, booking, payments, marketing, and which platform is best for your business.",
+    "GlossGenius vs Fresha for salons: pricing, booking, payments, and marketing tools compared side by side.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/salons/glossgenius-vs-fresha",
   },
@@ -18,7 +18,7 @@ export default function GlossGeniusVsFreshaPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="GlossGenius vs Fresha (2026): Salon Software Compared"
-        description="GlossGenius vs Fresha — an in-depth comparison for salon and spa owners. We compare pricing models, booking, payments, marketing, and which platform is best for your business."
+        description="GlossGenius vs Fresha for salons: pricing, booking, payments, and marketing tools compared side by side."
         url="https://www.headtoheadtools.com/salons/glossgenius-vs-fresha"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

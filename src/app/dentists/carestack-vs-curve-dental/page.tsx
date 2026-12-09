@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "CareStack vs Curve Dental (2026): Cloud Dental Software Compared — Features, Pricing & Verdict",
   description:
-    "An honest comparison of CareStack and Curve Dental — two leading cloud-based dental practice management platforms. We break down pricing, features, and which fits your practice.",
+    "CareStack vs Curve Dental: cloud-based dental software compared on pricing, features, and best fit.",
   alternates: {
     canonical: "https://www.headtoheadtools.com/dentists/carestack-vs-curve-dental",
   },
@@ -18,7 +18,7 @@ export default function CareStackVsCurveDentalPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="CareStack vs Curve Dental (2026): Cloud Dental Software Compared"
-        description="An honest comparison of CareStack and Curve Dental — two leading cloud-based dental practice management platforms."
+        description="CareStack vs Curve Dental: cloud-based dental software compared on pricing, features, and best fit."
         url="https://www.headtoheadtools.com/dentists/carestack-vs-curve-dental"
         datePublished="2026-12-03"
         dateModified="2026-12-03"

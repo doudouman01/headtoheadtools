@@ -6,7 +6,7 @@ import ArticleExtras from "@/components/ArticleExtras";
 export const metadata: Metadata = {
   title: "Vagaro vs Fresha (2026): Best Booking Software for Salons",
   description:
-    "Vagaro vs Fresha compared for hair salons, barbershops, and spas. We break down pricing, booking features, payment processing, and which is best for your salon.",
+    "Vagaro vs Fresha for salons and spas: pricing, booking, payments compared. Which platform fits best?",
   alternates: {
     canonical: "https://www.headtoheadtools.com/salons/vagaro-vs-fresha",
   },
@@ -17,7 +17,7 @@ export default function VagaroVsFresha() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Vagaro vs Fresha (2026): Best Booking Software for Salons"
-        description="Vagaro vs Fresha compared for hair salons, barbershops, and spas."
+        description="Vagaro vs Fresha for salons and spas: pricing, booking, payments compared. Which platform fits best?"
         url="https://www.headtoheadtools.com/salons/vagaro-vs-fresha"
         datePublished="2026-12-01"
         dateModified="2026-12-01"
