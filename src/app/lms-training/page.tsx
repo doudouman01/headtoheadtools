@@ -1,0 +1,25 @@
+import type { Metadata } from "next";
+import { getSector } from "@/lib/sectors";
+import SectorHub from "@/components/SectorHub";
+
+const sector = getSector("lms-training")!;
+
+export const metadata: Metadata = {
+    title: `Best Software for ${sector.name} — Employee Training, Compliance & Learning Platforms`,
+  description: sector.description,
+  alternates: { canonical: "https://www.headtoheadtools.com/lms-training" },
+};
+
+const articles = [
+  {
+    slug: "talentlms-vs-docebo",
+    title: "TalentLMS vs Docebo (2026): Best Corporate LMS Compared",
+    excerpt:
+      "Compare pricing, ease of use, AI features, and scalability to find the right LMS for corporate training.",
+    type: "comparison" as const,
+  },
+];
+
+export default function LmsTrainingPagePage() {
+  return <SectorHub sector={sector} articles={articles} />;
+}

@@ -1,0 +1,25 @@
+import type { Metadata } from "next";
+import { getSector } from "@/lib/sectors";
+import SectorHub from "@/components/SectorHub";
+
+const sector = getSector("social-media")!;
+
+export const metadata: Metadata = {
+    title: `Best Software for ${sector.name} — Scheduling, Analytics & Social Publishing`,
+  description: sector.description,
+  alternates: { canonical: "https://www.headtoheadtools.com/social-media" },
+};
+
+const articles = [
+  {
+    slug: "buffer-vs-hootsuite",
+    title: "Buffer vs Hootsuite (2026): Which Social Media Tool Wins?",
+    excerpt:
+      "Compare scheduling, analytics, pricing, and team features to find the best social media management platform.",
+    type: "comparison" as const,
+  },
+];
+
+export default function SocialMediaPagePage() {
+  return <SectorHub sector={sector} articles={articles} />;
+}

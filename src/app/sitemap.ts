@@ -69,6 +69,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/helpdesk/zendesk-vs-freshdesk`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/hr-payroll/gusto-vs-adp`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/ai-seo-tools/semrush-vs-ahrefs`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    // Wave 2 — December 2026 expansion
+    { url: `${base}/social-media/buffer-vs-hootsuite`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/scheduling/calendly-vs-acuity`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/video-podcast/descript-vs-riverside`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/cybersecurity/nordvpn-vs-surfshark`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/automation/zapier-vs-make`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/inventory/cin7-vs-zoho-inventory`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/design-tools/canva-vs-figma`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/esignature/docusign-vs-pandadoc`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/lms-training/talentlms-vs-docebo`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/telehealth/simplepractice-vs-therapynotes`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/password-managers/1password-vs-lastpass`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/cloud-storage/google-drive-vs-dropbox`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
   ];
 
   return [...staticPages, ...sectorPages, ...articles];
