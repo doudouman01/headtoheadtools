@@ -1,3 +1,9 @@
+export interface SectorTranslations {
+  name: string;
+  tagline: string;
+  description: string;
+}
+
 export interface Sector {
   slug: string;
   name: string;
@@ -6,6 +12,10 @@ export interface Sector {
   icon: string;
   color: string;
   tools: string[];
+  translations: {
+    es: SectorTranslations;
+    fr: SectorTranslations;
+  };
 }
 
 export const sectors: Sector[] = [
@@ -27,6 +37,18 @@ export const sectors: Sector[] = [
       "Revel",
       "Aloha",
     ],
+    translations: {
+      es: {
+        name: "Restaurantes",
+        tagline: "TPV, pedidos en línea y software de gestión",
+        description: "Compara los mejores sistemas de punto de venta, plataformas de pedidos en línea y software de gestión para restaurantes de todo tipo.",
+      },
+      fr: {
+        name: "Restaurants",
+        tagline: "Caisses, commandes en ligne et logiciels de gestion",
+        description: "Comparez les meilleurs systèmes de caisse, plateformes de commande en ligne et logiciels de gestion pour restaurants.",
+      },
+    },
   },
   {
     slug: "salons",
@@ -46,6 +68,18 @@ export const sectors: Sector[] = [
       "Square Appointments",
       "Zenoti",
     ],
+    translations: {
+      es: {
+        name: "Salones y Spas",
+        tagline: "Reservas, agenda y gestión de salones",
+        description: "Compara sistemas de reservas, software de agenda y plataformas de gestión integral para salones de belleza y spas.",
+      },
+      fr: {
+        name: "Salons et Spas",
+        tagline: "Réservations, planification et gestion de salons",
+        description: "Comparez les systèmes de réservation, logiciels de planification et plateformes de gestion pour salons de beauté et spas.",
+      },
+    },
   },
   {
     slug: "coaches",
@@ -65,6 +99,18 @@ export const sectors: Sector[] = [
       "Bonsai",
       "Plutio",
     ],
+    translations: {
+      es: {
+        name: "Coaches y Terapeutas",
+        tagline: "CRM, agenda y gestión de consultas",
+        description: "Compara plataformas CRM, herramientas de gestión de clientes y software para coaches, terapeutas y profesionales del bienestar.",
+      },
+      fr: {
+        name: "Coachs et Thérapeutes",
+        tagline: "CRM, agenda et gestion de cabinet",
+        description: "Comparez les plateformes CRM, outils de gestion client et logiciels pour coachs, thérapeutes et professionnels du bien-être.",
+      },
+    },
   },
   {
     slug: "real-estate",
@@ -84,6 +130,18 @@ export const sectors: Sector[] = [
       "Chime",
       "Lofty",
     ],
+    translations: {
+      es: {
+        name: "Bienes Raíces",
+        tagline: "CRM, captación de leads y herramientas IA para agentes",
+        description: "Compara sistemas CRM, herramientas de captación de leads y plataformas con IA para agentes y corredores de bienes raíces.",
+      },
+      fr: {
+        name: "Immobilier",
+        tagline: "CRM, génération de leads et outils IA pour agents",
+        description: "Comparez les systèmes CRM, outils de génération de leads et plateformes IA pour agents et courtiers immobiliers.",
+      },
+    },
   },
   {
     slug: "freelancers",
@@ -103,6 +161,18 @@ export const sectors: Sector[] = [
       "Xero",
       "Harpoon",
     ],
+    translations: {
+      es: {
+        name: "Freelancers",
+        tagline: "Facturación, contabilidad y gestión de negocios",
+        description: "Compara herramientas de facturación, contabilidad y gestión de negocios diseñadas para freelancers y emprendedores independientes.",
+      },
+      fr: {
+        name: "Freelances",
+        tagline: "Facturation, comptabilité et gestion d'activité",
+        description: "Comparez les outils de facturation, comptabilité et gestion d'activité conçus pour les freelances et travailleurs indépendants.",
+      },
+    },
   },
   {
     slug: "dentists",
@@ -122,6 +192,18 @@ export const sectors: Sector[] = [
       "Dentally",
       "Planet DDS",
     ],
+    translations: {
+      es: {
+        name: "Dentistas",
+        tagline: "Gestión de consultas y comunicación con pacientes",
+        description: "Compara software de gestión para consultorios dentales, herramientas de agenda y plataformas de comunicación con pacientes.",
+      },
+      fr: {
+        name: "Dentistes",
+        tagline: "Gestion de cabinet et communication patients",
+        description: "Comparez les logiciels de gestion de cabinet dentaire, outils de planification et plateformes de communication avec les patients.",
+      },
+    },
   },
   {
     slug: "photographers",
@@ -147,6 +229,18 @@ export const sectors: Sector[] = [
       "Sprout Studio",
       "Pixellu",
     ],
+    translations: {
+      es: {
+        name: "Fotógrafos",
+        tagline: "CRM, galerías y gestión de clientes",
+        description: "Compara plataformas CRM, herramientas de entrega de galerías y software de gestión para fotógrafos profesionales.",
+      },
+      fr: {
+        name: "Photographes",
+        tagline: "CRM, galeries et gestion clients",
+        description: "Comparez les plateformes CRM, outils de livraison de galeries et logiciels de gestion pour photographes professionnels.",
+      },
+    },
   },
   {
     slug: "fitness",
@@ -166,6 +260,18 @@ export const sectors: Sector[] = [
       "PushPress",
       "Exercise.com",
     ],
+    translations: {
+      es: {
+        name: "Fitness y Gimnasios",
+        tagline: "Membresías, horarios y reservas de clases",
+        description: "Compara software de gestión de gimnasios, sistemas de reservas y plataformas de membresías para estudios fitness y entrenadores.",
+      },
+      fr: {
+        name: "Fitness et Salles de Sport",
+        tagline: "Abonnements, planification et réservation de cours",
+        description: "Comparez les logiciels de gestion de salles de sport, systèmes de réservation et plateformes d'abonnements pour studios fitness.",
+      },
+    },
   },
   {
     slug: "ecommerce",
@@ -185,6 +291,18 @@ export const sectors: Sector[] = [
       "Privy",
       "Drip",
     ],
+    translations: {
+      es: {
+        name: "Herramientas E-commerce",
+        tagline: "Email marketing, reseñas y herramientas de conversión",
+        description: "Compara las mejores plataformas de email marketing, herramientas de reseñas y software de conversión para tiendas en línea.",
+      },
+      fr: {
+        name: "Outils E-commerce",
+        tagline: "Email marketing, avis clients et outils de conversion",
+        description: "Comparez les meilleures plateformes d'email marketing, outils d'avis et logiciels de conversion pour boutiques en ligne.",
+      },
+    },
   },
   {
     slug: "email-marketing",
@@ -204,6 +322,18 @@ export const sectors: Sector[] = [
       "Moosend",
       "MailerLite",
     ],
+    translations: {
+      es: {
+        name: "Email Marketing",
+        tagline: "Automatización, campañas y herramientas de newsletter",
+        description: "Compara las mejores plataformas de email marketing, herramientas de automatización y software de newsletters para todo tipo de negocio.",
+      },
+      fr: {
+        name: "Email Marketing",
+        tagline: "Automatisation, campagnes et outils de newsletter",
+        description: "Comparez les meilleures plateformes d'email marketing, outils d'automatisation et logiciels de newsletter pour tout type d'activité.",
+      },
+    },
   },
   {
     slug: "project-management",
@@ -223,6 +353,18 @@ export const sectors: Sector[] = [
       "Basecamp",
       "Smartsheet",
     ],
+    translations: {
+      es: {
+        name: "Gestión de Proyectos",
+        tagline: "Seguimiento de tareas, colaboración y flujos de trabajo",
+        description: "Compara las mejores plataformas de gestión de proyectos y colaboración. Encuentra la herramienta ideal para tu equipo y presupuesto.",
+      },
+      fr: {
+        name: "Gestion de Projets",
+        tagline: "Suivi des tâches, collaboration et workflows",
+        description: "Comparez les meilleures plateformes de gestion de projets et de collaboration. Trouvez l'outil adapté à votre équipe et budget.",
+      },
+    },
   },
   {
     slug: "accounting",
@@ -242,6 +384,18 @@ export const sectors: Sector[] = [
       "Kashoo",
       "ZipBooks",
     ],
+    translations: {
+      es: {
+        name: "Contabilidad",
+        tagline: "Contabilidad, facturación y gestión financiera",
+        description: "Compara software de contabilidad y facturación para pequeñas empresas, freelancers y empresas en crecimiento.",
+      },
+      fr: {
+        name: "Comptabilité",
+        tagline: "Comptabilité, facturation et gestion financière",
+        description: "Comparez les logiciels de comptabilité et facturation pour petites entreprises, freelances et entreprises en croissance.",
+      },
+    },
   },
   {
     slug: "online-courses",
@@ -261,6 +415,18 @@ export const sectors: Sector[] = [
       "Skillshare",
       "Mighty Networks",
     ],
+    translations: {
+      es: {
+        name: "Plataformas de Cursos en Línea",
+        tagline: "Creación de cursos, LMS y sitios de membresía",
+        description: "Compara plataformas de cursos en línea, sistemas LMS y creadores de sitios de membresía para tu negocio de contenido digital.",
+      },
+      fr: {
+        name: "Plateformes de Cours en Ligne",
+        tagline: "Création de cours, LMS et sites d'abonnement",
+        description: "Comparez les plateformes de cours en ligne, systèmes LMS et créateurs de sites d'abonnement pour votre activité de formation.",
+      },
+    },
   },
   {
     slug: "crm",
@@ -280,6 +446,18 @@ export const sectors: Sector[] = [
       "Close",
       "Copper",
     ],
+    translations: {
+      es: {
+        name: "CRM y Ventas",
+        tagline: "Embudos de ventas, gestión de leads y automatización",
+        description: "Compara plataformas CRM y de automatización de ventas para empresas de todos los tamaños. Gestiona leads y cierra más ventas.",
+      },
+      fr: {
+        name: "CRM et Ventes",
+        tagline: "Pipelines de vente, gestion de leads et automatisation",
+        description: "Comparez les plateformes CRM et d'automatisation des ventes pour entreprises de toutes tailles. Gérez vos leads et concluez plus.",
+      },
+    },
   },
   {
     slug: "legal",
@@ -299,6 +477,18 @@ export const sectors: Sector[] = [
       "Filevine",
       "Actionstep",
     ],
+    translations: {
+      es: {
+        name: "Software Legal",
+        tagline: "Gestión de despachos, facturación y seguimiento de casos",
+        description: "Compara software de gestión de despachos jurídicos, plataformas de facturación y herramientas de seguimiento de casos para abogados.",
+      },
+      fr: {
+        name: "Logiciels Juridiques",
+        tagline: "Gestion de cabinet, facturation et suivi de dossiers",
+        description: "Comparez les logiciels de gestion de cabinet d'avocats, plateformes de facturation et outils de suivi de dossiers juridiques.",
+      },
+    },
   },
   {
     slug: "field-service",
@@ -318,6 +508,18 @@ export const sectors: Sector[] = [
       "FieldPulse",
       "Kickserv",
     ],
+    translations: {
+      es: {
+        name: "Servicios de Campo y Oficios",
+        tagline: "HVAC, plomería, electricidad y herramientas para contratistas",
+        description: "Compara software de gestión de servicios de campo para HVAC, plomería, electricidad y otros oficios. Agenda, despacha y factura.",
+      },
+      fr: {
+        name: "Services Terrain et Métiers",
+        tagline: "CVC, plomberie, électricité et outils pour artisans",
+        description: "Comparez les logiciels de gestion de services terrain pour CVC, plomberie, électricité et autres métiers du bâtiment.",
+      },
+    },
   },
   {
     slug: "property-management",
@@ -337,6 +539,18 @@ export const sectors: Sector[] = [
       "Rentec Direct",
       "Hemlane",
     ],
+    translations: {
+      es: {
+        name: "Administración de Propiedades",
+        tagline: "Herramientas para propietarios, gestión de inquilinos y contabilidad",
+        description: "Compara software de administración de propiedades para propietarios e inversionistas. Cobra rentas, filtra inquilinos y gestiona todo.",
+      },
+      fr: {
+        name: "Gestion Immobilière",
+        tagline: "Outils propriétaires, gestion locataires et comptabilité",
+        description: "Comparez les logiciels de gestion immobilière pour propriétaires et investisseurs. Encaissez les loyers et gérez votre portefeuille.",
+      },
+    },
   },
   {
     slug: "website-builders",
@@ -356,6 +570,18 @@ export const sectors: Sector[] = [
       "SiteGround",
       "Hostinger",
     ],
+    translations: {
+      es: {
+        name: "Creadores de Sitios Web y Hosting",
+        tagline: "Creación de sitios web, CMS y alojamiento web",
+        description: "Compara creadores de sitios web, sistemas de gestión de contenido y proveedores de hosting. Crea tu sitio sin necesidad de código.",
+      },
+      fr: {
+        name: "Créateurs de Sites Web et Hébergement",
+        tagline: "Création de sites, CMS et hébergement web",
+        description: "Comparez les créateurs de sites web, systèmes de gestion de contenu et hébergeurs. Lancez votre site sans écrire de code.",
+      },
+    },
   },
   {
     slug: "helpdesk",
@@ -375,6 +601,18 @@ export const sectors: Sector[] = [
       "Zoho Desk",
       "Kayako",
     ],
+    translations: {
+      es: {
+        name: "Mesa de Ayuda y Soporte",
+        tagline: "Soporte al cliente, tickets y chat en vivo",
+        description: "Compara plataformas de mesa de ayuda y soporte al cliente. Gestiona tickets, chat en vivo y bases de conocimiento desde un solo panel.",
+      },
+      fr: {
+        name: "Helpdesk et Support",
+        tagline: "Support client, tickets et chat en direct",
+        description: "Comparez les plateformes de helpdesk et support client. Gérez tickets, chat en direct et bases de connaissances depuis un tableau de bord.",
+      },
+    },
   },
   {
     slug: "hr-payroll",
@@ -394,6 +632,18 @@ export const sectors: Sector[] = [
       "Paychex",
       "Justworks",
     ],
+    translations: {
+      es: {
+        name: "Recursos Humanos y Nómina",
+        tagline: "Gestión de RR.HH., nómina e incorporación de empleados",
+        description: "Compara software de RR.HH. y nómina para pequeñas y medianas empresas. Gestiona contratación, nómina, beneficios y cumplimiento.",
+      },
+      fr: {
+        name: "RH et Paie",
+        tagline: "Gestion RH, paie et intégration des employés",
+        description: "Comparez les logiciels RH et paie pour PME. Gérez le recrutement, la paie, les avantages sociaux et la conformité réglementaire.",
+      },
+    },
   },
   {
     slug: "ai-seo-tools",
@@ -413,6 +663,18 @@ export const sectors: Sector[] = [
       "Clearscope",
       "Frase",
     ],
+    translations: {
+      es: {
+        name: "Herramientas IA y SEO",
+        tagline: "Redacción IA, analítica SEO y optimización de contenido",
+        description: "Compara los mejores asistentes de redacción IA, plataformas de analítica SEO y herramientas de optimización de contenido.",
+      },
+      fr: {
+        name: "Outils IA et SEO",
+        tagline: "Rédaction IA, analytics SEO et optimisation de contenu",
+        description: "Comparez les meilleurs assistants de rédaction IA, plateformes d'analytics SEO et outils d'optimisation de contenu.",
+      },
+    },
   },
   {
     slug: "social-media",
@@ -432,6 +694,18 @@ export const sectors: Sector[] = [
       "Sendible",
       "Loomly",
     ],
+    translations: {
+      es: {
+        name: "Gestión de Redes Sociales",
+        tagline: "Programación, analítica y publicación en redes",
+        description: "Compara las mejores herramientas de gestión de redes sociales para programar, analizar y publicar contenido de forma eficiente.",
+      },
+      fr: {
+        name: "Gestion des Réseaux Sociaux",
+        tagline: "Planification, analytics et publication sur les réseaux",
+        description: "Comparez les meilleurs outils de gestion des réseaux sociaux pour planifier, analyser et publier efficacement votre contenu.",
+      },
+    },
   },
   {
     slug: "scheduling",
@@ -451,6 +725,18 @@ export const sectors: Sector[] = [
       "Doodle",
       "YouCanBookMe",
     ],
+    translations: {
+      es: {
+        name: "Programación de Citas",
+        tagline: "Reservas en línea, calendarios y agenda de clientes",
+        description: "Compara software de programación de citas para consultores, negocios de servicios y equipos. Automatiza reservas y reduce ausencias.",
+      },
+      fr: {
+        name: "Prise de Rendez-vous",
+        tagline: "Réservation en ligne, calendriers et planification clients",
+        description: "Comparez les logiciels de prise de rendez-vous pour consultants, entreprises de services et équipes. Automatisez vos réservations.",
+      },
+    },
   },
   {
     slug: "video-podcast",
@@ -470,6 +756,18 @@ export const sectors: Sector[] = [
       "HeyGen",
       "Podbean",
     ],
+    translations: {
+      es: {
+        name: "Herramientas de Video y Podcast",
+        tagline: "Grabación, edición y producción de video con IA",
+        description: "Compara herramientas de edición de video, grabación de podcasts y producción con IA para creadores de contenido y empresas.",
+      },
+      fr: {
+        name: "Outils Vidéo et Podcast",
+        tagline: "Enregistrement, montage et production vidéo IA",
+        description: "Comparez les outils de montage vidéo, d'enregistrement de podcasts et de production IA pour créateurs et entreprises.",
+      },
+    },
   },
   {
     slug: "cybersecurity",
@@ -489,6 +787,18 @@ export const sectors: Sector[] = [
       "Dashlane",
       "ExpressVPN",
     ],
+    translations: {
+      es: {
+        name: "Ciberseguridad y VPN",
+        tagline: "Seguridad, VPN, antivirus y gestión de contraseñas",
+        description: "Compara software de ciberseguridad, servicios VPN y soluciones antivirus para individuos y empresas. Protege tus datos y privacidad.",
+      },
+      fr: {
+        name: "Cybersécurité et VPN",
+        tagline: "Sécurité, VPN, antivirus et gestion de mots de passe",
+        description: "Comparez les logiciels de cybersécurité, services VPN et solutions antivirus pour particuliers et entreprises.",
+      },
+    },
   },
   {
     slug: "automation",
@@ -508,6 +818,18 @@ export const sectors: Sector[] = [
       "Tray.io",
       "Integrately",
     ],
+    translations: {
+      es: {
+        name: "Automatización de Flujos de Trabajo",
+        tagline: "Automatización sin código, integraciones y RPA",
+        description: "Compara plataformas de automatización sin código, herramientas de integración y soluciones RPA. Conecta tus apps y automatiza tareas.",
+      },
+      fr: {
+        name: "Automatisation des Workflows",
+        tagline: "Automatisation no-code, intégrations et RPA",
+        description: "Comparez les plateformes d'automatisation no-code, outils d'intégration et solutions RPA. Connectez vos apps et automatisez vos tâches.",
+      },
+    },
   },
   {
     slug: "inventory",
@@ -527,6 +849,18 @@ export const sectors: Sector[] = [
       "Square for Retail",
       "Lightspeed",
     ],
+    translations: {
+      es: {
+        name: "Gestión de Inventario",
+        tagline: "Control de stock, almacén y gestión de pedidos",
+        description: "Compara software de gestión de inventario para comercio minorista, mayorista y e-commerce. Controla stock y sincroniza tus canales.",
+      },
+      fr: {
+        name: "Gestion des Stocks",
+        tagline: "Suivi de stock, entreposage et gestion des commandes",
+        description: "Comparez les logiciels de gestion des stocks pour le commerce de détail, le gros et l'e-commerce. Synchronisez tous vos canaux.",
+      },
+    },
   },
   {
     slug: "design-tools",
@@ -546,6 +880,18 @@ export const sectors: Sector[] = [
       "Crello",
       "Lucidpress",
     ],
+    translations: {
+      es: {
+        name: "Herramientas de Diseño y Creatividad",
+        tagline: "Diseño gráfico, UI/UX y colaboración creativa",
+        description: "Compara herramientas de diseño gráfico, UI/UX y colaboración creativa para diseñadores, marketers y equipos de trabajo.",
+      },
+      fr: {
+        name: "Outils de Design et Création",
+        tagline: "Design graphique, UI/UX et collaboration créative",
+        description: "Comparez les outils de design graphique, UI/UX et collaboration créative pour designers, marketeurs et équipes.",
+      },
+    },
   },
   {
     slug: "esignature",
@@ -565,6 +911,18 @@ export const sectors: Sector[] = [
       "SignRequest",
       "eSignly",
     ],
+    translations: {
+      es: {
+        name: "Firma Electrónica y Documentos",
+        tagline: "Firmas electrónicas, contratos y flujos de documentos",
+        description: "Compara plataformas de firma electrónica y herramientas de flujo de documentos. Envía contratos y recoge firmas de forma legal y rápida.",
+      },
+      fr: {
+        name: "Signature Électronique et Documents",
+        tagline: "Signatures électroniques, contrats et workflows documentaires",
+        description: "Comparez les plateformes de signature électronique et outils de gestion documentaire. Envoyez contrats et collectez des signatures.",
+      },
+    },
   },
   {
     slug: "lms-training",
@@ -584,6 +942,18 @@ export const sectors: Sector[] = [
       "Litmos",
       "Cornerstone",
     ],
+    translations: {
+      es: {
+        name: "LMS y Capacitación Corporativa",
+        tagline: "Capacitación de empleados, cumplimiento y plataformas de aprendizaje",
+        description: "Compara sistemas LMS y plataformas de capacitación corporativa. Integra empleados, ofrece formación y mide el progreso.",
+      },
+      fr: {
+        name: "LMS et Formation Entreprise",
+        tagline: "Formation employés, conformité et plateformes d'apprentissage",
+        description: "Comparez les systèmes LMS et plateformes de formation en entreprise. Intégrez, formez vos employés et suivez leur progression.",
+      },
+    },
   },
   {
     slug: "telehealth",
@@ -603,6 +973,18 @@ export const sectors: Sector[] = [
       "Healthie",
       "Carepatron",
     ],
+    translations: {
+      es: {
+        name: "Telesalud y Consultas",
+        tagline: "Telemedicina, HCE y herramientas para consultas de salud mental",
+        description: "Compara plataformas de telesalud, sistemas HCE y software de gestión para terapeutas, consejeros y profesionales de la salud.",
+      },
+      fr: {
+        name: "Télésanté et Cabinet",
+        tagline: "Télémédecine, DSE et outils pour cabinets de santé mentale",
+        description: "Comparez les plateformes de télésanté, systèmes DSE et logiciels de gestion pour thérapeutes et professionnels de santé.",
+      },
+    },
   },
   {
     slug: "password-managers",
@@ -622,6 +1004,18 @@ export const sectors: Sector[] = [
       "RoboForm",
       "Enpass",
     ],
+    translations: {
+      es: {
+        name: "Gestores de Contraseñas",
+        tagline: "Bóvedas de contraseñas, seguridad de equipos y uso compartido",
+        description: "Compara gestores de contraseñas para individuos, familias y equipos. Almacena credenciales de forma segura y protege tus cuentas.",
+      },
+      fr: {
+        name: "Gestionnaires de Mots de Passe",
+        tagline: "Coffres-forts, sécurité d'équipe et partage d'identifiants",
+        description: "Comparez les gestionnaires de mots de passe pour particuliers, familles et équipes. Stockez vos identifiants en toute sécurité.",
+      },
+    },
   },
   {
     slug: "cloud-storage",
@@ -641,9 +1035,33 @@ export const sectors: Sector[] = [
       "iDrive",
       "Tresorit",
     ],
+    translations: {
+      es: {
+        name: "Almacenamiento en la Nube",
+        tagline: "Almacenamiento de archivos, uso compartido y colaboración",
+        description: "Compara plataformas de almacenamiento en la nube para individuos y equipos. Almacena, sincroniza y comparte archivos de forma segura.",
+      },
+      fr: {
+        name: "Stockage Cloud",
+        tagline: "Stockage de fichiers, partage et collaboration d'équipe",
+        description: "Comparez les plateformes de stockage cloud pour particuliers et équipes. Stockez, synchronisez et partagez vos fichiers en sécurité.",
+      },
+    },
   },
 ];
 
 export function getSector(slug: string): Sector | undefined {
   return sectors.find((s) => s.slug === slug);
+}
+
+export function getSectorLocalized(
+  slug: string,
+  locale: string
+): (Sector & SectorTranslations) | undefined {
+  const sector = sectors.find((s) => s.slug === slug);
+  if (!sector) return undefined;
+  if (locale === "en") return { ...sector };
+  const t = sector.translations[locale as "es" | "fr"];
+  if (!t) return { ...sector };
+  return { ...sector, name: t.name, tagline: t.tagline, description: t.description };
 }

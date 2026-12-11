@@ -4,19 +4,24 @@ import { sectors } from "@/lib/sectors";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.headtoheadtools.com";
   const now = new Date().toISOString();
+  const locales = ["", "/fr", "/es"];
 
-  const staticPages: MetadataRoute.Sitemap = [
-    { url: base, lastModified: now, changeFrequency: "weekly", priority: 1 },
-    { url: `${base}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
-    { url: `${base}/disclosure`, lastModified: now, changeFrequency: "yearly", priority: 0.3 },
-  ];
+  const staticPages: MetadataRoute.Sitemap = locales.flatMap((prefix) => [
+    { url: `${base}${prefix || "/"}`, lastModified: now, changeFrequency: "weekly" as const, priority: prefix ? 0.9 : 1 },
+    ...(prefix === "" ? [
+      { url: `${base}/about`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.5 },
+      { url: `${base}/disclosure`, lastModified: now, changeFrequency: "yearly" as const, priority: 0.3 },
+    ] : []),
+  ]);
 
-  const sectorPages: MetadataRoute.Sitemap = sectors.map((sector) => ({
-    url: `${base}/${sector.slug}`,
-    lastModified: now,
-    changeFrequency: "weekly",
-    priority: 0.9,
-  }));
+  const sectorPages: MetadataRoute.Sitemap = locales.flatMap((prefix) =>
+    sectors.map((sector) => ({
+      url: `${base}${prefix}/${sector.slug}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: prefix ? 0.8 : 0.9,
+    }))
+  );
 
   // All comparison articles
   const articles: MetadataRoute.Sitemap = [

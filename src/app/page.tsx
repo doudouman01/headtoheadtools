@@ -1,7 +1,13 @@
+import type { Metadata } from "next";
 import { sectors } from "@/lib/sectors";
 import SectorCard from "@/components/SectorCard";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import Link from "next/link";
+import { getAlternates } from "@/lib/hreflang";
+
+export const metadata: Metadata = {
+  alternates: getAlternates("/"),
+};
 
 export default function HomePage() {
   return (

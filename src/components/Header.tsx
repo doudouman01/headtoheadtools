@@ -5,6 +5,7 @@ import { useState, useRef, useEffect } from "react";
 import { sectors } from "@/lib/sectors";
 import SearchBar from "./SearchBar";
 import DarkModeToggle from "./DarkModeToggle";
+import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -80,6 +81,7 @@ export default function Header() {
           {/* Right side */}
           <div className="flex items-center gap-2">
             <SearchBar />
+            <LanguageSwitcher />
             <DarkModeToggle />
             <button
               className="md:hidden p-2 text-gray-600 hover:bg-gray-100 rounded-lg transition-colors"
@@ -119,9 +121,12 @@ export default function Header() {
                 </div>
               </Link>
             ))}
-            <div className="border-t border-gray-100 pt-2 mt-2 flex gap-4">
+            <div className="border-t border-gray-100 pt-2 mt-2 flex items-center gap-4">
               <Link href="/about" onClick={() => setMenuOpen(false)} className="text-sm text-gray-500 hover:text-gray-700 px-3 py-2">About</Link>
               <Link href="/disclosure" onClick={() => setMenuOpen(false)} className="text-sm text-gray-500 hover:text-gray-700 px-3 py-2">Disclosure</Link>
+              <div className="ml-auto">
+                <LanguageSwitcher />
+              </div>
             </div>
           </div>
         </div>

@@ -19,6 +19,78 @@ const typeLabels: Record<Article["type"], string> = {
   pricing: "💰 Pricing",
 };
 
+const typeLabelsLocalized: Record<string, Record<Article["type"], string>> = {
+  en: typeLabels,
+  fr: {
+    comparison: "⚔️ Comparatif",
+    "best-of": "🏆 Meilleurs",
+    review: "📝 Avis",
+    alternatives: "🔄 Alternatives",
+    pricing: "💰 Tarifs",
+  },
+  es: {
+    comparison: "⚔️ Comparativa",
+    "best-of": "🏆 Mejores",
+    review: "📝 Reseña",
+    alternatives: "🔄 Alternativas",
+    pricing: "💰 Precios",
+  },
+};
+
+const uiStrings: Record<string, {
+  bestSoftware: string;
+  toolsWeCompare: string;
+  showingArticles: string;
+  clickToFilter: string;
+  showAll: string;
+  comingSoon: string;
+  grayTools: string;
+  allComparisons: string;
+  comparisons: string;
+  comingSoonDetail: string;
+  areOnTheWay: string;
+}> = {
+  en: {
+    bestSoftware: "Best Software for",
+    toolsWeCompare: "Tools We Compare",
+    showingArticles: "Showing articles about",
+    clickToFilter: "Click a tool to filter articles.",
+    showAll: "Show all",
+    comingSoon: "Coming Soon",
+    grayTools: "Gray tools = coming soon.",
+    allComparisons: "All Comparisons & Reviews",
+    comparisons: "Comparisons",
+    comingSoonDetail: "In-depth comparisons for",
+    areOnTheWay: "are on the way.",
+  },
+  fr: {
+    bestSoftware: "Meilleur Logiciel pour",
+    toolsWeCompare: "Outils Comparés",
+    showingArticles: "Articles sur",
+    clickToFilter: "Cliquez sur un outil pour filtrer.",
+    showAll: "Tout afficher",
+    comingSoon: "Bientôt Disponible",
+    grayTools: "Outils grisés = bientôt disponibles.",
+    allComparisons: "Tous les Comparatifs et Avis",
+    comparisons: "Comparatifs",
+    comingSoonDetail: "Des comparatifs détaillés pour",
+    areOnTheWay: "arrivent bientôt.",
+  },
+  es: {
+    bestSoftware: "Mejor Software para",
+    toolsWeCompare: "Herramientas Comparadas",
+    showingArticles: "Mostrando artículos sobre",
+    clickToFilter: "Haz clic en una herramienta para filtrar.",
+    showAll: "Mostrar todo",
+    comingSoon: "Próximamente",
+    grayTools: "Herramientas grises = próximamente.",
+    allComparisons: "Todas las Comparativas y Reseñas",
+    comparisons: "Comparativas",
+    comingSoonDetail: "Comparativas detalladas de",
+    areOnTheWay: "están en camino.",
+  },
+};
+
 function toolMatchesArticle(tool: string, article: Article): boolean {
   const toolLower = tool.toLowerCase().replace(/[^a-z0-9]/g, "");
   const slugParts = article.slug.toLowerCase().replace(/[^a-z0-9-]/g, "").split("-vs-");
@@ -35,15 +107,21 @@ function getArticlesForTool(tool: string, articles: Article[]): Article[] {
 export default function SectorHub({
   sector,
   articles = [],
+  locale = "en",
 }: {
   sector: Sector;
   articles?: Article[];
+  locale?: string;
 }) {
   const [activeTool, setActiveTool] = useState<string | null>(null);
 
   const filteredArticles = activeTool
     ? getArticlesForTool(activeTool, articles)
     : articles;
+
+  const labels = uiStrings[locale] || uiStrings.en;
+  const localizedTypeLabels = typeLabelsLocalized[locale] || typeLabels;
+  const prefix = locale === "en" ? "" : `/${locale}`;
 
   return (
     <>
@@ -52,7 +130,7 @@ export default function SectorHub({
         <div className="max-w-4xl mx-auto text-center">
           <span className="text-5xl mb-4 block">{sector.icon}</span>
           <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
-            Best Software for {sector.name}
+            {labels.bestSoftware} {sector.name}
           </h1>
           <p className="mt-3 text-lg opacity-80 max-w-2xl mx-auto">
             {sector.description}
@@ -63,7 +141,7 @@ export default function SectorHub({
       {/* Tools overview */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-12">
         <h2 className="text-xl font-bold text-gray-900 mb-4">
-          Tools We Compare
+          {labels.toolsWeCompare}
         </h2>
         <div className="flex flex-wrap gap-2">
           {sector.tools.map((tool) => {
@@ -103,32 +181,32 @@ export default function SectorHub({
         </div>
         <p className="text-xs text-gray-400 mt-3">
           {activeTool
-            ? `Showing articles about ${activeTool}. `
-            : "Click a tool to filter articles. "}
+            ? `${labels.showingArticles} ${activeTool}. `
+            : `${labels.clickToFilter} `}
           {activeTool && (
             <button onClick={() => setActiveTool(null)} className="text-blue-500 hover:underline">
-              Show all
+              {labels.showAll}
             </button>
           )}
-          <span className="text-gray-300 ml-1">Gray tools = coming soon.</span>
+          <span className="text-gray-300 ml-1">{labels.grayTools}</span>
         </p>
       </section>
 
       {/* Articles */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 pb-16">
         <h2 className="text-xl font-bold text-gray-900 mb-6">
-          {activeTool ? `${activeTool} Comparisons` : "All Comparisons & Reviews"}
+          {activeTool ? `${activeTool} ${labels.comparisons}` : labels.allComparisons}
         </h2>
         {filteredArticles.length > 0 ? (
           <div className="grid gap-4">
             {filteredArticles.map((article) => (
               <Link
                 key={article.slug}
-                href={`/${sector.slug}/${article.slug}`}
+                href={`${prefix}/${sector.slug}/${article.slug}`}
                 className="block p-5 border border-gray-200 rounded-lg hover:border-blue-300 hover:shadow-sm transition-all"
               >
                 <span className="text-xs font-medium text-blue-600">
-                  {typeLabels[article.type]}
+                  {localizedTypeLabels[article.type]}
                 </span>
                 <h3 className="font-semibold text-gray-900 mt-1">
                   {article.title}
@@ -139,9 +217,9 @@ export default function SectorHub({
           </div>
         ) : (
           <div className="text-center py-12 bg-gray-50 rounded-xl border border-dashed border-gray-200">
-            <p className="text-gray-400 text-lg">🚧 Coming Soon</p>
+            <p className="text-gray-400 text-lg">{labels.comingSoon}</p>
             <p className="text-gray-400 text-sm mt-1">
-              In-depth comparisons for {sector.name} are on the way.
+              {labels.comingSoonDetail} {sector.name} {labels.areOnTheWay}
             </p>
           </div>
         )}
