@@ -196,6 +196,32 @@ export default function LionDeskVsWiseAgentPage() {
         </p>
       </section>
 
+      {/* Recommended Reading */}
+      <section className="my-10 bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-indigo-900 mb-3">📚 Go Deeper: Master AI for Your Practice</h2>
+        <p className="text-sm text-gray-600 mb-4">
+          Want to go beyond CRM and automate your entire real estate workflow? <strong className='text-indigo-900'>AI Express — Real Estate Agents</strong> provides 66 actionable prompts, 5 step-by-step workflows, and real case studies for lead conversion, property marketing, comparative market analysis, and client retention — fully aligned with Fair Housing and NAR standards.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <a
+            href="https://www.amazon.com/dp/B0GY1LMFQM?tag=mypagematch20-20"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-indigo-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-700 transition-colors"
+          >
+            📱 Get the Kindle Edition
+          </a>
+          <a
+            href="https://www.amazon.com/dp/B0HQD3BD82?tag=mypagematch20-20"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-white text-indigo-700 border border-indigo-300 px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-50 transition-colors"
+          >
+            📖 Get the Paperback
+          </a>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="my-10 text-center">
         <div className="inline-flex flex-col sm:flex-row gap-4">

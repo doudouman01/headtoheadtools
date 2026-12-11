@@ -127,6 +127,32 @@ export default function FUBvsKvcore() {
         </p>
       </section>
 
+      {/* Recommended Reading */}
+      <section className="my-10 bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-indigo-900 mb-3">📚 Go Deeper: Master AI for Your Practice</h2>
+        <p className="text-sm text-gray-600 mb-4">
+          Already optimizing your CRM? Take your real estate business further with AI. <strong className='text-indigo-900'>AI Express — Real Estate Agents</strong> covers 66 actionable prompts, 5 proven workflows, and real case studies for lead generation, listing descriptions, market analysis, and client follow-up — all compliant with Fair Housing, NAR 2024 rules, and MLS guidelines.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <a
+            href="https://www.amazon.com/dp/B0GY1LMFQM?tag=mypagematch20-20"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-indigo-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-700 transition-colors"
+          >
+            📱 Get the Kindle Edition
+          </a>
+          <a
+            href="https://www.amazon.com/dp/B0HQD3BD82?tag=mypagematch20-20"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-white text-indigo-700 border border-indigo-300 px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-50 transition-colors"
+          >
+            📖 Get the Paperback
+          </a>
+        </div>
+      </section>
+
       <section className="my-10 pb-10">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
         <div className="space-y-6">

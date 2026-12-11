@@ -189,6 +189,32 @@ export default function SimplePracticeVsTherapyNotesPage() {
         </p>
       </section>
 
+      {/* Recommended Reading */}
+      <section className="my-10 bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-indigo-900 mb-3">📚 Go Deeper: Master AI for Your Practice</h2>
+        <p className="text-sm text-gray-600 mb-4">
+          Already streamlining your practice with telehealth software? Discover how AI is transforming healthcare delivery. <strong className='text-indigo-900'>AI Express — Nurses</strong> covers 66 ready-to-use prompts, 5 complete workflows, and real case studies for patient documentation, care planning, triage support, and clinical communication — built with HIPAA compliance at every step.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <a
+            href="https://www.amazon.com/dp/B0HS2FLDKQ?tag=mypagematch20-20"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-indigo-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-700 transition-colors"
+          >
+            📱 Get the Kindle Edition
+          </a>
+          <a
+            href="https://www.amazon.com/dp/B0HS44B416?tag=mypagematch20-20"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-white text-indigo-700 border border-indigo-300 px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-50 transition-colors"
+          >
+            📖 Get the Paperback
+          </a>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="my-10 pb-10">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
