@@ -7,6 +7,7 @@ const languages = [
   { code: "en", label: "English", flag: "🇺🇸" },
   { code: "es", label: "Español", flag: "🇪🇸" },
   { code: "fr", label: "Français", flag: "🇫🇷" },
+  { code: "pt", label: "Português", flag: "🇧🇷" },
 ];
 
 export default function LanguageSwitcher() {
@@ -20,7 +21,9 @@ export default function LanguageSwitcher() {
     ? "es"
     : pathname.startsWith("/fr")
       ? "fr"
-      : "en";
+      : pathname.startsWith("/pt")
+        ? "pt"
+        : "en";
   const currentLang = languages.find((l) => l.code === currentLocale) || languages[0];
 
   useEffect(() => {
@@ -34,8 +37,8 @@ export default function LanguageSwitcher() {
   const switchLocale = (newLocale: string) => {
     // Remove current locale prefix from path
     let cleanPath = pathname;
-    if (pathname.startsWith("/es") || pathname.startsWith("/fr")) {
-      cleanPath = pathname.replace(/^\/(es|fr)/, "") || "/";
+    if (pathname.startsWith("/es") || pathname.startsWith("/fr") || pathname.startsWith("/pt")) {
+      cleanPath = pathname.replace(/^\/(es|fr|pt)/, "") || "/";
     }
     // Build new path
     const newPath =

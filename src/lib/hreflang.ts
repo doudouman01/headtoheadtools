@@ -8,12 +8,13 @@ export function getAlternates(path: string) {
       en: `${BASE}${cleanPath}`,
       es: `${BASE}/es${cleanPath}`,
       fr: `${BASE}/fr${cleanPath}`,
+      pt: `${BASE}/pt${cleanPath}`,
       "x-default": `${BASE}${cleanPath}`,
     },
   };
 }
 
-// For localized pages (FR/ES), the canonical should be the localized URL
+// For localized pages (FR/ES/PT), the canonical should be the localized URL
 export function getLocalizedAlternates(path: string, locale: string) {
   const cleanPath = path === "/" ? "" : path;
   const localizedPath =
@@ -24,6 +25,7 @@ export function getLocalizedAlternates(path: string, locale: string) {
       en: `${BASE}${cleanPath}`,
       es: `${BASE}/es${cleanPath}`,
       fr: `${BASE}/fr${cleanPath}`,
+      pt: `${BASE}/pt${cleanPath}`,
       "x-default": `${BASE}${cleanPath}`,
     },
   };

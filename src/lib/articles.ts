@@ -6,6 +6,7 @@ export interface ArticleEntry {
   translations?: {
     es?: { title: string; excerpt: string };
     fr?: { title: string; excerpt: string };
+    pt?: { title: string; excerpt: string };
   };
 }
 
@@ -1238,7 +1239,7 @@ export function getArticlesForSector(sectorSlug: string, locale: string = "en"):
   if (locale === "en") return articles;
 
   return articles.map((article) => {
-    const t = article.translations?.[locale as "es" | "fr"];
+    const t = article.translations?.[locale as "es" | "fr" | "pt"];
     if (!t) return article;
     return { ...article, title: t.title, excerpt: t.excerpt };
   });

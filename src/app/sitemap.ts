@@ -4,7 +4,7 @@ import { sectors } from "@/lib/sectors";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.headtoheadtools.com";
   const now = new Date().toISOString();
-  const locales = ["", "/fr", "/es"];
+  const locales = ["", "/fr", "/es", "/pt"];
 
   const staticPages: MetadataRoute.Sitemap = locales.flatMap((prefix) => [
     { url: `${base}${prefix || "/"}`, lastModified: now, changeFrequency: "weekly" as const, priority: prefix ? 0.9 : 1 },

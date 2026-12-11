@@ -11,6 +11,7 @@ export default function HreflangTags({ path }: HreflangTagsProps) {
       <link rel="alternate" hrefLang="en" href={`${BASE}${cleanPath}`} />
       <link rel="alternate" hrefLang="es" href={`${BASE}/es${cleanPath}`} />
       <link rel="alternate" hrefLang="fr" href={`${BASE}/fr${cleanPath}`} />
+      <link rel="alternate" hrefLang="pt" href={`${BASE}/pt${cleanPath}`} />
       <link rel="alternate" hrefLang="x-default" href={`${BASE}${cleanPath}`} />
     </>
   );

@@ -55,6 +55,7 @@ const es: Dictionary = {
     en: "English",
     es: "Español",
     fr: "Français",
+    pt: "Português",
   },
 };
 

@@ -38,7 +38,7 @@ export interface ArticleContent {
   // Metadata
   sectorSlug: string;
   articleSlug: string;
-  locale: "fr" | "es";
+  locale: "fr" | "es" | "pt";
   title: string;
   description: string;
   h1: string;
@@ -91,14 +91,14 @@ export function registerArticleContent(content: ArticleContent) {
 }
 
 export function getArticleContent(
-  locale: "fr" | "es",
+  locale: "fr" | "es" | "pt",
   sectorSlug: string,
   articleSlug: string
 ): ArticleContent | undefined {
   return contentRegistry[`${locale}/${sectorSlug}/${articleSlug}`];
 }
 
-export function getAllArticleSlugs(locale: "fr" | "es"): { sector: string; article: string }[] {
+export function getAllArticleSlugs(locale: "fr" | "es" | "pt"): { sector: string; article: string }[] {
   return Object.keys(contentRegistry)
     .filter((key) => key.startsWith(`${locale}/`))
     .map((key) => {

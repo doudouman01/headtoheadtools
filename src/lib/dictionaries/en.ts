@@ -53,6 +53,7 @@ const en = {
     en: "English",
     es: "Español",
     fr: "Français",
+    pt: "Português",
   },
 };
 

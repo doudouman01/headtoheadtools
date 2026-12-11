@@ -5,12 +5,14 @@ const moreLabel: Record<string, string> = {
   en: "more",
   fr: "de plus",
   es: "más",
+  pt: "a mais",
 };
 
 const viewLabel: Record<string, string> = {
   en: "View comparisons",
   fr: "Voir les comparatifs",
   es: "Ver comparativas",
+  pt: "Ver comparativos",
 };
 
 export default function SectorCard({

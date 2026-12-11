@@ -36,6 +36,21 @@ const uiLabels = {
     readDisclosure: "Lee nuestra divulgación completa.",
     home: "Inicio",
   },
+  pt: {
+    headToHead: "Comparativo Cara a Cara",
+    lastUpdated: "Última atualização:",
+    minRead: "min de leitura",
+    quickVerdict: "Veredito Rápido",
+    chooseIf: "Escolha {tool} se...",
+    comparison: "Comparação Lado a Lado",
+    feature: "Funcionalidade",
+    ourVerdict: "Nosso Veredito",
+    ourRec: "Nossa recomendação:",
+    faq: "Perguntas Frequentes",
+    disclosure: "Este artigo pode conter links de afiliados. Se você se inscrever em um produto através de um dos nossos links, podemos receber uma comissão sem custo adicional para você. Isso não influencia nossos rankings nem nossas recomendações.",
+    readDisclosure: "Leia nossa divulgação completa.",
+    home: "Início",
+  },
 };
 
 export default function ArticleRenderer({ content }: { content: ArticleContent }) {
@@ -138,7 +153,7 @@ export default function ArticleRenderer({ content }: { content: ArticleContent }
         {/* Who Should Pick What */}
         <div>
           <h2 className="text-2xl font-bold text-gray-900 mb-4">
-            {locale === "fr" ? "Qui Devrait Choisir Quoi" : "Quién Debería Elegir Qué"}
+            {locale === "fr" ? "Qui Devrait Choisir Quoi" : locale === "pt" ? "Quem Deve Escolher o Quê" : "Quién Debería Elegir Qué"}
           </h2>
           <div className="grid sm:grid-cols-2 gap-6">
             {[content.who.toolA, content.who.toolB].map((side, i) => (
