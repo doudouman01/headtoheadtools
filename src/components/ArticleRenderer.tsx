@@ -218,7 +218,7 @@ export default function ArticleRenderer({ content }: { content: ArticleContent }
       </section>
 
       {/* Disclosure */}
-      <ArticleExtras url={url} title={content.shortTitle} />
+      <ArticleExtras url={url} title={content.shortTitle} locale={locale} />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
           <strong>Disclosure:</strong> {labels.disclosure}{" "}
