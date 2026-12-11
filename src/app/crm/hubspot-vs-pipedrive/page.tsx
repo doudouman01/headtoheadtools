@@ -179,6 +179,24 @@ export default function HubSpotVsPipedrivePage() {
         </p>
       </section>
 
+      {/* AI Automation */}
+      <section className="my-10 bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-amber-900 mb-3">🤖 Automate Smarter with AI</h2>
+        <p className="text-sm text-gray-600 mb-4">
+          Once your automation stack is set up, take it further. The <strong className="text-amber-900">AI Business Automation Toolkit</strong> gives you ready-to-deploy AI workflows for lead nurturing, content creation, customer support, and reporting — no coding required.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <a
+            href="https://indiepress.gumroad.com/l/ai-business-automation"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-amber-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-amber-700 transition-colors"
+          >
+            🤖 Get the AI Automation Toolkit — $29
+          </a>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="my-10 pb-10">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>

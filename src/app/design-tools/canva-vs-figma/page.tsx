@@ -198,6 +198,20 @@ export default function CanvaVsFigmaPage() {
         </p>
       </section>
 
+      {/* Free Design Tools */}
+      <section className="my-10 bg-gradient-to-br from-slate-50 to-gray-100 border border-slate-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-slate-800 mb-3">🛠️ Free Image &amp; Design Tools</h2>
+        <p className="text-sm text-gray-600 mb-4">
+          Quick image tasks that don&apos;t need a full design suite? Try these free tools — no signup required:
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <a href="https://toolcraftkit.com/tools/image-compressor" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Image Compressor</a>
+          <a href="https://toolcraftkit.com/tools/background-remover" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Background Remover</a>
+          <a href="https://toolcraftkit.com/tools/color-palette" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Color Palette Generator</a>
+          <a href="https://toolcraftkit.com/tools/svg-to-png" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">SVG to PNG Converter</a>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="my-10 pb-10">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>

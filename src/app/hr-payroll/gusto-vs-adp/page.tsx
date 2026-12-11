@@ -208,6 +208,19 @@ export default function GustoVsAdpPage() {
         </div>
       </section>
 
+      {/* Free HR Tools */}
+      <section className="my-10 bg-gradient-to-br from-slate-50 to-gray-100 border border-slate-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-slate-800 mb-3">🛠️ Free Payroll &amp; HR Tools</h2>
+        <p className="text-sm text-gray-600 mb-4">
+          Need a quick paycheck estimate or employment documents? Try these free tools — no signup required:
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <a href="https://toolcraftkit.com/tools/paycheck-calculator" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Paycheck Calculator</a>
+          <a href="https://toolcraftkit.com/tools/nda-generator" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">NDA Generator</a>
+          <a href="https://toolcraftkit.com/tools/contract-template-generator" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Contract Template Generator</a>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="my-10 pb-10">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>

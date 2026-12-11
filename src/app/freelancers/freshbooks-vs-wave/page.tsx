@@ -147,6 +147,24 @@ export default function FreshBooksVsWave() {
         </p>
       </section>
 
+      {/* Freelancer Tools */}
+      <section className="my-10 bg-gradient-to-br from-emerald-50 to-teal-50 border border-emerald-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-emerald-900 mb-3">🧰 Level Up Your Freelance Business</h2>
+        <p className="text-sm text-gray-600 mb-4">
+          Great software is only half the equation. <strong className="text-emerald-900">The Complete Freelancer System</strong> gives you everything else: pricing formulas, client onboarding templates, winning proposal scripts, a money tracker with tax prep, and a client acquisition playbook — 5 guides + 5 spreadsheets in one bundle.
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <a
+            href="https://indiepress.gumroad.com/l/freelancer-system"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 bg-emerald-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-emerald-700 transition-colors"
+          >
+            🚀 Get the Full Bundle — $49
+          </a>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="my-10 pb-10">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>

@@ -192,6 +192,20 @@ export default function DocuSignVsPandaDocPage() {
         </p>
       </section>
 
+      {/* Free Signature Tools */}
+      <section className="my-10 bg-gradient-to-br from-slate-50 to-gray-100 border border-slate-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-slate-800 mb-3">🛠️ Free Signature &amp; Document Tools</h2>
+        <p className="text-sm text-gray-600 mb-4">
+          Need a quick signature or document before committing to a full e-signature platform? Try these free tools:
+        </p>
+        <div className="flex flex-wrap gap-3">
+          <a href="https://toolcraftkit.com/tools/signature-generator" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Signature Generator</a>
+          <a href="https://toolcraftkit.com/tools/contract-template-generator" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">Contract Template Generator</a>
+          <a href="https://toolcraftkit.com/tools/nda-generator" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">NDA Generator</a>
+          <a href="https://toolcraftkit.com/tools/pdf-merge" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white text-slate-700 border border-slate-300 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-50 transition-colors">PDF Merge</a>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="my-10 pb-10">
         <h2 className="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
