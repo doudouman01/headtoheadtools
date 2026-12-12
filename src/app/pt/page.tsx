@@ -145,7 +145,7 @@ export default function PtHomePage() {
       {/* Newsletter */}
       <section className="py-20 px-4">
         <div className="max-w-2xl mx-auto">
-          <NewsletterSignup />
+          <NewsletterSignup locale="pt" />
         </div>
       </section>
 
