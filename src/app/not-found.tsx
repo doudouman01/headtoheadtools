@@ -28,13 +28,19 @@ const notFoundLabels = {
     browseAll: "Ver Todos os Comparativos",
     aboutUs: "Sobre Nós",
   },
+  de: {
+    title: "Seite Nicht Gefunden",
+    description: "Die Seite, die Sie suchen, existiert nicht.",
+    browseAll: "Alle Vergleiche Ansehen",
+    aboutUs: "Über uns",
+  },
 } as const;
 
 type Locale = keyof typeof notFoundLabels;
 
 export default function NotFound() {
   const pathname = usePathname();
-  const locale: Locale = pathname.startsWith("/fr") ? "fr" : pathname.startsWith("/es") ? "es" : pathname.startsWith("/pt") ? "pt" : "en";
+  const locale: Locale = pathname.startsWith("/fr") ? "fr" : pathname.startsWith("/es") ? "es" : pathname.startsWith("/pt") ? "pt" : pathname.startsWith("/de") ? "de" : "en";
   const prefix = locale === "en" ? "" : `/${locale}`;
   const t = notFoundLabels[locale];
 

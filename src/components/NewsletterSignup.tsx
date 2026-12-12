@@ -38,6 +38,15 @@ const labels = {
     thanks: "✅ Obrigado por se inscrever!",
     thanksSubtitle: "Enviaremos nossos melhores comparativos e ofertas.",
   },
+  de: {
+    title: "📬 Die besten SaaS-Angebote erhalten",
+    subtitle: "Neue Vergleiche, exklusive Rabatte und Tool-Empfehlungen — direkt in Ihren Posteingang.",
+    placeholder: "sie@firma.de",
+    button: "Kostenlos abonnieren",
+    noSpam: "Kein Spam, jederzeit abmelden.",
+    thanks: "✅ Vielen Dank für Ihre Anmeldung!",
+    thanksSubtitle: "Wir senden Ihnen unsere besten Vergleiche und Angebote.",
+  },
 };
 
 export default function NewsletterSignup({ locale = "en" }: { locale?: string }) {

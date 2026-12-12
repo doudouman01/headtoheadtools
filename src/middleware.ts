@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-const LOCALES = ["en", "es", "fr", "pt"];
+const LOCALES = ["en", "es", "fr", "pt", "de"];
 const DEFAULT_LOCALE = "en";
 
 function getPreferredLocale(request: NextRequest): string {
@@ -20,6 +20,7 @@ function getPreferredLocale(request: NextRequest): string {
     if (lang.code === "es") return "es";
     if (lang.code === "fr") return "fr";
     if (lang.code === "pt") return "pt";
+    if (lang.code === "de") return "de";
   }
 
   return DEFAULT_LOCALE;
@@ -40,7 +41,7 @@ export function middleware(request: NextRequest) {
   }
 
   // Check if pathname already has a locale prefix
-  const pathLocale = pathname.startsWith("/es") ? "es" : pathname.startsWith("/fr") ? "fr" : pathname.startsWith("/pt") ? "pt" : null;
+  const pathLocale = pathname.startsWith("/es") ? "es" : pathname.startsWith("/fr") ? "fr" : pathname.startsWith("/pt") ? "pt" : pathname.startsWith("/de") ? "de" : null;
 
   if (pathLocale) {
     // Already on a localized path — set cookie and continue

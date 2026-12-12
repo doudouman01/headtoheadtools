@@ -77,6 +77,24 @@ const footerLabels = {
     aboutUs: "Sobre Nós",
     sitemap: "Mapa do site",
   },
+  de: {
+    tagline: "Ehrliche SaaS-Vergleiche Seite an Seite für jede Branche.",
+    quickLinks: "Schnelllinks",
+    home: "Startseite",
+    about: "Über uns",
+    disclosure: "Offenlegung",
+    legal: "Rechtliches",
+    privacyPolicy: "Datenschutzrichtlinie",
+    termsOfService: "Nutzungsbedingungen",
+    affiliateDisclosure: "Affiliate-Offenlegung",
+    allRightsReserved: "Alle Rechte vorbehalten.",
+    industries: "Branchen",
+    sectors: "Branchen",
+    moreSectors: "Weitere Branchen",
+    company: "Unternehmen",
+    aboutUs: "Über uns",
+    sitemap: "Sitemap",
+  },
 } as const;
 
 type Locale = keyof typeof footerLabels;
@@ -88,7 +106,7 @@ function getSectorName(sector: (typeof sectors)[number], locale: Locale): string
 
 export default function Footer() {
   const pathname = usePathname();
-  const locale: Locale = pathname.startsWith("/fr") ? "fr" : pathname.startsWith("/es") ? "es" : pathname.startsWith("/pt") ? "pt" : "en";
+  const locale: Locale = pathname.startsWith("/fr") ? "fr" : pathname.startsWith("/es") ? "es" : pathname.startsWith("/pt") ? "pt" : pathname.startsWith("/de") ? "de" : "en";
   const prefix = locale === "en" ? "" : `/${locale}`;
   const t = footerLabels[locale];
 

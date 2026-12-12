@@ -13,6 +13,7 @@ const headerLabels = {
   fr: { industries: "Secteurs", about: "À propos", disclosure: "Divulgation" },
   es: { industries: "Industrias", about: "Acerca de", disclosure: "Divulgación" },
   pt: { industries: "Setores", about: "Sobre", disclosure: "Divulgação" },
+  de: { industries: "Branchen", about: "Über uns", disclosure: "Offenlegung" },
 } as const;
 
 type Locale = keyof typeof headerLabels;
@@ -29,7 +30,7 @@ function getSectorTagline(sector: (typeof sectors)[number], locale: Locale): str
 
 export default function Header() {
   const pathname = usePathname();
-  const locale: Locale = pathname.startsWith("/fr") ? "fr" : pathname.startsWith("/es") ? "es" : pathname.startsWith("/pt") ? "pt" : "en";
+  const locale: Locale = pathname.startsWith("/fr") ? "fr" : pathname.startsWith("/es") ? "es" : pathname.startsWith("/pt") ? "pt" : pathname.startsWith("/de") ? "de" : "en";
   const prefix = locale === "en" ? "" : `/${locale}`;
   const t = headerLabels[locale];
 

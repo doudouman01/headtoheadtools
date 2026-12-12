@@ -42,6 +42,13 @@ const typeLabelsLocalized: Record<string, Record<Article["type"], string>> = {
     alternatives: "🔄 Alternativas",
     pricing: "💰 Preços",
   },
+  de: {
+    comparison: "⚔️ Vergleich",
+    "best-of": "🏆 Beste",
+    review: "📝 Bewertung",
+    alternatives: "🔄 Alternativen",
+    pricing: "💰 Preise",
+  },
 };
 
 const uiStrings: Record<string, {
@@ -108,6 +115,19 @@ const uiStrings: Record<string, {
     comparisons: "Comparativos",
     comingSoonDetail: "Comparativos detalhados para",
     areOnTheWay: "estão a caminho.",
+  },
+  de: {
+    bestSoftware: "Beste Software für",
+    toolsWeCompare: "Verglichene Tools",
+    showingArticles: "Artikel über",
+    clickToFilter: "Klicken Sie auf ein Tool zum Filtern.",
+    showAll: "Alle anzeigen",
+    comingSoon: "Demnächst Verfügbar",
+    grayTools: "Graue Tools = demnächst verfügbar.",
+    allComparisons: "Alle Vergleiche und Bewertungen",
+    comparisons: "Vergleiche",
+    comingSoonDetail: "Ausführliche Vergleiche für",
+    areOnTheWay: "sind in Arbeit.",
   },
 };
 

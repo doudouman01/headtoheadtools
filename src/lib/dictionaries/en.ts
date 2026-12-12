@@ -54,6 +54,7 @@ const en = {
     es: "Español",
     fr: "Français",
     pt: "Português",
+    de: "Deutsch",
   },
 };
 

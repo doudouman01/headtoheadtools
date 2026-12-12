@@ -5,6 +5,7 @@ const labels = {
   fr: { share: "Partager", post: "Publier" },
   es: { share: "Compartir", post: "Publicar" },
   pt: { share: "Compartilhar", post: "Publicar" },
+  de: { share: "Teilen", post: "Posten" },
 };
 
 export default function ShareButtons({ url, title, locale = "en" }: { url: string; title: string; locale?: string }) {

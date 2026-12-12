@@ -5,7 +5,7 @@ import { sectorArticles } from "@/lib/articles";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.headtoheadtools.com";
   const now = new Date().toISOString();
-  const locales = ["", "/fr", "/es", "/pt"];
+  const locales = ["", "/fr", "/es", "/pt", "/de"];
 
   // Static pages (homepage + about + disclosure per locale)
   const staticPages: MetadataRoute.Sitemap = locales.flatMap((prefix) => [
