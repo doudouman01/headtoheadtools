@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("telehealth")!;
 
 export const metadata: Metadata = {
     title: `Best Software for ${sector.name} — Telemedicine, EHR & Mental Health Practice Tools`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/telehealth" },
+  alternates: getAlternates("/telehealth"),
 };
 
 const articles = [

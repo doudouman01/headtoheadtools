@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "HoneyBook vs Dubsado (2026): Best CRM for Coaches & Therapists",
   description:
     "HoneyBook vs Dubsado compared for coaches, therapists, and wellness professionals. Pricing, workflows, client portals, and which fits your practice.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/coaches/honeybook-vs-dubsado",
-  },
+  alternates: getAlternates("/coaches/honeybook-vs-dubsado"),
 };
 
 export default function HoneyBookVsDubsado() {

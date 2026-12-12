@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Clio vs PracticePanther (2026): Legal Software Compared",
   description:
     "Compare Clio and PracticePanther on pricing, case management, billing, integrations, and trust accounting to find the best legal software for your firm.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/legal/clio-vs-practicepanther",
-  },
+  alternates: getAlternates("/legal/clio-vs-practicepanther"),
 };
 
 export default function ClioVsPracticePantherPage() {

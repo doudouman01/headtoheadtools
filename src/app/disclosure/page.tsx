@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Affiliate Disclosure",
   description:
     "HeadToHeadTools affiliate disclosure — how we earn revenue and how it affects our recommendations.",
-  alternates: { canonical: "https://www.headtoheadtools.com/disclosure" },
+  alternates: getAlternates("/disclosure"),
 };
 
 export default function DisclosurePage() {

@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("cloud-storage")!;
 
 export const metadata: Metadata = {
     title: `Best Software for ${sector.name} — File Storage, Sharing & Team Collaboration`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/cloud-storage" },
+  alternates: getAlternates("/cloud-storage"),
 };
 
 const articles = [

@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Square vs Clover for Restaurants (2026): Which POS Wins?",
   description:
     "Square vs Clover POS for restaurants: pricing, features, hardware, and ease of use compared.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/restaurants/square-vs-clover",
-  },
+  alternates: getAlternates("/restaurants/square-vs-clover"),
 };
 
 export default function SquareVsCloverPage() {

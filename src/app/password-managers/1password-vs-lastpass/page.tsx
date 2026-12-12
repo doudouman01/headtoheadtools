@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "1Password vs LastPass (2026): Best Password Manager?",
   description:
     "1Password vs LastPass compared on security, pricing, features, and ease of use. Find the best password manager for you.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/password-managers/1password-vs-lastpass",
-  },
+  alternates: getAlternates("/password-managers/1password-vs-lastpass"),
 };
 
 export default function OnePasswordVsLastPassPage() {

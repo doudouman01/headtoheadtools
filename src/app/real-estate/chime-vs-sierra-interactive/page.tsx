@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Chime vs Sierra Interactive (2026): Real Estate Platform Comparison — Lead Gen, IDX & CRM",
   description:
     "Chime vs Sierra Interactive for real estate: IDX websites, lead gen, CRM, and pricing compared.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/real-estate/chime-vs-sierra-interactive",
-  },
+  alternates: getAlternates("/real-estate/chime-vs-sierra-interactive"),
 };
 
 export default function ChimeVsSierraInteractivePage() {

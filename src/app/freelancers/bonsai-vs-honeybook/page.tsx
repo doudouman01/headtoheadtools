@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Bonsai vs HoneyBook (2026): Freelancer Business Tools Compared — Pricing, Features & Verdict",
   description:
     "Bonsai vs HoneyBook — an honest comparison of two top freelancer business management platforms. We compare contracts, invoicing, automation, and pricing.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/freelancers/bonsai-vs-honeybook",
-  },
+  alternates: getAlternates("/freelancers/bonsai-vs-honeybook"),
 };
 
 export default function BonsaiVsHoneyBookPage() {

@@ -2,16 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "SimplePractice vs Practice Better (2026): Which Practice Management Platform Wins?",
   description:
     "SimplePractice vs Practice Better for therapists and coaches: pricing, features, and telehealth compared.",
-  alternates: {
-    canonical:
-      "https://www.headtoheadtools.com/coaches/simplepractice-vs-practice-better",
-  },
+  alternates: getAlternates("/coaches/simplepractice-vs-practice-better"),
 };
 
 export default function SimplePracticeVsPracticeBetterPage() {

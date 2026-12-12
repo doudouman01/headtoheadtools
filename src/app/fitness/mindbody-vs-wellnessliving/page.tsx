@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "Mindbody vs WellnessLiving (2026): Gym & Studio Software Compared — Features, Pricing & Verdict",
   description:
     "Mindbody vs WellnessLiving for gyms and studios: pricing, features, and best fit compared.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/fitness/mindbody-vs-wellnessliving",
-  },
+  alternates: getAlternates("/fitness/mindbody-vs-wellnessliving"),
 };
 
 export default function MindbodyVsWellnessLivingPage() {

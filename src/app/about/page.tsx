@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "About Us",
   description:
     "Learn about HeadToHeadTools — who we are and why we build honest SaaS comparisons for professionals.",
-  alternates: { canonical: "https://www.headtoheadtools.com/about" },
+  alternates: getAlternates("/about"),
 };
 
 export default function AboutPage() {

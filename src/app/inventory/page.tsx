@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("inventory")!;
 
 export const metadata: Metadata = {
     title: `Best Software for ${sector.name} — Stock Tracking, Warehousing & Order Management`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/inventory" },
+  alternates: getAlternates("/inventory"),
 };
 
 const articles = [

@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "TalentLMS vs Docebo (2026): Best Corporate LMS Compared",
   description:
     "TalentLMS vs Docebo compared for corporate training. Pricing, features, ease of use, and which LMS fits your company.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/lms-training/talentlms-vs-docebo",
-  },
+  alternates: getAlternates("/lms-training/talentlms-vs-docebo"),
 };
 
 export default function TalentLmsVsDoceboPage() {

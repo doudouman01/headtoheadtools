@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Google Drive vs Dropbox (2026): Which Cloud Storage Wins?",
   description:
     "Google Drive vs Dropbox compared on storage, pricing, file sharing, collaboration, and which works best for your team.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/cloud-storage/google-drive-vs-dropbox",
-  },
+  alternates: getAlternates("/cloud-storage/google-drive-vs-dropbox"),
 };
 
 export default function GoogleDriveVsDropboxPage() {

@@ -1,6 +1,43 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+const notFoundLabels = {
+  en: {
+    title: "Page Not Found",
+    description: "The page you're looking for doesn't exist.",
+    browseAll: "Browse All Comparisons",
+    aboutUs: "About Us",
+  },
+  fr: {
+    title: "Page Non Trouvée",
+    description: "La page que vous recherchez n'existe pas.",
+    browseAll: "Voir Tous les Comparatifs",
+    aboutUs: "À propos",
+  },
+  es: {
+    title: "Página No Encontrada",
+    description: "La página que buscas no existe.",
+    browseAll: "Ver Todas las Comparativas",
+    aboutUs: "Acerca de",
+  },
+  pt: {
+    title: "Página Não Encontrada",
+    description: "A página que você procura não existe.",
+    browseAll: "Ver Todos os Comparativos",
+    aboutUs: "Sobre Nós",
+  },
+} as const;
+
+type Locale = keyof typeof notFoundLabels;
 
 export default function NotFound() {
+  const pathname = usePathname();
+  const locale: Locale = pathname.startsWith("/fr") ? "fr" : pathname.startsWith("/es") ? "es" : pathname.startsWith("/pt") ? "pt" : "en";
+  const prefix = locale === "en" ? "" : `/${locale}`;
+  const t = notFoundLabels[locale];
+
   return (
     <main className="min-h-[60vh] flex items-center justify-center px-4">
       <div className="text-center max-w-lg">
@@ -8,24 +45,23 @@ export default function NotFound() {
           404
         </div>
         <h1 className="text-2xl font-bold text-gray-900 dark:text-white mb-3">
-          Page Not Found
+          {t.title}
         </h1>
         <p className="text-gray-600 dark:text-gray-400 mb-8">
-          This comparison page doesn&apos;t exist or has been moved. Browse our
-          latest software comparisons below.
+          {t.description}
         </p>
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
           <Link
-            href="/"
+            href={`${prefix}/`}
             className="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-medium"
           >
-            Browse All Comparisons
+            {t.browseAll}
           </Link>
           <Link
-            href="/about"
+            href={`${prefix}/about`}
             className="px-6 py-3 bg-white dark:bg-gray-800 text-gray-900 dark:text-white border border-gray-200 dark:border-gray-700 rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors font-medium"
           >
-            About Us
+            {t.aboutUs}
           </Link>
         </div>
       </div>

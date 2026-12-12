@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "NordVPN vs Surfshark (2026): Which VPN Is Better?",
   description:
     "NordVPN vs Surfshark compared on speed, security, pricing, and features. Find the best VPN for privacy and streaming.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/cybersecurity/nordvpn-vs-surfshark",
-  },
+  alternates: getAlternates("/cybersecurity/nordvpn-vs-surfshark"),
 };
 
 export default function NordvpnVsSurfsharkPage() {

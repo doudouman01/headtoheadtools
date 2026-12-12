@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "QuickBooks vs Xero (2026): Which Accounting Software Is Better?",
   description:
     "Compare QuickBooks and Xero on pricing, invoicing, payroll, bank feeds, and reporting to find the best accounting software for your business.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/accounting/quickbooks-vs-xero",
-  },
+  alternates: getAlternates("/accounting/quickbooks-vs-xero"),
 };
 
 export default function QuickBooksVsXeroPage() {

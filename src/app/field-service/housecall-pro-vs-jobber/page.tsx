@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Housecall Pro vs Jobber (2026): Best Field Service Software?",
   description:
     "Compare Housecall Pro and Jobber for field service businesses. Pricing, scheduling, invoicing, and features compared side by side.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/field-service/housecall-pro-vs-jobber",
-  },
+  alternates: getAlternates("/field-service/housecall-pro-vs-jobber"),
 };
 
 export default function HousecallProVsJobberPage() {

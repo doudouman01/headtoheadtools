@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Webflow vs Squarespace (2026): Website Builder Showdown",
   description:
     "Compare Webflow and Squarespace for building websites. Design flexibility, pricing, ease of use, and SEO compared side by side.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/website-builders/webflow-vs-squarespace",
-  },
+  alternates: getAlternates("/website-builders/webflow-vs-squarespace"),
 };
 
 export default function WebflowVsSquarespacePage() {

@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Dubsado vs HoneyBook (2026): Best CRM for Photographers",
   description: "Dubsado vs HoneyBook for photographers: contracts, workflows, pricing, and which CRM fits your business.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/dubsado-vs-honeybook" },
+  alternates: getAlternates("/photographers/dubsado-vs-honeybook"),
 };
 
 export default function DubsadoVsHoneyBook() {

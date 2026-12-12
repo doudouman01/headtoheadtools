@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Toast vs Square for Restaurants (2026): Which POS Is Right for You?",
   description:
     "Toast vs Square POS for restaurants: pricing, features, hardware compared. Which fits best?",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/restaurants/toast-vs-square",
-  },
+  alternates: getAlternates("/restaurants/toast-vs-square"),
 };
 
 export default function ToastVsSquarePage() {

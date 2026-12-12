@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("ai-seo-tools")!;
 
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — AI Writing, SEO Analytics & Content Optimization`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/ai-seo-tools" },
+  alternates: getAlternates("/ai-seo-tools"),
 };
 
 const articles = [

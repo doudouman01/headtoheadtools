@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("password-managers")!;
 
 export const metadata: Metadata = {
     title: `Best Software for ${sector.name} — Password Vaults, Team Security & Credential Sharing`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/password-managers" },
+  alternates: getAlternates("/password-managers"),
 };
 
 const articles = [

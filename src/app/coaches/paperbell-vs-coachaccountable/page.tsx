@@ -2,16 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "Paperbell vs CoachAccountable (2026): Which Coaching Platform Is Right for You?",
   description:
     "Paperbell vs CoachAccountable for coaches: pricing, scheduling, and client management compared.",
-  alternates: {
-    canonical:
-      "https://www.headtoheadtools.com/coaches/paperbell-vs-coachaccountable",
-  },
+  alternates: getAlternates("/coaches/paperbell-vs-coachaccountable"),
 };
 
 export default function PaperbellVsCoachAccountablePage() {

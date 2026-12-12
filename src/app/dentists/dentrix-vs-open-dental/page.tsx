@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Dentrix vs Open Dental (2026): Best Dental Practice Management Software",
   description: "Dentrix vs Open Dental compared for dental practices. Features, pricing, ease of use, and which is best for your clinic.",
-  alternates: { canonical: "https://www.headtoheadtools.com/dentists/dentrix-vs-open-dental" },
+  alternates: getAlternates("/dentists/dentrix-vs-open-dental"),
 };
 
 export default function DentrixVsOpenDental() {

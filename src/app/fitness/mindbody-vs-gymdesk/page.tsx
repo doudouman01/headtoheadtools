@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Mindbody vs Gymdesk (2026): Best Fitness Studio Management Software",
   description: "Mindbody vs Gymdesk compared for gyms and studios. Scheduling, payments, member management, and which fits your fitness business.",
-  alternates: { canonical: "https://www.headtoheadtools.com/fitness/mindbody-vs-gymdesk" },
+  alternates: getAlternates("/fitness/mindbody-vs-gymdesk"),
 };
 
 export default function MindbodyVsGymdesk() {

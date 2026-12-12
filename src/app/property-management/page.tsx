@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("property-management")!;
 
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — Landlord Tools, Tenant Management & Accounting`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/property-management" },
+  alternates: getAlternates("/property-management"),
 };
 
 const articles = [

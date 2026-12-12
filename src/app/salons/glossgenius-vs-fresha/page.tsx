@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "GlossGenius vs Fresha (2026): Salon Software Compared — Pricing, Features & Verdict",
   description:
     "GlossGenius vs Fresha for salons: pricing, booking, payments, and marketing tools compared side by side.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/salons/glossgenius-vs-fresha",
-  },
+  alternates: getAlternates("/salons/glossgenius-vs-fresha"),
 };
 
 export default function GlossGeniusVsFreshaPage() {

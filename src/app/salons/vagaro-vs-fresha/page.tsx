@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Vagaro vs Fresha (2026): Best Booking Software for Salons",
   description:
     "Vagaro vs Fresha for salons and spas: pricing, booking, payments compared. Which platform fits best?",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/salons/vagaro-vs-fresha",
-  },
+  alternates: getAlternates("/salons/vagaro-vs-fresha"),
 };
 
 export default function VagaroVsFresha() {

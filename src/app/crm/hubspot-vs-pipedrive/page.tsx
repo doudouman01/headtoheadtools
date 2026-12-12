@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "HubSpot vs Pipedrive (2026): CRM Comparison for Sales Teams",
   description:
     "Compare HubSpot and Pipedrive on pricing, pipeline management, automation, reporting, and ease of use to find the best CRM for your sales team.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/crm/hubspot-vs-pipedrive",
-  },
+  alternates: getAlternates("/crm/hubspot-vs-pipedrive"),
 };
 
 export default function HubSpotVsPipedrivePage() {

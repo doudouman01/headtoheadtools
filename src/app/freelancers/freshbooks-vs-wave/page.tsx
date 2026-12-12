@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "FreshBooks vs Wave (2026): Best Accounting Software for Freelancers",
   description: "FreshBooks vs Wave compared for freelancers. Invoicing, expense tracking, pricing, tax prep — and which is best for your freelance business.",
-  alternates: { canonical: "https://www.headtoheadtools.com/freelancers/freshbooks-vs-wave" },
+  alternates: getAlternates("/freelancers/freshbooks-vs-wave"),
 };
 
 export default function FreshBooksVsWave() {

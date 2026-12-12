@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "Toast vs TouchBistro (2026): Restaurant POS Showdown — Features, Pricing & Verdict",
   description:
     "Toast vs TouchBistro POS compared: pricing, hardware, features, and which fits your restaurant.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/restaurants/toast-vs-touchbistro",
-  },
+  alternates: getAlternates("/restaurants/toast-vs-touchbistro"),
 };
 
 export default function ToastVsTouchBistroPage() {

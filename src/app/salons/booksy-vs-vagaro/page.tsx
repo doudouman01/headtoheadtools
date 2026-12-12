@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "Booksy vs Vagaro (2026): Salon Booking Software Compared — Pricing, Features & Verdict",
   description:
     "Booksy vs Vagaro for salons: pricing, booking, marketing tools compared. Find the best platform for your business.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/salons/booksy-vs-vagaro",
-  },
+  alternates: getAlternates("/salons/booksy-vs-vagaro"),
 };
 
 export default function BooksyVsVagaroPage() {

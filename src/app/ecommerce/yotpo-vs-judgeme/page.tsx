@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "Yotpo vs Judge.me (2026): Product Review Platforms Compared — Features, Pricing & Verdict",
   description:
     "Yotpo vs Judge.me for e-commerce: product review platforms compared on pricing and features.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/ecommerce/yotpo-vs-judgeme",
-  },
+  alternates: getAlternates("/ecommerce/yotpo-vs-judgeme"),
 };
 
 export default function YotpoVsJudgeMePage() {

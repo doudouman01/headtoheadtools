@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Aftershoot vs Imagen (2026): Best AI Photo Editing & Culling Software",
   description: "Aftershoot vs Imagen compared for photographers. AI culling, editing, retouching, pricing models, cloud vs local, and which saves you more time.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/aftershoot-vs-imagen" },
+  alternates: getAlternates("/photographers/aftershoot-vs-imagen"),
 };
 
 export default function AftershootVsImagen() {

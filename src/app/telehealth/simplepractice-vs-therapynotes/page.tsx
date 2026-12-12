@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "SimplePractice vs TherapyNotes (2026): Best for Therapists?",
   description:
     "SimplePractice vs TherapyNotes compared for mental health practices. EHR, telehealth, billing, and which fits yours.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/telehealth/simplepractice-vs-therapynotes",
-  },
+  alternates: getAlternates("/telehealth/simplepractice-vs-therapynotes"),
 };
 
 export default function SimplePracticeVsTherapyNotesPage() {

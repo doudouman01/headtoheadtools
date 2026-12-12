@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("lms-training")!;
 
 export const metadata: Metadata = {
     title: `Best Software for ${sector.name} — Employee Training, Compliance & Learning Platforms`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/lms-training" },
+  alternates: getAlternates("/lms-training"),
 };
 
 const articles = [

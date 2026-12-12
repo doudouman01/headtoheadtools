@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("project-management")!;
 
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — Task Tracking, Collaboration & Workflows`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/project-management" },
+  alternates: getAlternates("/project-management"),
 };
 
 const articles = [

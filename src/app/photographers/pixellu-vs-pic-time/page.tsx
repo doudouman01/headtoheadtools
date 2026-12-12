@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Pixellu vs Pic-Time (2026): Best Gallery & Album Design for Photographers",
   description: "Pixellu vs Pic-Time compared: album design, gallery delivery, pricing, and which serves your photography workflow best.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/pixellu-vs-pic-time" },
+  alternates: getAlternates("/photographers/pixellu-vs-pic-time"),
 };
 
 export default function PixelluVsPicTime() {

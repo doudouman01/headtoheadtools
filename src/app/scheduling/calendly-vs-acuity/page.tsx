@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Calendly vs Acuity Scheduling (2026): Best Booking Tool?",
   description:
     "Calendly vs Acuity compared for scheduling. Pricing, booking flows, payments, integrations, and which tool fits your business.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/scheduling/calendly-vs-acuity",
-  },
+  alternates: getAlternates("/scheduling/calendly-vs-acuity"),
 };
 
 export default function CalendlyVsAcuityPage() {

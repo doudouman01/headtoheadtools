@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "Zen Planner vs Glofox (2026): Gym Management Software Compared — Features, Pricing & Verdict",
   description:
     "Zen Planner vs Glofox for gyms and studios: pricing, features, and best fit compared.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/fitness/zen-planner-vs-glofox",
-  },
+  alternates: getAlternates("/fitness/zen-planner-vs-glofox"),
 };
 
 export default function ZenPlannerVsGlofoxPage() {

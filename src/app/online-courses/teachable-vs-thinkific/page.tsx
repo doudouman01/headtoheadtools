@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Teachable vs Thinkific (2026): Best Online Course Platform?",
   description:
     "Compare Teachable and Thinkific on pricing, course builder, transaction fees, marketing tools, and community features for course creators.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/online-courses/teachable-vs-thinkific",
-  },
+  alternates: getAlternates("/online-courses/teachable-vs-thinkific"),
 };
 
 export default function TeachableVsThinkificPage() {

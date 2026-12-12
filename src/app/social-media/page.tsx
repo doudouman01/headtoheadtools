@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("social-media")!;
 
 export const metadata: Metadata = {
     title: `Best Software for ${sector.name} — Scheduling, Analytics & Social Publishing`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/social-media" },
+  alternates: getAlternates("/social-media"),
 };
 
 const articles = [

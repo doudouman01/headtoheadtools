@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "DocuSign vs PandaDoc (2026): E-Signature Software Compared",
   description:
     "DocuSign vs PandaDoc compared on e-signatures, proposals, pricing, and document workflows for businesses.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/esignature/docusign-vs-pandadoc",
-  },
+  alternates: getAlternates("/esignature/docusign-vs-pandadoc"),
 };
 
 export default function DocuSignVsPandaDocPage() {

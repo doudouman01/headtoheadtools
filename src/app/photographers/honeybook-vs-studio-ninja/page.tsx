@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "HoneyBook vs Studio Ninja (2026): Best CRM for Photographers",
   description: "HoneyBook vs Studio Ninja for photographers. Booking, invoicing, automation, and which CRM fits your photography workflow.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/honeybook-vs-studio-ninja" },
+  alternates: getAlternates("/photographers/honeybook-vs-studio-ninja"),
 };
 
 export default function HoneyBookVsStudioNinja() {

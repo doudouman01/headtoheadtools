@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Buffer vs Hootsuite (2026): Which Social Media Tool Wins?",
   description:
     "Buffer vs Hootsuite compared on pricing, scheduling, analytics, and team features. Find the best social media tool for your business.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/social-media/buffer-vs-hootsuite",
-  },
+  alternates: getAlternates("/social-media/buffer-vs-hootsuite"),
 };
 
 export default function BufferVsHootsuitePage() {

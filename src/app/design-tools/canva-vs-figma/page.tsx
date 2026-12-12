@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Canva vs Figma (2026): Which Design Tool Should You Use?",
   description:
     "Canva vs Figma compared for design. Pricing, features, collaboration, templates, and which tool fits your creative needs.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/design-tools/canva-vs-figma",
-  },
+  alternates: getAlternates("/design-tools/canva-vs-figma"),
 };
 
 export default function CanvaVsFigmaPage() {

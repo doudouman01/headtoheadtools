@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Semrush vs Ahrefs (2026): Which SEO Tool Is Worth It?",
   description:
     "Compare Semrush and Ahrefs for SEO. Keyword research, backlink analysis, site audits, and pricing compared side by side.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/ai-seo-tools/semrush-vs-ahrefs",
-  },
+  alternates: getAlternates("/ai-seo-tools/semrush-vs-ahrefs"),
 };
 
 export default function SemrushVsAhrefsPage() {

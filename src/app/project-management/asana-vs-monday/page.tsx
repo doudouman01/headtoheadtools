@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Asana vs Monday.com (2026): Project Management Showdown",
   description:
     "Compare Asana and Monday.com on pricing, task management, views, automations, and ease of use to pick the right project management tool for your team.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/project-management/asana-vs-monday",
-  },
+  alternates: getAlternates("/project-management/asana-vs-monday"),
 };
 
 export default function AsanaVsMondayPage() {

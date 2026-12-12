@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Descript vs Riverside (2026): Best Tool for Podcasters?",
   description:
     "Descript vs Riverside compared for podcasters and creators. Recording, editing, AI features, pricing, and which tool you need.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/video-podcast/descript-vs-riverside",
-  },
+  alternates: getAlternates("/video-podcast/descript-vs-riverside"),
 };
 
 export default function DescriptVsRiversidePage() {

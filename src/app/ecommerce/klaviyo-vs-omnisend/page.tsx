@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Klaviyo vs Omnisend (2026): Best Email Marketing for E-Commerce",
   description: "Klaviyo vs Omnisend compared for e-commerce stores. Email automation, SMS, pricing, and which platform grows your online store faster.",
-  alternates: { canonical: "https://www.headtoheadtools.com/ecommerce/klaviyo-vs-omnisend" },
+  alternates: getAlternates("/ecommerce/klaviyo-vs-omnisend"),
 };
 
 export default function KlaviyoVsOmnisend() {

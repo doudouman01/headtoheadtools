@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Cin7 vs Zoho Inventory (2026): Inventory Software Compared",
   description:
     "Cin7 vs Zoho Inventory compared on pricing, features, multichannel selling, and scalability for small business inventory.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/inventory/cin7-vs-zoho-inventory",
-  },
+  alternates: getAlternates("/inventory/cin7-vs-zoho-inventory"),
 };
 
 export default function Cin7VsZohoInventoryPage() {

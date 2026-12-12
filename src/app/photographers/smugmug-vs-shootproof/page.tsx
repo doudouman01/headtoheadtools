@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "SmugMug vs ShootProof (2026): Best Photo Platform for Sales & Storage",
   description: "SmugMug vs ShootProof compared: print sales, storage, portfolio sites, pricing, and which fits your photography business.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/smugmug-vs-shootproof" },
+  alternates: getAlternates("/photographers/smugmug-vs-shootproof"),
 };
 
 export default function SmugMugVsShootProof() {

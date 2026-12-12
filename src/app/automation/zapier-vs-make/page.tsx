@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Zapier vs Make (2026): Best Workflow Automation Tool?",
   description:
     "Zapier vs Make compared on pricing, integrations, complexity, and automation power. Find the right tool for your workflows.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/automation/zapier-vs-make",
-  },
+  alternates: getAlternates("/automation/zapier-vs-make"),
 };
 
 export default function ZapierVsMakePage() {

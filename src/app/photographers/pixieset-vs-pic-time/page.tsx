@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Pixieset vs Pic-Time (2026): Best Client Gallery for Photographers",
   description: "Pixieset vs Pic-Time compared for photographers. Gallery design, pricing, print sales, storage, and which platform best showcases your work.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/pixieset-vs-pic-time" },
+  alternates: getAlternates("/photographers/pixieset-vs-pic-time"),
 };
 
 export default function PixiesetVsPicTime() {

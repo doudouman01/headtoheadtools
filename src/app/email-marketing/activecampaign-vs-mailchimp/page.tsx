@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "ActiveCampaign vs Mailchimp (2026): Which Email Tool Wins?",
   description:
     "Compare ActiveCampaign and Mailchimp on pricing, automation, CRM, and deliverability to find the best email marketing platform for your business.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/email-marketing/activecampaign-vs-mailchimp",
-  },
+  alternates: getAlternates("/email-marketing/activecampaign-vs-mailchimp"),
 };
 
 export default function ActiveCampaignVsMailchimpPage() {

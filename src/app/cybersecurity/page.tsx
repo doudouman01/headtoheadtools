@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("cybersecurity")!;
 
 export const metadata: Metadata = {
     title: `Best Software for ${sector.name} — Security, VPN, Antivirus & Password Management`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/cybersecurity" },
+  alternates: getAlternates("/cybersecurity"),
 };
 
 const articles = [

@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Zendesk vs Freshdesk (2026): Help Desk Software Compared",
   description:
     "Compare Zendesk and Freshdesk for customer support. Pricing, ticketing, automation, and omnichannel features compared side by side.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/helpdesk/zendesk-vs-freshdesk",
-  },
+  alternates: getAlternates("/helpdesk/zendesk-vs-freshdesk"),
 };
 
 export default function ZendeskVsFreshdeskPage() {

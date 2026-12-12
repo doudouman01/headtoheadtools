@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("website-builders")!;
 
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — Website Creation, CMS & Web Hosting`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/website-builders" },
+  alternates: getAlternates("/website-builders"),
 };
 
 const articles = [

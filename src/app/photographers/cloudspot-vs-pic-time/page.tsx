@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "CloudSpot vs Pic-Time (2026): Best Gallery Platform for Photographers",
   description: "CloudSpot vs Pic-Time for photographers. Gallery design, e-commerce, pricing, and which delivery platform fits your business.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/cloudspot-vs-pic-time" },
+  alternates: getAlternates("/photographers/cloudspot-vs-pic-time"),
 };
 
 export default function CloudSpotVsPicTime() {

@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "CareStack vs Curve Dental (2026): Cloud Dental Software Compared — Features, Pricing & Verdict",
   description:
     "CareStack vs Curve Dental: cloud-based dental software compared on pricing, features, and best fit.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/dentists/carestack-vs-curve-dental",
-  },
+  alternates: getAlternates("/dentists/carestack-vs-curve-dental"),
 };
 
 export default function CareStackVsCurveDentalPage() {

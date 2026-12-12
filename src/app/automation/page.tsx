@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("automation")!;
 
 export const metadata: Metadata = {
     title: `Best Software for ${sector.name} — No-Code Automation, Integrations & RPA`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/automation" },
+  alternates: getAlternates("/automation"),
 };
 
 const articles = [

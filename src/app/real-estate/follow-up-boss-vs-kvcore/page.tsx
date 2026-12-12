@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Follow Up Boss vs kvCORE (2026): Best CRM for Real Estate Agents",
   description:
     "Follow Up Boss vs kvCORE compared for real estate agents and teams. Lead management, automation, pricing, and which CRM fits your business model.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/real-estate/follow-up-boss-vs-kvcore",
-  },
+  alternates: getAlternates("/real-estate/follow-up-boss-vs-kvcore"),
 };
 
 export default function FUBvsKvcore() {

@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Pic-Time vs ShootProof (2026): Best Photo Gallery for Photographers",
   description: "Pic-Time vs ShootProof compared: gallery design, print sales, pricing, and which platform fits your photography business.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/pic-time-vs-shootproof" },
+  alternates: getAlternates("/photographers/pic-time-vs-shootproof"),
 };
 
 export default function PicTimeVsShootProof() {

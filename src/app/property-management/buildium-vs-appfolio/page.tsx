@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Buildium vs AppFolio (2026): Property Management Software Compared",
   description:
     "Compare Buildium and AppFolio for property management. Pricing, features, tenant screening, and rent collection compared side by side.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/property-management/buildium-vs-appfolio",
-  },
+  alternates: getAlternates("/property-management/buildium-vs-appfolio"),
 };
 
 export default function BuildiumVsAppfolioPage() {

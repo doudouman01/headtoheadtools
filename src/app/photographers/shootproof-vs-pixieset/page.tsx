@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "ShootProof vs Pixieset (2026): Best Online Gallery for Photographers",
   description: "ShootProof vs Pixieset compared for photographers. Client galleries, print sales, pricing, storage, and which platform helps you sell more prints.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/shootproof-vs-pixieset" },
+  alternates: getAlternates("/photographers/shootproof-vs-pixieset"),
 };
 
 export default function ShootProofVsPixieset() {

@@ -2,14 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Gusto vs ADP (2026): Payroll & HR Software Compared",
   description:
     "Compare Gusto and ADP for payroll and HR. Pricing, payroll features, benefits, onboarding, and compliance compared side by side.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/hr-payroll/gusto-vs-adp",
-  },
+  alternates: getAlternates("/hr-payroll/gusto-vs-adp"),
 };
 
 export default function GustoVsAdpPage() {

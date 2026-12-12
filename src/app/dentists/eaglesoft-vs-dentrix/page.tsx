@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "Eaglesoft vs Dentrix (2026): Which Dental Software Is Right for Your Practice?",
   description:
     "Eaglesoft vs Dentrix: the two leading dental practice management systems compared on features and pricing.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/dentists/eaglesoft-vs-dentrix",
-  },
+  alternates: getAlternates("/dentists/eaglesoft-vs-dentrix"),
 };
 
 export default function EaglesoftVsDentrixPage() {

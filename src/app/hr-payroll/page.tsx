@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import { getSector } from "@/lib/sectors";
 import SectorHub from "@/components/SectorHub";
+import { getAlternates } from "@/lib/hreflang";
 
 const sector = getSector("hr-payroll")!;
 
 export const metadata: Metadata = {
   title: `Best Software for ${sector.name} — HR Management, Payroll & Employee Onboarding`,
   description: sector.description,
-  alternates: { canonical: "https://www.headtoheadtools.com/hr-payroll" },
+  alternates: getAlternates("/hr-payroll"),
 };
 
 const articles = [

@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Lightroom vs Capture One (2026): Best Photo Editing Software",
   description: "Lightroom vs Capture One for photographers: RAW processing, color grading, pricing, and best fit.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/lightroom-vs-capture-one" },
+  alternates: getAlternates("/photographers/lightroom-vs-capture-one"),
 };
 
 export default function LightroomVsCaptureOne() {

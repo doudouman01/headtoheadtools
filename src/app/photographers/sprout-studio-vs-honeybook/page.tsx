@@ -3,11 +3,12 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import CtaButton from "@/components/CtaButton";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title: "Sprout Studio vs HoneyBook (2026): Best All-in-One for Photographers",
   description: "Sprout Studio vs HoneyBook compared: CRM, galleries, booking, and which all-in-one platform fits your photography business.",
-  alternates: { canonical: "https://www.headtoheadtools.com/photographers/sprout-studio-vs-honeybook" },
+  alternates: getAlternates("/photographers/sprout-studio-vs-honeybook"),
 };
 
 export default function SproutStudioVsHoneyBook() {

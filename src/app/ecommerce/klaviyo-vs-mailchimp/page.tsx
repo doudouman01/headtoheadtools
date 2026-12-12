@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
+import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
   title:
     "Klaviyo vs Mailchimp (2026): E-commerce Email Marketing Compared — Features, Pricing & Verdict",
   description:
     "Klaviyo vs Mailchimp for e-commerce: pricing, automation, and features compared side by side.",
-  alternates: {
-    canonical: "https://www.headtoheadtools.com/ecommerce/klaviyo-vs-mailchimp",
-  },
+  alternates: getAlternates("/ecommerce/klaviyo-vs-mailchimp"),
 };
 
 export default function KlaviyoVsMailchimpPage() {
