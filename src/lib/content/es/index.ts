@@ -719,8 +719,8 @@ registerArticleContent({
       title: "Profundiza: Domina la IA para tu Practica Inmobiliaria",
       description: "AI Express — Agentes Inmobiliarios cubre 66 prompts accionables, 5 flujos de trabajo comprobados y casos reales para generacion de leads, descripciones de propiedades, analisis de mercado y seguimiento de clientes.",
       links: [
-        { label: "Edicion Kindle", url: "https://www.amazon.com/dp/B0GY1LMFQM?tag=mypagematch20-20", primary: true },
-        { label: "Edicion Paperback", url: "https://www.amazon.com/dp/B0HQD3BD82?tag=mypagematch20-20" },
+        { label: "Edicion Kindle", url: "https://www.amazon.es/dp/B0GY1LMFQM?tag=mypagematches-21", primary: true },
+        { label: "Edicion Paperback", url: "https://www.amazon.es/dp/B0HQD3BD82?tag=mypagematches-21" },
       ],
       colorClass: "bg-indigo-50 border-indigo-200",
     },
@@ -803,8 +803,8 @@ registerArticleContent({
       title: "Profundiza: Domina la IA para tu Practica Inmobiliaria",
       description: "AI Express — Agentes Inmobiliarios te da 66 prompts listos para usar, 5 flujos de trabajo completos y casos reales para conversion de leads, marketing de propiedades y analisis de mercado.",
       links: [
-        { label: "Edicion Kindle", url: "https://www.amazon.com/dp/B0GY1LMFQM?tag=mypagematch20-20", primary: true },
-        { label: "Edicion Paperback", url: "https://www.amazon.com/dp/B0HQD3BD82?tag=mypagematch20-20" },
+        { label: "Edicion Kindle", url: "https://www.amazon.es/dp/B0GY1LMFQM?tag=mypagematches-21", primary: true },
+        { label: "Edicion Paperback", url: "https://www.amazon.es/dp/B0HQD3BD82?tag=mypagematches-21" },
       ],
       colorClass: "bg-indigo-50 border-indigo-200",
     },
@@ -887,8 +887,8 @@ registerArticleContent({
       title: "Profundiza: Domina la IA para tu Practica Inmobiliaria",
       description: "AI Express — Agentes Inmobiliarios entrega 66 prompts listos para usar, 5 flujos de trabajo completos y casos reales para automatizar listados, cultivo de leads, informes de mercado y comunicaciones con clientes.",
       links: [
-        { label: "Edicion Kindle", url: "https://www.amazon.com/dp/B0GY1LMFQM?tag=mypagematch20-20", primary: true },
-        { label: "Edicion Paperback", url: "https://www.amazon.com/dp/B0HQD3BD82?tag=mypagematch20-20" },
+        { label: "Edicion Kindle", url: "https://www.amazon.es/dp/B0GY1LMFQM?tag=mypagematches-21", primary: true },
+        { label: "Edicion Paperback", url: "https://www.amazon.es/dp/B0HQD3BD82?tag=mypagematches-21" },
       ],
       colorClass: "bg-indigo-50 border-indigo-200",
     },
@@ -2476,7 +2476,7 @@ registerArticleContent({
     toolB: { icon: "💙", title: "Xero es mejor para:", items: ["Negocios internacionales con necesidades multi-moneda", "Equipos en crecimiento que necesitan acceso ilimitado de usuarios", "Negocios de servicios y consultores", "Startups buscando contabilidad accesible", "Negocios en UK, Australia o Nueva Zelanda"], colorClass: "bg-blue-50 border-blue-200" },
   },
   promos: [
-    { type: "book", title: "Domina la IA para tu Practica Financiera", description: "AI for Financial Advisors: 66 prompts listos para usar, 5 flujos de trabajo y casos de estudio para analisis financiero y reportes.", links: [{ label: "Edicion Kindle", url: "https://www.amazon.com/dp/B0HNNXQQ5Y?tag=mypagematch20-20", primary: true }, { label: "Edicion Tapa Blanda", url: "https://www.amazon.com/dp/B0HNJ5SRJS?tag=mypagematch20-20" }], colorClass: "bg-indigo-50 border-indigo-200" },
+    { type: "book", title: "Domina la IA para tu Practica Financiera", description: "AI for Financial Advisors: 66 prompts listos para usar, 5 flujos de trabajo y casos de estudio para analisis financiero y reportes.", links: [{ label: "Edicion Kindle", url: "https://www.amazon.es/dp/B0HNNXQQ5Y?tag=mypagematches-21", primary: true }, { label: "Edicion Tapa Blanda", url: "https://www.amazon.es/dp/B0HNJ5SRJS?tag=mypagematches-21" }], colorClass: "bg-indigo-50 border-indigo-200" },
     { type: "toolcraftkit", title: "Herramientas Gratuitas de Facturacion y Negocios", description: "¿Necesitas enviar una factura o calcular nomina ahora? Prueba estas herramientas gratuitas sin registro.", links: [{ label: "Generador de Facturas", url: "https://toolcraftkit.com/tools/invoice-generator" }, { label: "Calculadora de Nomina", url: "https://toolcraftkit.com/tools/paycheck-calculator" }, { label: "Conversor de Monedas", url: "https://toolcraftkit.com/tools/currency-converter" }], colorClass: "bg-slate-50 border-slate-200" },
   ],
   finalVerdict: {
@@ -2654,7 +2654,7 @@ registerArticleContent({
     toolB: { icon: "🐾", title: "PracticePanther es mejor para:", items: ["Abogados solos y bufetes pequeños (1-4 abogados)", "Firmas que priorizan facilidad de uso", "Practicas que quieren configuracion y onboarding mas rapidos", "Bufetes conscientes del costo en el nivel medio", "Firmas que necesitan procesamiento de pagos integrado"], colorClass: "bg-amber-50 border-amber-200" },
   },
   promos: [
-    { type: "book", title: "Domina la IA para tu Practica Legal", description: "AI Express — Lawyers: 66 prompts, 5 flujos de trabajo y casos reales para automatizar investigacion, redaccion y facturacion cumpliendo con etica ABA.", links: [{ label: "Edicion Kindle", url: "https://www.amazon.com/dp/B0HSH3L9YM?tag=mypagematch20-20", primary: true }, { label: "Edicion Tapa Blanda", url: "https://www.amazon.com/dp/B0HS9FZJRQ?tag=mypagematch20-20" }], colorClass: "bg-indigo-50 border-indigo-200" },
+    { type: "book", title: "Domina la IA para tu Practica Legal", description: "AI Express — Lawyers: 66 prompts, 5 flujos de trabajo y casos reales para automatizar investigacion, redaccion y facturacion cumpliendo con etica ABA.", links: [{ label: "Edicion Kindle", url: "https://www.amazon.es/dp/B0HSH3L9YM?tag=mypagematches-21", primary: true }, { label: "Edicion Tapa Blanda", url: "https://www.amazon.es/dp/B0HS9FZJRQ?tag=mypagematches-21" }], colorClass: "bg-indigo-50 border-indigo-200" },
     { type: "toolcraftkit", title: "Herramientas Legales Gratuitas", description: "¿Necesitas documentos legales rapidos? Prueba estas herramientas gratuitas sin registro.", links: [{ label: "Generador de NDA", url: "https://toolcraftkit.com/tools/nda-generator" }, { label: "Generador de Politica de Privacidad", url: "https://toolcraftkit.com/tools/privacy-policy-generator" }, { label: "Generador de Contratos", url: "https://toolcraftkit.com/tools/contract-template-generator" }, { label: "Generador de Aviso Legal", url: "https://toolcraftkit.com/tools/legal-disclaimer-generator" }], colorClass: "bg-slate-50 border-slate-200" },
   ],
   finalVerdict: {
@@ -2943,7 +2943,7 @@ registerArticleContent({
     toolB: { icon: "🔵", title: "ADP es mejor para:", items: ["Empresas medianas con 50+ empleados", "Operaciones multi-estado o internacionales", "Negocios que necesitan soporte de RH dedicado", "Empresas con necesidades complejas de cumplimiento", "Organizaciones que quieren integraciones empresariales"], colorClass: "bg-gray-50 border-gray-200" },
   },
   promos: [
-    { type: "book", title: "Domina la IA para Profesionales de RH", description: "AI Express — HR Professionals: 66 prompts, 5 flujos de trabajo y casos reales para adquisicion de talento, onboarding, cumplimiento y engagement.", links: [{ label: "Edicion Kindle", url: "https://www.amazon.com/dp/B0HQYF99Q2?tag=mypagematch20-20", primary: true }, { label: "Edicion Tapa Blanda", url: "https://www.amazon.com/dp/B0HRW2K2J8?tag=mypagematch20-20" }], colorClass: "bg-indigo-50 border-indigo-200" },
+    { type: "book", title: "Domina la IA para Profesionales de RH", description: "AI Express — HR Professionals: 66 prompts, 5 flujos de trabajo y casos reales para adquisicion de talento, onboarding, cumplimiento y engagement.", links: [{ label: "Edicion Kindle", url: "https://www.amazon.es/dp/B0HQYF99Q2?tag=mypagematches-21", primary: true }, { label: "Edicion Tapa Blanda", url: "https://www.amazon.es/dp/B0HRW2K2J8?tag=mypagematches-21" }], colorClass: "bg-indigo-50 border-indigo-200" },
     { type: "toolcraftkit", title: "Herramientas Gratuitas de Nomina y RH", description: "¿Necesitas una estimacion rapida de cheque o documentos de empleo? Prueba estas herramientas gratuitas.", links: [{ label: "Calculadora de Nomina", url: "https://toolcraftkit.com/tools/paycheck-calculator" }, { label: "Generador de NDA", url: "https://toolcraftkit.com/tools/nda-generator" }, { label: "Generador de Contratos", url: "https://toolcraftkit.com/tools/contract-template-generator" }], colorClass: "bg-slate-50 border-slate-200" },
   ],
   finalVerdict: {
@@ -3588,7 +3588,7 @@ registerArticleContent({
     toolB: { icon: "📋", title: "TherapyNotes es mejor para:", items: ["Practicas con muchos seguros facturando multiples aseguradoras", "Clinicos que necesitan documentacion clinica detallada", "Practicas grupales escalando por clinico", "Practicantes que ven clientes principalmente en persona", "Practicas que priorizan eficiencia en gestion de reclamos"], colorClass: "bg-teal-50 border-teal-200" },
   },
   promos: [
-    { type: "book", title: "Domina la IA para tu Practica Clinica", description: "AI Express — Nurses: 66 prompts, 5 flujos de trabajo y casos reales para documentacion de pacientes, planificacion de atencion y comunicacion clinica con cumplimiento HIPAA.", links: [{ label: "Edicion Kindle", url: "https://www.amazon.com/dp/B0HS2FLDKQ?tag=mypagematch20-20", primary: true }, { label: "Edicion Tapa Blanda", url: "https://www.amazon.com/dp/B0HS44B416?tag=mypagematch20-20" }], colorClass: "bg-indigo-50 border-indigo-200" },
+    { type: "book", title: "Domina la IA para tu Practica Clinica", description: "AI Express — Nurses: 66 prompts, 5 flujos de trabajo y casos reales para documentacion de pacientes, planificacion de atencion y comunicacion clinica con cumplimiento HIPAA.", links: [{ label: "Edicion Kindle", url: "https://www.amazon.es/dp/B0HS2FLDKQ?tag=mypagematches-21", primary: true }, { label: "Edicion Tapa Blanda", url: "https://www.amazon.es/dp/B0HS44B416?tag=mypagematches-21" }], colorClass: "bg-indigo-50 border-indigo-200" },
   ],
   finalVerdict: {
     text: "SimplePractice ofrece la plataforma mas completa y moderna con telesalud, sitio web, app movil y experiencia del cliente como funciones de primera clase. TherapyNotes ofrece el sistema mas robusto de facturacion de seguros y documentacion clinica para practicas donde estas funciones impulsan las operaciones diarias.",
