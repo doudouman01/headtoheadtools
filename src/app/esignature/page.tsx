@@ -19,6 +19,20 @@ const articles = [
       "Compare e-signatures, proposals, document workflows, and pricing to find the best tool for your business.",
     type: "comparison" as const,
   },
+  {
+    slug: "adobe-sign-vs-docusign",
+    title: "Adobe Sign vs DocuSign (2026): E-Signature Platforms Compared",
+    excerpt:
+      "Adobe's Creative Cloud integration vs DocuSign's market leadership — features, pricing, and compliance compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "hellosign-vs-docusign",
+    title: "HelloSign vs DocuSign (2026): Simple vs Enterprise E-Signatures",
+    excerpt:
+      "Dropbox Sign's simplicity vs DocuSign's enterprise power — pricing, API, templates, and ease of use compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function EsignaturePagePage() {

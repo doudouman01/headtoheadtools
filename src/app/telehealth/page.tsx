@@ -19,6 +19,20 @@ const articles = [
       "Compare telehealth, EHR, billing, and practice management tools for mental health professionals.",
     type: "comparison" as const,
   },
+  {
+    slug: "doxy-me-vs-simplepractice",
+    title: "Doxy.me vs SimplePractice (2026): Telehealth Platforms Compared",
+    excerpt:
+      "Doxy.me's free video platform vs SimplePractice's all-in-one EHR — HIPAA compliance, pricing, and features compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "jane-vs-therapynotes",
+    title: "Jane App vs TherapyNotes (2026): Best for Health Practitioners?",
+    excerpt:
+      "Jane's multi-discipline approach vs TherapyNotes' mental health focus — scheduling, billing, and charting compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function TelehealthPagePage() {

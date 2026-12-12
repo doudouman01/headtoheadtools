@@ -19,6 +19,20 @@ const articles = [
       "Compare recording quality, text-based editing, AI features, and pricing for podcasters and video creators.",
     type: "comparison" as const,
   },
+  {
+    slug: "streamyard-vs-riverside",
+    title: "StreamYard vs Riverside (2026): Best for Live & Recorded Shows?",
+    excerpt:
+      "StreamYard's live streaming focus vs Riverside's studio-quality recording — features, pricing, and use cases compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "squadcast-vs-riverside",
+    title: "SquadCast vs Riverside (2026): Remote Recording Compared",
+    excerpt:
+      "SquadCast's Descript integration vs Riverside's all-in-one studio — audio quality, pricing, and editing tools compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function VideoPodcastPagePage() {

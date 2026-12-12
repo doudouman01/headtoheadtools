@@ -19,6 +19,20 @@ const articles = [
       "Compare design flexibility, pricing, CMS, e-commerce, and ease of use to find the right website builder for your project.",
     type: "comparison" as const,
   },
+  {
+    slug: "wix-vs-squarespace",
+    title: "Wix vs Squarespace (2026): Which Website Builder Is Better?",
+    excerpt:
+      "Wix's drag-and-drop freedom vs Squarespace's polished templates — pricing, SEO, e-commerce, and design compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "wordpress-vs-webflow",
+    title: "WordPress vs Webflow (2026): CMS Platforms Compared",
+    excerpt:
+      "WordPress's plugin ecosystem vs Webflow's visual development — hosting, flexibility, and pricing compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function WebsiteBuildersPage() {

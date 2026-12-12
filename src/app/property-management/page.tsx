@@ -19,6 +19,20 @@ const articles = [
       "Compare pricing, tenant screening, rent collection, and accounting features for landlords and property managers.",
     type: "comparison" as const,
   },
+  {
+    slug: "rentmanager-vs-buildium",
+    title: "Rent Manager vs Buildium (2026): Property Software Compared",
+    excerpt:
+      "Rent Manager's customization vs Buildium's simplicity — accounting, maintenance tracking, and pricing compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "propertyware-vs-appfolio",
+    title: "Propertyware vs AppFolio (2026): Best for Single-Family Rentals?",
+    excerpt:
+      "Propertyware's single-family focus vs AppFolio's versatility — pricing, portals, and management tools compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function PropertyManagementPage() {

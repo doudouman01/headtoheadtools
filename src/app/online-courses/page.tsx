@@ -19,6 +19,20 @@ const articles = [
       "Compare course builders, pricing, payment processing, and community features to choose the right platform for your online courses.",
     type: "comparison" as const,
   },
+  {
+    slug: "kajabi-vs-teachable",
+    title: "Kajabi vs Teachable (2026): All-in-One vs Course-Focused",
+    excerpt:
+      "Kajabi's marketing suite vs Teachable's course simplicity — pricing, funnels, community, and monetization compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "podia-vs-thinkific",
+    title: "Podia vs Thinkific (2026): Best Platform for Course Creators?",
+    excerpt:
+      "Podia's simplicity vs Thinkific's customization — digital downloads, memberships, and pricing compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function OnlineCoursesPage() {

@@ -19,6 +19,20 @@ const articles = [
       "Compare case management, billing, integrations, and client portals to find the best practice management software for your law firm.",
     type: "comparison" as const,
   },
+  {
+    slug: "mycase-vs-clio",
+    title: "MyCase vs Clio (2026): Legal Practice Management Compared",
+    excerpt:
+      "MyCase's built-in payments vs Clio's integration ecosystem — case management, billing, and client communication compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "smokeball-vs-practicepanther",
+    title: "Smokeball vs PracticePanther (2026): Best for Small Law Firms?",
+    excerpt:
+      "Smokeball's automatic time tracking vs PracticePanther's flexibility — billing, document management, and pricing compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function LegalPage() {

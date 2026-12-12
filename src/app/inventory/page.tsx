@@ -19,6 +19,20 @@ const articles = [
       "Compare multichannel selling, pricing, warehouse management, and scalability for small business inventory.",
     type: "comparison" as const,
   },
+  {
+    slug: "fishbowl-vs-cin7",
+    title: "Fishbowl vs Cin7 (2026): Inventory Management Compared",
+    excerpt:
+      "Fishbowl's QuickBooks integration vs Cin7's multichannel power — warehouse management, pricing, and scalability compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "inflow-vs-zoho-inventory",
+    title: "inFlow vs Zoho Inventory (2026): Best for Small Business?",
+    excerpt:
+      "inFlow's desktop simplicity vs Zoho's cloud ecosystem — order management, pricing, and integrations compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function InventoryPagePage() {

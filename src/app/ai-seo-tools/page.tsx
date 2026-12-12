@@ -19,6 +19,20 @@ const articles = [
       "Compare keyword research, backlink analysis, site audits, and pricing to find the best SEO tool for your digital marketing needs.",
     type: "comparison" as const,
   },
+  {
+    slug: "moz-vs-semrush",
+    title: "Moz vs Semrush (2026): Which SEO Platform Wins?",
+    excerpt:
+      "Moz's beginner-friendly approach vs Semrush's all-in-one power — keyword research, site audits, and rank tracking compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "surfer-seo-vs-clearscope",
+    title: "Surfer SEO vs Clearscope (2026): Best Content Optimization Tool?",
+    excerpt:
+      "Surfer SEO's data-driven editor vs Clearscope's simplicity — content scoring, NLP analysis, and pricing compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function AiSeoToolsPage() {

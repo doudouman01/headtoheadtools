@@ -19,6 +19,20 @@ const articles = [
       "Compare booking flows, payments, integrations, and pricing to find the right scheduling tool for your business.",
     type: "comparison" as const,
   },
+  {
+    slug: "cal-com-vs-calendly",
+    title: "Cal.com vs Calendly (2026): Open-Source vs Market Leader",
+    excerpt:
+      "Cal.com's open-source flexibility vs Calendly's polished experience — self-hosting, pricing, and integrations compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "savvycal-vs-calendly",
+    title: "SavvyCal vs Calendly (2026): Best Scheduling Experience?",
+    excerpt:
+      "SavvyCal's personalized booking vs Calendly's simplicity — overlay calendars, pricing, and user experience compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function SchedulingPagePage() {

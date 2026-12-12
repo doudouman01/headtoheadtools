@@ -19,6 +19,20 @@ const articles = [
       "Compare automation depth, pricing, CRM features, and deliverability to find the right email marketing platform for your business.",
     type: "comparison" as const,
   },
+  {
+    slug: "convertkit-vs-mailchimp",
+    title: "ConvertKit vs Mailchimp (2026): Best Email for Creators?",
+    excerpt:
+      "ConvertKit's creator focus vs Mailchimp's all-purpose tools — automation, landing pages, and pricing compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "brevo-vs-mailchimp",
+    title: "Brevo vs Mailchimp (2026): Which Email Platform Wins?",
+    excerpt:
+      "Brevo's unlimited contacts vs Mailchimp's ecosystem — email, SMS, automation, and pricing compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function EmailMarketingPage() {

@@ -19,6 +19,20 @@ const articles = [
       "Compare free CRM, pipeline management, automation, and marketing tools to find the right CRM for your sales team.",
     type: "comparison" as const,
   },
+  {
+    slug: "salesforce-vs-hubspot",
+    title: "Salesforce vs HubSpot (2026): Which CRM Is Right for You?",
+    excerpt:
+      "Salesforce's enterprise power vs HubSpot's ease of use — pricing, automation, reporting, and scalability compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "zoho-crm-vs-pipedrive",
+    title: "Zoho CRM vs Pipedrive (2026): Best CRM for Small Business?",
+    excerpt:
+      "Zoho's all-in-one ecosystem vs Pipedrive's sales focus — pricing, features, and ease of use compared for SMBs.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function CrmPage() {

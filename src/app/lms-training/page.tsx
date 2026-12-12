@@ -19,6 +19,20 @@ const articles = [
       "Compare pricing, ease of use, AI features, and scalability to find the right LMS for corporate training.",
     type: "comparison" as const,
   },
+  {
+    slug: "absorb-vs-talentlms",
+    title: "Absorb LMS vs TalentLMS (2026): Corporate Training Compared",
+    excerpt:
+      "Absorb's enterprise AI vs TalentLMS's simplicity — content creation, compliance tracking, and pricing compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "litmos-vs-docebo",
+    title: "Litmos vs Docebo (2026): Enterprise LMS Showdown",
+    excerpt:
+      "Litmos's rapid deployment vs Docebo's AI-powered learning — compliance, integrations, and scalability compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function LmsTrainingPagePage() {

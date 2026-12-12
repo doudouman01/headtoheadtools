@@ -19,6 +19,20 @@ const articles = [
       "Compare integrations, pricing, complexity, and automation power to find the right tool for your workflows.",
     type: "comparison" as const,
   },
+  {
+    slug: "n8n-vs-zapier",
+    title: "n8n vs Zapier (2026): Open-Source vs No-Code Automation",
+    excerpt:
+      "n8n's self-hosted flexibility vs Zapier's ease of use — integrations, pricing, and workflow complexity compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "power-automate-vs-zapier",
+    title: "Power Automate vs Zapier (2026): Enterprise vs Simplicity",
+    excerpt:
+      "Microsoft's enterprise automation vs Zapier's universal connector — pricing, integrations, and ease of use compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function AutomationPagePage() {

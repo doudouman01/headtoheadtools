@@ -19,6 +19,20 @@ const articles = [
       "Compare scheduling, analytics, pricing, and team features to find the best social media management platform.",
     type: "comparison" as const,
   },
+  {
+    slug: "sprout-social-vs-hootsuite",
+    title: "Sprout Social vs Hootsuite (2026): Enterprise Social Media Compared",
+    excerpt:
+      "Sprout Social's analytics depth vs Hootsuite's integration breadth — publishing, reporting, and pricing compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "later-vs-buffer",
+    title: "Later vs Buffer (2026): Best for Visual Content Scheduling?",
+    excerpt:
+      "Later's visual-first approach vs Buffer's multi-platform simplicity — Instagram features, pricing, and analytics compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function SocialMediaPagePage() {

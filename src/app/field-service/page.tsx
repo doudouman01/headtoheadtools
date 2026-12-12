@@ -19,6 +19,20 @@ const articles = [
       "Compare scheduling, dispatching, invoicing, and mobile apps to find the right field service platform for your trade business.",
     type: "comparison" as const,
   },
+  {
+    slug: "servicetitan-vs-housecall-pro",
+    title: "ServiceTitan vs Housecall Pro (2026): Field Service Software Compared",
+    excerpt:
+      "ServiceTitan's enterprise features vs Housecall Pro's simplicity — dispatching, pricing, and growth tools compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "fieldedge-vs-jobber",
+    title: "FieldEdge vs Jobber (2026): Best Software for Contractors?",
+    excerpt:
+      "FieldEdge's QuickBooks integration vs Jobber's ease of use — scheduling, invoicing, and pricing compared for contractors.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function FieldServicePage() {

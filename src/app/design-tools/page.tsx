@@ -19,6 +19,20 @@ const articles = [
       "Compare templates, collaboration, pricing, and flexibility to find the right design tool for your creative needs.",
     type: "comparison" as const,
   },
+  {
+    slug: "adobe-xd-vs-figma",
+    title: "Adobe XD vs Figma (2026): Best UI/UX Design Tool?",
+    excerpt:
+      "Adobe XD's Creative Cloud integration vs Figma's browser-based collaboration — prototyping, pricing, and features compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "sketch-vs-figma",
+    title: "Sketch vs Figma (2026): Mac Design Tool Showdown",
+    excerpt:
+      "Sketch's native Mac experience vs Figma's cross-platform collaboration — plugins, pricing, and design systems compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function DesignToolsPagePage() {

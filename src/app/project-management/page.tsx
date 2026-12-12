@@ -19,6 +19,20 @@ const articles = [
       "Compare task management, pricing, views, and automations to find the right project management tool for your team.",
     type: "comparison" as const,
   },
+  {
+    slug: "clickup-vs-asana",
+    title: "ClickUp vs Asana (2026): Which Project Tool Wins?",
+    excerpt:
+      "ClickUp's all-in-one approach vs Asana's focused simplicity — features, pricing, and customization compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "trello-vs-monday",
+    title: "Trello vs Monday.com (2026): Kanban vs Work OS",
+    excerpt:
+      "Trello's visual boards vs Monday.com's powerful work OS — project views, automation, and pricing compared.",
+    type: "comparison" as const,
+  },
 ];
 
 export default function ProjectManagementPage() {
