@@ -33,6 +33,13 @@ const articles = [
       "Podia's simplicity vs Thinkific's customization — digital downloads, memberships, and pricing compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-online-course-platforms",
+    title: "7 Best Online Course Platforms (2026): Create & Sell Courses",
+    excerpt:
+      "Compare the top platforms to create and sell online courses. We ranked Teachable, Thinkific, Kajabi, Podia, LearnWorlds, Mighty Networks and Kartra.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function OnlineCoursesPage() {

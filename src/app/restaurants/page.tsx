@@ -33,6 +33,13 @@ const articles = [
       "Square's simplicity vs Clover's customizable hardware — a detailed comparison of pricing, features, and ease of use for restaurant owners.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-restaurant-pos",
+    title: "7 Best Restaurant POS Systems in 2026 (Tested & Ranked)",
+    excerpt:
+      "Compare the best restaurant POS systems. Toast, Square, TouchBistro, Clover, Lightspeed, SpotOn, and Revel ranked on features and cost.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function RestaurantsPage() {

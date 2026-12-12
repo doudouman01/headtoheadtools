@@ -30,6 +30,13 @@ const articles = [
     excerpt: "North America's tax powerhouse vs global value with unlimited users — which accounting platform fits your freelance business?",
     type: "comparison" as const,
   },
+  {
+    slug: "best-freelancer-tools",
+    title: "7 Best Freelancer Tools (2026): Invoicing, Accounting & More",
+    excerpt:
+      "Compare the top tools for freelancers. We ranked FreshBooks, Wave, Bonsai, HoneyBook, QuickBooks Self-Employed, AND CO and Xero for 2026.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function FreelancersPage() {

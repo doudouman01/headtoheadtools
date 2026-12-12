@@ -33,6 +33,13 @@ const articles = [
       "Paychex's small business focus vs ADP's enterprise scale — payroll, HR, benefits, and pricing compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-hr-payroll-software",
+    title: "7 Best HR & Payroll Software (2026): Manage People & Pay",
+    excerpt:
+      "Compare the top HR and payroll platforms. We ranked Gusto, ADP, Rippling, Paychex, BambooHR, Paylocity and Deel on features, pricing and ease of use.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function HrPayrollPage() {

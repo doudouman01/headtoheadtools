@@ -33,6 +33,13 @@ const articles = [
       "Surfer SEO's data-driven editor vs Clearscope's simplicity — content scoring, NLP analysis, and pricing compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-seo-tools",
+    title: "Best SEO Tools (2026): Top 7 Platforms Ranked",
+    excerpt:
+      "Compare the 7 best SEO tools in 2026 — from Semrush to Ubersuggest — ranked on keyword research, backlink analysis, and value.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function AiSeoToolsPage() {

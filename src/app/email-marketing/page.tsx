@@ -33,6 +33,13 @@ const articles = [
       "Brevo's unlimited contacts vs Mailchimp's ecosystem — email, SMS, automation, and pricing compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-email-marketing",
+    title: "Best Email Marketing Software (2026): Top 7 Platforms Ranked",
+    excerpt:
+      "Compare the 7 best email marketing platforms in 2026 — Mailchimp, ActiveCampaign, ConvertKit, and more — ranked on automation and value.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function EmailMarketingPage() {

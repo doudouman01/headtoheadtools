@@ -33,6 +33,13 @@ const articles = [
       "Propertyware's single-family focus vs AppFolio's versatility — pricing, portals, and management tools compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-property-management",
+    title: "7 Best Property Management Software in 2026 (Ranked)",
+    excerpt:
+      "Compare top property management software for landlords and managers. Buildium, AppFolio, Rent Manager and 4 more ranked on features and price.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function PropertyManagementPage() {

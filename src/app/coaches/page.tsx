@@ -33,6 +33,13 @@ const articles = [
       "Package selling vs accountability tracking — compare pricing, features, and which coaching platform fits your practice.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-coaching-software",
+    title: "Best Coaching Software (2026): Top 7 Platforms Ranked",
+    excerpt:
+      "Compare the 7 best coaching software platforms in 2026 — HoneyBook, Practice Better, and more — for scheduling, billing, and clients.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function CoachesPage() {

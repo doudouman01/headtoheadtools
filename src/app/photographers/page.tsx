@@ -78,6 +78,13 @@ const articles = [
     excerpt: "Album design powerhouse vs gallery delivery specialist — design tools, client experience, and upsell revenue potential.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-photography-software",
+    title: "7 Best Photography Software in 2026 (Tested & Ranked)",
+    excerpt:
+      "Compare the best photography software for galleries, editing, and client management. Pic-Time, Lightroom, Capture One and more ranked.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function PhotographersPage() {

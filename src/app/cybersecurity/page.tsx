@@ -33,6 +33,13 @@ const articles = [
       "ProtonVPN's Swiss privacy vs Mullvad's anonymous accounts — security, speed, and no-logs policies compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-vpn-services",
+    title: "Best VPN Services (2026): Top 7 Providers Ranked",
+    excerpt:
+      "Compare the 7 best VPN services in 2026 — NordVPN, ExpressVPN, Surfshark, and more — ranked on speed, privacy, security, and value.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function CybersecurityPagePage() {

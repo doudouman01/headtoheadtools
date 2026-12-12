@@ -33,6 +33,13 @@ const articles = [
       "Dashlane's built-in VPN vs LastPass's free tier — security, features, pricing, and breach history compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-password-managers",
+    title: "7 Best Password Managers (2026): Secure Your Accounts",
+    excerpt:
+      "Compare the top password managers. We ranked 1Password, Bitwarden, Dashlane, LastPass, NordPass, Keeper and RoboForm on security, features and price.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function PasswordManagersPagePage() {

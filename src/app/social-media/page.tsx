@@ -33,6 +33,13 @@ const articles = [
       "Later's visual-first approach vs Buffer's multi-platform simplicity — Instagram features, pricing, and analytics compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-social-media-tools",
+    title: "7 Best Social Media Management Tools in 2026 (Ranked)",
+    excerpt:
+      "Compare top social media management tools. Hootsuite, Buffer, Sprout Social, Later, SocialBee, Loomly, and Publer ranked for scheduling.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function SocialMediaPagePage() {

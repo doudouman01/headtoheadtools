@@ -33,6 +33,13 @@ const articles = [
       "Litmos's rapid deployment vs Docebo's AI-powered learning — compliance, integrations, and scalability compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-lms-software",
+    title: "7 Best LMS Software (2026): Corporate Training Platforms",
+    excerpt:
+      "Compare the top LMS platforms. We ranked TalentLMS, Docebo, Absorb, Litmos, LearnUpon, Thinkific Plus and 360Learning for corporate training.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function LmsTrainingPagePage() {

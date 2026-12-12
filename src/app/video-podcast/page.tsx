@@ -33,6 +33,13 @@ const articles = [
       "SquadCast's Descript integration vs Riverside's all-in-one studio — audio quality, pricing, and editing tools compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-podcast-tools",
+    title: "7 Best Podcast Tools in 2026 (Tested & Ranked)",
+    excerpt:
+      "Compare the best podcast recording and editing tools. Riverside, Descript, StreamYard, SquadCast, Zencastr, Alitu, and Podcastle ranked.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function VideoPodcastPagePage() {

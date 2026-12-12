@@ -33,6 +33,13 @@ const articles = [
       "Zoho's all-in-one ecosystem vs Pipedrive's sales focus — pricing, features, and ease of use compared for SMBs.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-crm-software",
+    title: "Best CRM Software (2026): Top 7 Platforms Ranked",
+    excerpt:
+      "Compare the 7 best CRM platforms in 2026 — HubSpot, Salesforce, Pipedrive, and more — ranked on features, pricing, and ease of use.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function CrmPage() {

@@ -33,6 +33,13 @@ const articles = [
       "Jane's multi-discipline approach vs TherapyNotes' mental health focus — scheduling, billing, and charting compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-telehealth-software",
+    title: "7 Best Telehealth Software in 2026 (Tested & Ranked)",
+    excerpt:
+      "Compare the best telehealth and practice management software. SimplePractice, TherapyNotes, Doxy.me and 4 more ranked for therapists.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function TelehealthPagePage() {

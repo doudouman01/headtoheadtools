@@ -33,6 +33,13 @@ const articles = [
       "Smokeball's automatic time tracking vs PracticePanther's flexibility — billing, document management, and pricing compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-legal-software",
+    title: "7 Best Legal Software (2026): Practice Management & Billing",
+    excerpt:
+      "Compare the top legal practice management tools. We ranked Clio, PracticePanther, MyCase, Smokeball, CosmoLex, Rocket Matter and more for 2026.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function LegalPage() {

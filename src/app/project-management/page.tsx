@@ -33,6 +33,13 @@ const articles = [
       "Trello's visual boards vs Monday.com's powerful work OS — project views, automation, and pricing compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-project-management",
+    title: "7 Best Project Management Tools in 2026 (Tested & Ranked)",
+    excerpt:
+      "Compare the best project management software. Asana, Monday.com, ClickUp, Trello, Notion, Basecamp, and Wrike ranked by features and pricing.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function ProjectManagementPage() {

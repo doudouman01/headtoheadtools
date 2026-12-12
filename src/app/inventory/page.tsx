@@ -33,6 +33,13 @@ const articles = [
       "inFlow's desktop simplicity vs Zoho's cloud ecosystem — order management, pricing, and integrations compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-inventory-software",
+    title: "7 Best Inventory Management Software (2026): Track Stock Smarter",
+    excerpt:
+      "Compare the top inventory tools. We ranked Cin7, Zoho Inventory, Fishbowl, inFlow, Sortly, Katana and DEAR Systems on features and pricing.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function InventoryPagePage() {

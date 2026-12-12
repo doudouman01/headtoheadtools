@@ -30,6 +30,13 @@ const articles = [
     excerpt: "The two legacy dental software giants compared — features, imaging, pricing, and which fits solo vs multi-location practices.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-dental-software",
+    title: "Best Dental Software (2026): Top 7 Practice Management Tools Ranked",
+    excerpt:
+      "Compare the 7 best dental practice management software in 2026 — Dentrix, Open Dental, and more — ranked on features, pricing, and ease.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function DentistsPage() {

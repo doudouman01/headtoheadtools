@@ -33,6 +33,13 @@ const articles = [
       "AI-powered PPC vs best-in-class IDX and SEO — compare two premium real estate platforms for teams and brokerages.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-real-estate-crm",
+    title: "7 Best Real Estate CRM Software in 2026 (Ranked)",
+    excerpt:
+      "Compare the best real estate CRMs for agents and teams. Follow Up Boss, kvCORE, LionDesk, and more ranked on leads, automation, and pricing.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function RealEstatePage() {

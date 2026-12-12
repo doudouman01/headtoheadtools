@@ -30,6 +30,13 @@ const articles = [
     excerpt: "Enterprise review suite vs affordable Shopify-native reviews — compare pricing, features, SEO benefits, and UGC tools.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-ecommerce-tools",
+    title: "Best Ecommerce Marketing Tools (2026): Top 7 Platforms Ranked",
+    excerpt:
+      "Compare the 7 best ecommerce marketing tools in 2026 — Klaviyo, Omnisend, Yotpo, and more — ranked on email, reviews, and ROI.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function EcommercePage() {

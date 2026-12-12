@@ -33,6 +33,13 @@ const articles = [
       "WordPress's plugin ecosystem vs Webflow's visual development — hosting, flexibility, and pricing compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-website-builders",
+    title: "7 Best Website Builders in 2026 (Tested & Ranked)",
+    excerpt:
+      "Compare the best website builders. Squarespace, Webflow, Wix, WordPress, Framer, Carrd, and Ghost ranked on design, ease of use, and pricing.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function WebsiteBuildersPage() {

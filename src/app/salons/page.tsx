@@ -33,6 +33,13 @@ const articles = [
       "Design-forward flat-fee model vs free platform with commission — which salon management tool is right for your business?",
     type: "comparison" as const,
   },
+  {
+    slug: "best-salon-software",
+    title: "7 Best Salon Software in 2026 (Tested & Ranked)",
+    excerpt:
+      "Compare the best salon and spa software. Vagaro, Fresha, Booksy, GlossGenius, Boulevard, Mangomint, and Meevo ranked for booking and management.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function SalonsPage() {

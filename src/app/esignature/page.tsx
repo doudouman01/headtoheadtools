@@ -33,6 +33,13 @@ const articles = [
       "Dropbox Sign's simplicity vs DocuSign's enterprise power — pricing, API, templates, and ease of use compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-esignature-software",
+    title: "7 Best E-Signature Software (2026): Contracts Signed Faster",
+    excerpt:
+      "Compare the top e-signature tools for 2026. We ranked DocuSign, PandaDoc, Adobe Sign, HelloSign, SignNow, Jotform Sign and airSlate on ease of use and pricing.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function EsignaturePagePage() {

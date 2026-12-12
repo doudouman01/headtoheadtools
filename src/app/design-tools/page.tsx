@@ -33,6 +33,13 @@ const articles = [
       "Sketch's native Mac experience vs Figma's cross-platform collaboration — plugins, pricing, and design systems compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-design-tools",
+    title: "Best Design Tools (2026): Top 7 Platforms Ranked",
+    excerpt:
+      "Compare the 7 best design tools in 2026 — Figma, Canva, Adobe XD, and more — ranked on UI/UX capabilities, collaboration, and pricing.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function DesignToolsPagePage() {

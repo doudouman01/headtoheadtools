@@ -33,6 +33,13 @@ const articles = [
       "Help Scout's simplicity vs Freshdesk's feature depth — shared inbox, automation, and pricing compared for growing teams.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-helpdesk-software",
+    title: "7 Best Helpdesk Software (2026): Customer Support Platforms",
+    excerpt:
+      "Compare the top helpdesk tools. We ranked Zendesk, Freshdesk, Intercom, Help Scout, Zoho Desk, HappyFox and Kayako on features and pricing.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function HelpdeskPage() {

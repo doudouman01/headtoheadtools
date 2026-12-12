@@ -33,6 +33,13 @@ const articles = [
       "FieldEdge's QuickBooks integration vs Jobber's ease of use — scheduling, invoicing, and pricing compared for contractors.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-field-service-software",
+    title: "7 Best Field Service Software (2026): Scheduling & Dispatch Tools",
+    excerpt:
+      "Compare the top field service management tools. We ranked Jobber, Housecall Pro, ServiceTitan, FieldEdge, ServiceM8, Kickserv and mHelpDesk for 2026.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function FieldServicePage() {

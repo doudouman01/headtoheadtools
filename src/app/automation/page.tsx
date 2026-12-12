@@ -33,6 +33,13 @@ const articles = [
       "Microsoft's enterprise automation vs Zapier's universal connector — pricing, integrations, and ease of use compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-automation-tools",
+    title: "Best Automation Tools (2026): Top 7 Platforms Ranked",
+    excerpt:
+      "Compare the 7 best workflow automation tools in 2026 — Zapier, Make, n8n, and more — ranked on integrations, pricing, and ease of use.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function AutomationPagePage() {

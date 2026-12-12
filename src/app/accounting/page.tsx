@@ -33,6 +33,13 @@ const articles = [
       "Wave's free platform vs Zoho Books' affordable power — invoicing, automation, and reporting compared for small businesses.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-accounting-software",
+    title: "Best Accounting Software (2026): Top 7 Tools Ranked",
+    excerpt:
+      "Compare the 7 best accounting software platforms for small businesses in 2026, ranked by pricing, features, ease of use, and value.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function AccountingPage() {

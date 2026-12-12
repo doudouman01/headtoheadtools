@@ -33,6 +33,13 @@ const articles = [
       "SavvyCal's personalized booking vs Calendly's simplicity — overlay calendars, pricing, and user experience compared.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-scheduling-software",
+    title: "7 Best Scheduling Software in 2026 (Tested & Ranked)",
+    excerpt:
+      "Compare the best scheduling software for businesses. Calendly, Acuity, Cal.com, SavvyCal, Doodle, and more ranked on features and pricing.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function SchedulingPagePage() {

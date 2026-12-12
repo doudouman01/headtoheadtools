@@ -30,6 +30,13 @@ const articles = [
     excerpt: "Two gym-focused platforms compared on membership management, class scheduling, mobile apps, and pricing for fitness studios.",
     type: "comparison" as const,
   },
+  {
+    slug: "best-fitness-software",
+    title: "7 Best Fitness & Gym Software (2026): Manage Members & Classes",
+    excerpt:
+      "Compare the top gym management platforms. We ranked Mindbody, Gymdesk, WellnessLiving, Zen Planner, Glofox, Vagaro and PushPress for 2026.",
+    type: "best-of" as const,
+  },
 ];
 
 export default function FitnessPage() {
