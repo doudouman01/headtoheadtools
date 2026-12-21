@@ -109,6 +109,13 @@ export default function ShootProofVsPixieset() {
         <CtaButton label="Try ShootProof" href="https://www.shootproof.com" color="orange" />
         <CtaButton label="Try Pixieset Free" href="https://pixieset.com" color="blue" />
       </section>
+      {/* Pixpa recommendation */}
+      <section className="my-10 p-6 bg-indigo-50 border border-indigo-200 rounded-xl">
+        <h3 className="text-lg font-bold text-gray-900 mb-2">Also worth a look: Pixpa</h3>
+        <p className="text-sm text-gray-700 mb-3">Pixpa is a portfolio website builder for photographers, artists and designers, with client galleries and an online store in one platform.</p>
+        <a href="https://www.pixpa.com?via=xavier-86779e" target="_blank" rel="noopener sponsored" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition-colors">Visit Pixpa →</a>
+        <p className="text-xs text-gray-400 mt-2">Affiliate link: we may earn a commission at no extra cost to you.</p>
+      </section>
       <ArticleExtras url="https://www.headtoheadtools.com/photographers/shootproof-vs-pixieset" title="ShootProof vs Pixieset" />
       <div className="border-t border-gray-100 py-6 mb-10"><p className="text-xs text-gray-400"><strong>Disclosure:</strong> This article may contain affiliate links. <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link></p></div>
     </article>
