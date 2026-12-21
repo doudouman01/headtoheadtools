@@ -264,6 +264,47 @@ export default function SectorHub({
           </div>
         )}
       </section>
+
+      {/* Pixpa recommendation — photographers sector only */}
+      {sector.slug === 'photographers' && (
+        <section className="py-8 px-4 max-w-5xl mx-auto">
+          <div className="p-6 bg-indigo-50 border border-indigo-200 rounded-xl text-center">
+            <h3 className="text-lg font-bold text-gray-900 mb-2">
+              {locale === 'fr' ? 'À découvrir aussi : Pixpa' :
+               locale === 'de' ? 'Ebenfalls interessant: Pixpa' :
+               locale === 'es' ? 'También interesante: Pixpa' :
+               locale === 'pt' ? 'Também vale a pena: Pixpa' :
+               'Also worth a look: Pixpa'}
+            </h3>
+            <p className="text-sm text-gray-700 mb-3">
+              {locale === 'fr' ? 'Pixpa est un créateur de sites web pour photographes, artistes et designers, avec galeries clients et boutique en ligne intégrées.' :
+               locale === 'de' ? 'Pixpa ist ein Website-Builder für Fotografen, Künstler und Designer mit Client-Galerien und integriertem Online-Shop.' :
+               locale === 'es' ? 'Pixpa es un creador de sitios web para fotógrafos, artistas y diseñadores, con galerías de clientes y tienda en línea integrada.' :
+               locale === 'pt' ? 'Pixpa é um criador de sites para fotógrafos, artistas e designers, com galerias de clientes e loja online integrada.' :
+               'Pixpa is a portfolio website builder for photographers, artists and designers, with client galleries and an online store in one platform.'}
+            </p>
+            <a
+              href="https://www.pixpa.com?via=xavier-86779e"
+              target="_blank"
+              rel="noopener sponsored"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition-colors"
+            >
+              {locale === 'fr' ? 'Découvrir Pixpa →' :
+               locale === 'de' ? 'Pixpa entdecken →' :
+               locale === 'es' ? 'Descubrir Pixpa →' :
+               locale === 'pt' ? 'Conhecer Pixpa →' :
+               'Visit Pixpa →'}
+            </a>
+            <p className="text-xs text-gray-400 mt-2">
+              {locale === 'fr' ? 'Lien d\'affiliation : nous pouvons recevoir une commission, sans frais pour vous.' :
+               locale === 'de' ? 'Affiliate-Link: Wir erhalten ggf. eine Provision, für Sie ohne Mehrkosten.' :
+               locale === 'es' ? 'Enlace de afiliado: podemos recibir una comisión sin coste adicional para ti.' :
+               locale === 'pt' ? 'Link de afiliado: podemos receber uma comissão, sem custo extra para você.' :
+               'Affiliate link: we may earn a commission at no extra cost to you.'}
+            </p>
+          </div>
+        </section>
+      )}
     </>
   );
 }
