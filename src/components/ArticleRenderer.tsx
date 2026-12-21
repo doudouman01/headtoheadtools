@@ -274,8 +274,8 @@ export default function ArticleRenderer({ content }: { content: ArticleContent }
         </div>
       )}
 
-      {/* Pixpa recommendation — gallery/portfolio/website comparison articles only */}
-      {content.sectorSlug === 'photographers' && ['best-photography-software', 'pixieset-vs-pic-time', 'pic-time-vs-shootproof', 'shootproof-vs-pixieset', 'cloudspot-vs-pic-time', 'pixellu-vs-pic-time', 'smugmug-vs-shootproof', 'pixpa-vs-squarespace', 'pixpa-vs-smugmug', 'pixpa-vs-pixieset'].includes(content.articleSlug) && (
+      {/* Pixpa recommendation — gallery/portfolio/website articles + all website-builders */}
+      {((content.sectorSlug === 'photographers' && ['best-photography-software', 'pixieset-vs-pic-time', 'pic-time-vs-shootproof', 'shootproof-vs-pixieset', 'cloudspot-vs-pic-time', 'pixellu-vs-pic-time', 'smugmug-vs-shootproof', 'pixpa-vs-squarespace', 'pixpa-vs-smugmug', 'pixpa-vs-pixieset'].includes(content.articleSlug)) || content.sectorSlug === 'website-builders') && (
         <section className="my-10 p-6 bg-indigo-50 border border-indigo-200 rounded-xl">
           <h3 className="text-lg font-bold text-gray-900 mb-2">
             {locale === 'fr' ? 'À découvrir aussi : Pixpa' :

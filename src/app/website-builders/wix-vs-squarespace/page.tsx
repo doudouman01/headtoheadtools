@@ -199,6 +199,13 @@ export default function WixVsSquarespacePage() {
       </section>
 
       {/* Disclosure */}
+      {/* Pixpa recommendation */}
+      <div className="bg-indigo-50 border border-indigo-200 rounded-xl p-6 mb-8">
+        <h3 className="text-lg font-bold text-gray-900 mb-2">Also worth considering: Pixpa</h3>
+        <p className="text-sm text-gray-700 mb-3">Pixpa is an all-in-one website builder designed for photographers, artists and small businesses. It combines portfolio galleries, an online store, a blog and client proofing — all without code, starting at $8/month.</p>
+        <a href="https://www.pixpa.com?via=xavier-86779e" target="_blank" rel="noopener sponsored" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition-colors">Visit Pixpa →</a>
+      </div>
+
       <ArticleExtras url="https://www.headtoheadtools.com/website-builders/wix-vs-squarespace" title="Wix vs Squarespace" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
