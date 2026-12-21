@@ -8267,3 +8267,166 @@ registerArticleContent({
     { question: "Webflow est-il difficile a apprendre ?", answer: "Webflow a une courbe d'apprentissage plus elevee que Squarespace ou Wix car il expose les concepts CSS. Pour les designers, c'est un avantage. Pour les debutants, Squarespace ou Wix sont plus accessibles." },
   ],
 });
+
+// Pixpa vs Squarespace
+registerArticleContent({
+  locale: "fr",
+  sectorSlug: "photographers",
+  articleSlug: "pixpa-vs-squarespace",
+  title: "Pixpa vs Squarespace (2026) : Meilleur createur de site pour photographes",
+  description: "Pixpa vs Squarespace compare pour les photographes. Galeries clients, tarifs, templates et boutique en ligne compares.",
+  h1: "Pixpa vs Squarespace pour les photographes (2026)",
+  subtitle: "La plateforme dediee aux photographes face au generaliste design. Galeries clients, vente d'impressions, tarifs et templates compares.",
+  date: "2026-12-20",
+  readTime: "10 min",
+  sectorName: "Photographes",
+  shortTitle: "Pixpa vs Squarespace",
+  verdict: {
+    toolA: { icon: "📸", toolName: "Pixpa", reasons: ["Galeries clients integrees avec epreuvage", "0 % de commission sur les ventes", "A partir de 7,20 $/mois"] },
+    toolB: { icon: "🎨", toolName: "Squarespace", reasons: ["Facturation et contrats integres", "Constructeur IA pour demarrer vite", "Catalogue produits illimite"] },
+  },
+  comparisonTable: {
+    toolAHeader: "Pixpa",
+    toolBHeader: "Squarespace",
+    rows: [
+      { feature: "Prix de depart (annuel)", toolA: "7,20 $/mois", toolB: "19 $/mois" },
+      { feature: "Galeries clients", toolA: "Integrees avec epreuvage", toolB: "Non incluses" },
+      { feature: "Commission", toolA: "0 %", toolB: "2 % (Basic)" },
+      { feature: "Templates", toolA: "200+ (interchangeables)", toolB: "150+" },
+      { feature: "Facturation/contrats", toolA: "Non inclus", toolB: "Integres" },
+      { feature: "Essai gratuit", toolA: "15 jours", toolB: "14 jours" },
+    ],
+  },
+  sections: [
+    { title: "Tarifs en pratique", paragraphs: [
+      "Un photographe avec portfolio et galeries clients paie 192 $/an sur Pixpa Professional. Sur Squarespace, le plan Basic coute 228 $/an et n'inclut pas les galeries clients. La plupart des photographes ajoutent Pixieset (192 $/an), portant le total a 420 $/an. Pixpa coute moins de la moitie.",
+      "Si la facturation et les contrats sont essentiels, Squarespace les inclut nativement. Sur Pixpa, il faudrait un outil separe comme HoneyBook.",
+    ] },
+    { title: "Notre recommandation", paragraphs: [
+      "Si la livraison de galeries clients est au coeur de votre activite, Pixpa est le choix le plus pratique et abordable. Si vous gerez une activite creative plus large avec facturation, contrats et prise de rendez-vous, Squarespace offre plus d'outils metier mais a un prix superieur et sans galeries integrees.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "📸", title: "Choisir Pixpa pour :", items: ["Galeries clients avec epreuvage", "Vente sans commission", "Budget serre"], colorClass: "bg-indigo-50 border-indigo-200" },
+    toolB: { icon: "🎨", title: "Choisir Squarespace pour :", items: ["Facturation et contrats integres", "Constructeur IA", "Grand catalogue produits"], colorClass: "bg-gray-50 border-gray-200" },
+  },
+  finalVerdict: { text: "Pixpa offre tout ce dont un photographe a besoin a moins de la moitie du prix de Squarespace + galeries separees.", recommendation: "Choisissez Pixpa pour un site photographe complet a petit prix, ou Squarespace si la facturation et les contrats sont prioritaires." },
+  faq: [
+    { question: "Squarespace inclut-il des galeries clients ?", answer: "Non. Squarespace ne propose pas d'epreuvage ni de controle de telechargement pour les clients. La plupart des photographes ajoutent Pixieset ou Pic-Time." },
+    { question: "Pixpa a-t-il un constructeur IA ?", answer: "Non. Pixpa s'appuie sur sa bibliotheque de plus de 200 templates et un editeur glisser-deposer visuel." },
+    { question: "Lequel a les meilleurs templates photo ?", answer: "Les deux offrent de beaux templates. Pixpa en a plus (200+ vs 150+) et permet de changer de template sur un site publie." },
+  ],
+  links: [
+    { label: "Essayer Pixpa", url: "https://www.pixpa.com?via=xavier-86779e", primary: true },
+    { label: "Essayer Squarespace", url: "https://www.squarespace.com", primary: false },
+  ],
+});
+
+// Pixpa vs SmugMug
+registerArticleContent({
+  locale: "fr",
+  sectorSlug: "photographers",
+  articleSlug: "pixpa-vs-smugmug",
+  title: "Pixpa vs SmugMug (2026) : Meilleur portfolio et galerie pour photographes",
+  description: "Pixpa vs SmugMug compare pour les photographes. Tarifs, stockage, vente d'impressions, commissions et workflow compares.",
+  h1: "Pixpa vs SmugMug pour les photographes (2026)",
+  subtitle: "Le createur de portfolio tout-en-un face a la plateforme d'archivage. Stockage, vente d'impressions et commissions compares.",
+  date: "2026-12-20",
+  readTime: "10 min",
+  sectorName: "Photographes",
+  shortTitle: "Pixpa vs SmugMug",
+  verdict: {
+    toolA: { icon: "📸", toolName: "Pixpa", reasons: ["Site + galeries + boutique en un seul abonnement", "0 % de commission sur les ventes", "192 $/an vs SmugMug Pro a 444 $/an"] },
+    toolB: { icon: "🗄️", toolName: "SmugMug", reasons: ["Stockage JPEG illimite", "Plugin Lightroom natif", "Sauvegarde RAW avec Source"] },
+  },
+  comparisonTable: {
+    toolAHeader: "Pixpa",
+    toolBHeader: "SmugMug",
+    rows: [
+      { feature: "Plan Pro (annuel)", toolA: "192 $/an", toolB: "444 $/an" },
+      { feature: "Stockage", toolA: "25 Go (extensions dispo)", toolB: "JPEG illimite" },
+      { feature: "Commission impressions", toolA: "0 %", toolB: "15 % de la marge" },
+      { feature: "Epreuvage client", toolA: "Tous les plans", toolB: "Pro uniquement" },
+      { feature: "Labos photo", toolA: "WHCC", toolB: "Bay Photo, WHCC, Loxley, Fujifilm" },
+      { feature: "Blog/boutique", toolA: "Integres", toolB: "Non inclus" },
+    ],
+  },
+  sections: [
+    { title: "Tarifs en pratique", paragraphs: [
+      "Un photographe avec portfolio et galeries paie 192 $/an sur Pixpa Professional, contre 444 $/an sur SmugMug Pro. Soit 252 $/an de difference. SmugMug inclut un stockage JPEG illimite ; Pixpa Professional offre 25 Go avec des extensions.",
+      "SmugMug garde 15 % de votre marge sur les impressions. Sur une marge de 50 $, c'est 7,50 $ par vente. A 100 ventes par an, SmugMug prend 750 $ de commission en plus de l'abonnement. Pixpa ne prend rien.",
+    ] },
+    { title: "Notre recommandation", paragraphs: [
+      "Si vous videz vos galeries apres livraison, Pixpa donne tout ce qu'il faut a moins de la moitie du prix. Si vous archivez toutes vos images a vie et imprimez via plusieurs labos, le stockage illimite et les partenariats labos de SmugMug justifient le surplus.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "📸", title: "Choisir Pixpa pour :", items: ["Galeries saisonnieres", "0 % de commission", "Blog et boutique integres"], colorClass: "bg-indigo-50 border-indigo-200" },
+    toolB: { icon: "🗄️", title: "Choisir SmugMug pour :", items: ["Archive a vie", "Plugin Lightroom", "Sauvegarde RAW"], colorClass: "bg-gray-50 border-gray-200" },
+  },
+  finalVerdict: { text: "Pixpa est plus abordable et complet pour les photographes qui livrent et renouvellent. SmugMug est fait pour ceux qui archivent tout.", recommendation: "Choisissez Pixpa pour le meilleur rapport qualite-prix, SmugMug pour le stockage illimite et l'integration Lightroom." },
+  faq: [
+    { question: "SmugMug vaut-il 444 $/an ?", answer: "Si le stockage illimite, l'integration Lightroom et la sauvegarde RAW sont essentiels, oui. Sinon, Pixpa offre les memes fonctionnalites de base pour 252 $ de moins." },
+    { question: "Pixpa a-t-il un plugin Lightroom ?", answer: "Non. SmugMug s'integre directement a Lightroom sur tous les plans." },
+    { question: "Lequel est mieux pour la vente d'impressions ?", answer: "SmugMug offre plus de labos partenaires mais prend 15 % de marge. Pixpa connecte a WHCC sans commission." },
+  ],
+  links: [
+    { label: "Essayer Pixpa", url: "https://www.pixpa.com?via=xavier-86779e", primary: true },
+    { label: "Essayer SmugMug", url: "https://www.smugmug.com", primary: false },
+  ],
+});
+
+// Pixpa vs Pixieset
+registerArticleContent({
+  locale: "fr",
+  sectorSlug: "photographers",
+  articleSlug: "pixpa-vs-pixieset",
+  title: "Pixpa vs Pixieset (2026) : Meilleure plateforme tout-en-un pour photographes",
+  description: "Pixpa vs Pixieset compare pour les photographes. Tarifs, galeries, site web, boutique et gestion de studio compares.",
+  h1: "Pixpa vs Pixieset pour les photographes (2026)",
+  subtitle: "Un seul abonnement pour tout face a des plans separes. Galeries, site web, boutique et cout total compares.",
+  date: "2026-12-20",
+  readTime: "10 min",
+  sectorName: "Photographes",
+  shortTitle: "Pixpa vs Pixieset",
+  verdict: {
+    toolA: { icon: "📸", toolName: "Pixpa", reasons: ["Site + galeries + boutique en un abonnement", "192 $/an vs 336 $/an chez Pixieset", "200+ templates interchangeables"] },
+    toolB: { icon: "📂", toolName: "Pixieset", reasons: ["Contrats, facturation et reservations", "Livraison RAW et plugin Lightroom", "100 Go de stockage galerie"] },
+  },
+  comparisonTable: {
+    toolAHeader: "Pixpa",
+    toolBHeader: "Pixieset",
+    rows: [
+      { feature: "Site + galeries (annuel)", toolA: "192 $/an", toolB: "336 $/an" },
+      { feature: "Stockage galerie", toolA: "25 Go", toolB: "100 Go" },
+      { feature: "Commission", toolA: "0 % sur tous les plans", toolB: "15 % (plan gratuit)" },
+      { feature: "Templates", toolA: "200+", toolB: "36" },
+      { feature: "Boutique en ligne", toolA: "Integree", toolB: "Non sur les plans compares" },
+      { feature: "Gestion de studio", toolA: "Non incluse", toolB: "Contrats, factures, reservations" },
+      { feature: "Note Capterra", toolA: "4.9/5 (647 avis)", toolB: "4.1/5 (33 avis)" },
+    ],
+  },
+  sections: [
+    { title: "Tarifs en pratique", paragraphs: [
+      "Un photographe avec site et galeries paie 192 $/an sur Pixpa Professional. Le bundle equivalent Pixieset (Gallery Plus + Website Plus) coute 336 $/an. Soit 144 $/an de difference. Si vous ajoutez les contrats et la facturation (Studio Manager), Pixieset ajoute 144 a 216 $/an.",
+      "Pixieset offre 100 Go de stockage galerie a ce prix, contre 25 Go chez Pixpa. Pour un photographe de mariage livrant des galeries de 800 images deux fois par mois, cela compte.",
+    ] },
+    { title: "Notre recommandation", paragraphs: [
+      "Si vous voulez le chemin le plus simple et abordable vers un site professionnel avec galeries et boutique, Pixpa offre les trois pour 192 $/an. Si votre workflow depend des contrats, de la facturation, de Lightroom et d'un stockage important, les bundles Pixieset valent le supplement.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "📸", title: "Choisir Pixpa pour :", items: ["Un seul abonnement pour tout", "Prix le plus bas", "Plus de choix de templates"], colorClass: "bg-indigo-50 border-indigo-200" },
+    toolB: { icon: "📂", title: "Choisir Pixieset pour :", items: ["Contrats et facturation integres", "Livraison RAW", "Grand stockage galerie"], colorClass: "bg-gray-50 border-gray-200" },
+  },
+  finalVerdict: { text: "Pixpa est le plus simple et abordable. Pixieset est plus complet pour la gestion de studio.", recommendation: "Choisissez Pixpa pour le meilleur prix tout-en-un, ou Pixieset si les contrats et la facturation sont prioritaires." },
+  faq: [
+    { question: "Pixpa est-il moins cher que Pixieset ?", answer: "Oui. Pixpa Professional a 192 $/an coute 43 % de moins que le bundle galerie + site de Pixieset a 336 $/an." },
+    { question: "Pixieset peut-il remplacer HoneyBook ?", answer: "En partie. Studio Manager gere les contrats, la facturation et les reservations. Pour des workflows de propositions avances, un CRM dedie reste superieur." },
+    { question: "Lequel a les plus belles galeries ?", answer: "Les deux offrent des galeries professionnelles. Pixpa a plus de templates (200+ vs 36) et permet de changer de template sur un site publie." },
+  ],
+  links: [
+    { label: "Essayer Pixpa", url: "https://www.pixpa.com?via=xavier-86779e", primary: true },
+    { label: "Essayer Pixieset", url: "https://pixieset.com", primary: false },
+  ],
+});
