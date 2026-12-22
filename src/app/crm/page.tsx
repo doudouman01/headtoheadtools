@@ -34,6 +34,27 @@ const articles = [
     type: "comparison" as const,
   },
   {
+    slug: "pipedrive-vs-close",
+    title: "Pipedrive vs Close (2026): Visual Pipeline vs Outbound Sales CRM",
+    excerpt:
+      "Pipedrive vs Close compared on pricing, calling, automation, and pipeline management. Find the best sales CRM for your team.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "zoho-crm-vs-monday-sales",
+    title: "Zoho CRM vs Monday Sales CRM (2026): Deep Ecosystem vs Visual Simplicity",
+    excerpt:
+      "Zoho CRM vs Monday Sales CRM compared on pricing, features, automation, and ease of use. Find the best CRM for your team.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "freshsales-vs-copper",
+    title: "Freshsales vs Copper (2026): AI-Powered CRM vs Google Workspace Native",
+    excerpt:
+      "Freshsales vs Copper CRM compared on pricing, AI features, Google integration, and ease of use. Find the right CRM for your team.",
+    type: "comparison" as const,
+  },
+  {
     slug: "best-crm-software",
     title: "Best CRM Software (2026): Top 7 Platforms Ranked",
     excerpt:

@@ -1036,6 +1036,122 @@ export const sectorArticles: SectorArticles = {
       },
     },
     {
+      slug: "convertkit-vs-activecampaign",
+      title: "ConvertKit vs ActiveCampaign (2026): Creator Simplicity vs Automation Power",
+      excerpt:
+        "ConvertKit (Kit) vs ActiveCampaign compared on pricing, automation, ease of use, and deliverability for your email marketing.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "ConvertKit vs ActiveCampaign (2026) : Simplicité Créateur vs Puissance d'Automatisation",
+          excerpt:
+            "ConvertKit (Kit) vs ActiveCampaign comparés sur les tarifs, l'automatisation, la facilité d'utilisation et la délivrabilité.",
+        },
+        es: {
+          title: "ConvertKit vs ActiveCampaign (2026): Simplicidad para Creadores vs Automatización Avanzada",
+          excerpt:
+            "ConvertKit (Kit) vs ActiveCampaign comparados en precios, automatización, facilidad de uso y entregabilidad.",
+        },
+        pt: {
+          title: "ConvertKit vs ActiveCampaign (2026): Simplicidade para Criadores vs Automação Avançada",
+          excerpt:
+            "ConvertKit (Kit) vs ActiveCampaign comparados em preços, automação, facilidade de uso e entregabilidade.",
+        },
+        de: {
+          title: "ConvertKit vs ActiveCampaign (2026): Einfachheit für Creator vs Automatisierungs-Power",
+          excerpt:
+            "ConvertKit (Kit) vs ActiveCampaign verglichen: Preise, Automatisierung, Benutzerfreundlichkeit und Zustellbarkeit.",
+        },
+      },
+    },
+    {
+      slug: "getresponse-vs-aweber",
+      title: "GetResponse vs AWeber (2026): Modern All-in-One vs Classic Reliability",
+      excerpt:
+        "GetResponse vs AWeber compared on pricing, automation, webinars, and deliverability. Find the best email marketing platform.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "GetResponse vs AWeber (2026) : Tout-en-Un Moderne vs Fiabilité Classique",
+          excerpt:
+            "GetResponse vs AWeber comparés sur les tarifs, l'automatisation, les webinaires et la délivrabilité.",
+        },
+        es: {
+          title: "GetResponse vs AWeber (2026): Todo-en-Uno Moderno vs Fiabilidad Clásica",
+          excerpt:
+            "GetResponse vs AWeber comparados en precios, automatización, webinars y entregabilidad.",
+        },
+        pt: {
+          title: "GetResponse vs AWeber (2026): Tudo-em-Um Moderno vs Confiabilidade Clássica",
+          excerpt:
+            "GetResponse vs AWeber comparados em preços, automação, webinars e entregabilidade.",
+        },
+        de: {
+          title: "GetResponse vs AWeber (2026): Modernes All-in-One vs Klassische Zuverlässigkeit",
+          excerpt:
+            "GetResponse vs AWeber verglichen: Preise, Automatisierung, Webinare und Zustellbarkeit.",
+        },
+      },
+    },
+    {
+      slug: "mailerlite-vs-constant-contact",
+      title: "MailerLite vs Constant Contact (2026): Budget Underdog vs Legacy Brand",
+      excerpt:
+        "MailerLite vs Constant Contact compared on pricing, features, automation, and ease of use. Find the right email tool for your budget.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "MailerLite vs Constant Contact (2026) : Outsider Abordable vs Marque Établie",
+          excerpt:
+            "MailerLite vs Constant Contact comparés sur les tarifs, fonctionnalités, automatisation et facilité d'utilisation.",
+        },
+        es: {
+          title: "MailerLite vs Constant Contact (2026): Alternativa Económica vs Marca Establecida",
+          excerpt:
+            "MailerLite vs Constant Contact comparados en precios, funciones, automatización y facilidad de uso.",
+        },
+        pt: {
+          title: "MailerLite vs Constant Contact (2026): Alternativa Econômica vs Marca Estabelecida",
+          excerpt:
+            "MailerLite vs Constant Contact comparados em preços, funcionalidades, automação e facilidade de uso.",
+        },
+        de: {
+          title: "MailerLite vs Constant Contact (2026): Budget-Alternative vs Etablierte Marke",
+          excerpt:
+            "MailerLite vs Constant Contact verglichen: Preise, Funktionen, Automatisierung und Benutzerfreundlichkeit.",
+        },
+      },
+    },
+    {
+      slug: "klicktipp-vs-mailchimp",
+      title: "KlickTipp vs Mailchimp (2026): German DACH Champion vs Global Leader",
+      excerpt:
+        "KlickTipp vs Mailchimp compared for the German market. Pricing, GDPR, automation, and tag-based CRM — which email tool wins?",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "KlickTipp vs Mailchimp (2026) : Champion DACH vs Leader Mondial",
+          excerpt:
+            "KlickTipp vs Mailchimp comparés pour le marché germanophone — tarifs, RGPD, automatisation et CRM par tags.",
+        },
+        es: {
+          title: "KlickTipp vs Mailchimp (2026): Campeón DACH vs Líder Global",
+          excerpt:
+            "KlickTipp vs Mailchimp comparados para el mercado alemán — precios, GDPR, automatización y CRM basado en etiquetas.",
+        },
+        pt: {
+          title: "KlickTipp vs Mailchimp (2026): Campeão DACH vs Líder Global",
+          excerpt:
+            "KlickTipp vs Mailchimp comparados para o mercado alemão — preços, GDPR, automação e CRM baseado em tags.",
+        },
+        de: {
+          title: "KlickTipp vs Mailchimp (2026): DACH-Champion vs Globaler Marktführer",
+          excerpt:
+            "KlickTipp vs Mailchimp im Vergleich: Preise, DSGVO, Automatisierung und Tag-basiertes CRM — welches E-Mail-Tool gewinnt?",
+        },
+      },
+    },
+    {
       slug: "best-email-marketing",
       title: "Best Email Marketing Software (2026): Top 7 Platforms Ranked",
       excerpt:
@@ -1428,6 +1544,93 @@ export const sectorArticles: SectorArticles = {
           title: "Zoho CRM vs Pipedrive (2026): Melhor CRM para Pequenas Empresas?",
           excerpt:
             "O ecossistema completo do Zoho vs o foco em vendas do Pipedrive — preços, funcionalidades e facilidade comparados para PMEs.",
+        },
+      },
+    },
+    {
+      slug: "pipedrive-vs-close",
+      title: "Pipedrive vs Close (2026): Visual Pipeline vs Outbound Sales CRM",
+      excerpt:
+        "Pipedrive vs Close compared on pricing, calling, automation, and pipeline management. Find the best sales CRM for your team.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Pipedrive vs Close (2026) : Pipeline Visuel vs CRM de Prospection",
+          excerpt:
+            "Pipedrive vs Close comparés sur les tarifs, les appels intégrés, l'automatisation et la gestion de pipeline.",
+        },
+        es: {
+          title: "Pipedrive vs Close (2026): Pipeline Visual vs CRM de Ventas Outbound",
+          excerpt:
+            "Pipedrive vs Close comparados en precios, llamadas integradas, automatización y gestión de pipeline.",
+        },
+        pt: {
+          title: "Pipedrive vs Close (2026): Pipeline Visual vs CRM de Vendas Outbound",
+          excerpt:
+            "Pipedrive vs Close comparados em preços, chamadas integradas, automação e gestão de pipeline.",
+        },
+        de: {
+          title: "Pipedrive vs Close (2026): Visuelle Pipeline vs Outbound-Sales-CRM",
+          excerpt:
+            "Pipedrive vs Close verglichen: Preise, integrierte Anrufe, Automatisierung und Pipeline-Management.",
+        },
+      },
+    },
+    {
+      slug: "zoho-crm-vs-monday-sales",
+      title: "Zoho CRM vs Monday Sales CRM (2026): Deep Ecosystem vs Visual Simplicity",
+      excerpt:
+        "Zoho CRM vs Monday Sales CRM compared on pricing, features, automation, and ease of use. Find the best CRM for your team.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Zoho CRM vs Monday Sales (2026) : Écosystème Profond vs Simplicité Visuelle",
+          excerpt:
+            "Zoho CRM vs Monday Sales comparés sur les tarifs, fonctionnalités, automatisation et facilité d'utilisation.",
+        },
+        es: {
+          title: "Zoho CRM vs Monday Sales (2026): Ecosistema Profundo vs Simplicidad Visual",
+          excerpt:
+            "Zoho CRM vs Monday Sales comparados en precios, funciones, automatización y facilidad de uso.",
+        },
+        pt: {
+          title: "Zoho CRM vs Monday Sales (2026): Ecossistema Profundo vs Simplicidade Visual",
+          excerpt:
+            "Zoho CRM vs Monday Sales comparados em preços, funcionalidades, automação e facilidade de uso.",
+        },
+        de: {
+          title: "Zoho CRM vs Monday Sales (2026): Tiefes Ökosystem vs Visuelle Einfachheit",
+          excerpt:
+            "Zoho CRM vs Monday Sales verglichen: Preise, Funktionen, Automatisierung und Benutzerfreundlichkeit.",
+        },
+      },
+    },
+    {
+      slug: "freshsales-vs-copper",
+      title: "Freshsales vs Copper (2026): AI-Powered CRM vs Google Workspace Native",
+      excerpt:
+        "Freshsales vs Copper CRM compared on pricing, AI features, Google integration, and ease of use. Find the right CRM for your team.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Freshsales vs Copper (2026) : CRM IA vs CRM Natif Google Workspace",
+          excerpt:
+            "Freshsales vs Copper comparés sur les tarifs, l'IA, l'intégration Google et la facilité d'utilisation.",
+        },
+        es: {
+          title: "Freshsales vs Copper (2026): CRM con IA vs CRM Nativo de Google Workspace",
+          excerpt:
+            "Freshsales vs Copper comparados en precios, funciones IA, integración Google y facilidad de uso.",
+        },
+        pt: {
+          title: "Freshsales vs Copper (2026): CRM com IA vs CRM Nativo do Google Workspace",
+          excerpt:
+            "Freshsales vs Copper comparados em preços, funcionalidades IA, integração Google e facilidade de uso.",
+        },
+        de: {
+          title: "Freshsales vs Copper (2026): KI-CRM vs Google Workspace-natives CRM",
+          excerpt:
+            "Freshsales vs Copper verglichen: Preise, KI-Funktionen, Google-Integration und Benutzerfreundlichkeit.",
         },
       },
     },

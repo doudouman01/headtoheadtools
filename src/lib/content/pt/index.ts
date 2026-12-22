@@ -1976,3 +1976,465 @@ registerArticleContent({
     { question: "Posso migrar meus membros do Mindbody para o Gymdesk?", answer: "Sim. Voce pode exportar dados de membros do Mindbody como arquivos CSV e importa-los no Gymdesk. O processo e manual, mas direto. A equipe de suporte do Gymdesk pode ajudar na migracao se necessario." },
   ],
 });
+
+// ============================================================
+// email-marketing/convertkit-vs-activecampaign
+// ============================================================
+registerArticleContent({
+  locale: "pt",
+  sectorSlug: "email-marketing",
+  articleSlug: "convertkit-vs-activecampaign",
+  title: "ConvertKit vs ActiveCampaign (2026): simplicidade para criadores vs automacao avancada",
+  description: "ConvertKit (Kit) vs ActiveCampaign comparados em precos, automacao, facilidade de uso e entregabilidade.",
+  h1: "ConvertKit vs ActiveCampaign (2026)",
+  subtitle: "A plataforma de email focada em criadores contra a potencia de automacao para equipes de marketing — comparados em precos, funcionalidades, automacao e facilidade de uso.",
+  date: "2026-12-22",
+  readTime: "12 min de leitura",
+  sectorName: "Email Marketing",
+  shortTitle: "ConvertKit vs ActiveCampaign",
+  verdict: {
+    toolA: { icon: "🎨", toolName: "ConvertKit", reasons: ["Voce e blogueiro, YouTuber ou criador de newsletters", "Voce quer um plano gratuito generoso (ate 10.000 assinantes)", "Voce vende produtos digitais ou newsletters pagas", "Voce prefere simplicidade a fluxos complexos"] },
+    toolB: { icon: "⚙️", toolName: "ActiveCampaign", reasons: ["Voce precisa de automacoes avancadas com multiplas ramificacoes", "Voce quer um CRM integrado com pipeline de vendas", "Voce administra um e-commerce ou empresa SaaS", "Voce precisa de rastreamento de site, lead scoring e logica condicional"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🎨 ConvertKit",
+    toolBHeader: "⚙️ ActiveCampaign",
+    rows: [
+      { feature: "Plano gratuito", toolA: "Ate 10.000 assinantes", toolB: "Sem plano gratuito (14 dias de teste)", winner: "a" },
+      { feature: "Preco inicial pago", toolA: "$39/mes (1.000 assinantes)", toolB: "$15/mes (1.000 contatos)", winner: "b" },
+      { feature: "Profundidade de automacao", toolA: "Visual, sequencias simples", toolB: "Fluxos avancados com ramificacoes", winner: "b" },
+      { feature: "CRM integrado", toolA: "Nao", toolB: "Sim, com pipeline de vendas", winner: "b" },
+      { feature: "Comercio integrado", toolA: "Venda de produtos digitais integrada", toolB: "Integracoes com e-commerce", winner: "a" },
+      { feature: "Landing pages", toolA: "Ilimitadas em todos os planos", toolB: "Disponiveis em todos os planos", winner: "a" },
+      { feature: "Rastreamento de site", toolA: "Nao disponivel", toolB: "Integrado em todos os planos", winner: "b" },
+      { feature: "Lead scoring", toolA: "Nao disponivel", toolB: "Disponivel no Plus+", winner: "b" },
+      { feature: "Facilidade de uso", toolA: "Muito facil, curva de aprendizado minima", toolB: "Moderado, curva mais ingreme", winner: "a" },
+      { feature: "Ideal para", toolA: "Criadores, newsletters", toolB: "E-commerce, SaaS, agencias" },
+    ],
+  },
+  sections: [
+    { title: "Comparacao de precos", paragraphs: [
+      "O ConvertKit — agora rebatizado como Kit — tem uma abordagem generosa com seu plano gratuito. O plano Newsletter suporta ate 10.000 assinantes sem custo, sendo um dos planos gratuitos mais generosos do setor. O plano Creator comeca em $39 por mes para 1.000 assinantes e adiciona automacao visual, integracoes e remocao da marca Kit. O plano Pro a $79 por mes desbloqueia pontuacao de assinantes e suporte prioritario.",
+      "O ActiveCampaign nao oferece plano gratuito — apenas um teste de 14 dias. O plano Starter comeca em $15 por mes para 1.000 contatos, sendo a opcao paga mais barata no nivel inicial. O plano Plus a $49 por mes adiciona CRM com automacao de vendas, lead scoring e marketing por SMS. O plano Pro a $79 por mes inclui envio preditivo e relatorios de atribuicao. O Enterprise comeca em $145 por mes.",
+      "A comparacao de precos revela uma dinamica interessante. O ConvertKit e mais acessivel para quem esta comecando, gracas ao plano gratuito de 10.000 assinantes. Mas nos planos pagos, o ActiveCampaign oferece mais funcionalidades por dolar — especialmente para empresas que precisam de CRM, lead scoring e automacao avancada.",
+    ] },
+    { title: "Automacao e fluxos de trabalho", paragraphs: [
+      "E aqui que as duas plataformas mais divergem. O ActiveCampaign e amplamente considerado como tendo o motor de automacao mais poderoso entre as plataformas de email de medio porte. Seu construtor visual de automacao suporta ramificacao condicional, logica se-entao, condicoes de espera, rastreamento de metas, testes A/B dentro de automacoes e acoes baseadas em comportamento no site.",
+      "A automacao do ConvertKit e mais simples por design. Seu construtor visual lida com sequencias lineares com gatilhos basicos — assinante entra por um formulario, clica em um link, compra um produto ou recebe uma tag. Para a maioria dos criadores, isso e mais que suficiente. Porem, se voce precisa de logica condicional baseada em comportamento no site ou estagios de pipeline de CRM, o ConvertKit nao oferece essas capacidades.",
+    ] },
+    { title: "Comercio e monetizacao", paragraphs: [
+      "O ConvertKit tem uma vantagem unica para criadores que vendem produtos digitais diretamente. Seu recurso de Commerce integrado permite vender ebooks, cursos, sessoes de coaching e assinaturas de newsletters pagas sem uma plataforma de e-commerce separada. Voce configura um produto, cria uma pagina de checkout e o ConvertKit cuida do processamento de pagamento e entrega.",
+      "O ActiveCampaign nao vende produtos diretamente. Em vez disso, integra-se profundamente com plataformas de e-commerce como Shopify, WooCommerce e BigCommerce. Essas integracoes alimentam automacoes de carrinho abandonado, emails de recomendacao de produtos e relatorios de atribuicao de receita.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🎨", title: "ConvertKit e melhor para:", items: ["Blogueiros, YouTubers e podcasters", "Criadores de newsletters construindo audiencia", "Criadores vendendo produtos digitais diretamente", "Empreendedores solo que valorizam simplicidade", "Quem precisa de um plano gratuito generoso para comecar"], colorClass: "bg-purple-50 border-purple-200" },
+    toolB: { icon: "⚙️", title: "ActiveCampaign e melhor para:", items: ["Lojas de e-commerce com jornadas complexas do cliente", "Empresas SaaS que precisam de lead scoring e CRM", "Equipes de marketing com campanhas multicanal", "Agencias gerenciando multiplas contas de clientes", "Empresas que precisam de rastreamento de site e gatilhos comportamentais"], colorClass: "bg-blue-50 border-blue-200" },
+  },
+  finalVerdict: {
+    text: "ConvertKit e ActiveCampaign atendem publicos fundamentalmente diferentes. O ConvertKit e feito para criadores que querem crescer uma lista de email, vender produtos digitais e manter as coisas simples. O ActiveCampaign e feito para empresas que precisam de automacao de nivel empresarial, integracao com CRM e marketing baseado em dados.",
+    recommendation: "Escolha o ConvertKit se voce e um criador ou empreendedor solo que quer construir e monetizar uma audiencia de email com complexidade minima. Escolha o ActiveCampaign se voce administra um negocio com multiplos produtos, funis de vendas complexos ou uma loja de e-commerce.",
+  },
+  faq: [
+    { question: "O ConvertKit e o mesmo que o Kit?", answer: "Sim. O ConvertKit mudou de nome para Kit em 2024 para refletir sua visao mais ampla de plataforma para criadores. O produto, funcionalidades e precos permanecem os mesmos sob o novo nome." },
+    { question: "Posso migrar do ConvertKit para o ActiveCampaign?", answer: "Sim. O ActiveCampaign oferece servicos de migracao gratuita para contas qualificadas. Voce pode exportar sua lista de assinantes, tags e automacoes basicas do ConvertKit e importa-las no ActiveCampaign." },
+    { question: "Qual plataforma tem melhor entregabilidade?", answer: "Ambas as plataformas mantem taxas de entregabilidade fortes. O ActiveCampaign tem uma ligeira vantagem devido a sua aplicacao mais rigorosa de conformidade e otimizacao de horario de envio baseada em aprendizado de maquina nos planos superiores." },
+    { question: "O ActiveCampaign oferece um plano gratuito?", answer: "Nao. O ActiveCampaign nao oferece plano gratuito — apenas um teste gratuito de 14 dias. Se voce precisa de um ponto de partida gratuito, o plano Newsletter do ConvertKit suporta ate 10.000 assinantes sem custo." },
+  ],
+});
+
+// ============================================================
+// email-marketing/getresponse-vs-aweber
+// ============================================================
+registerArticleContent({
+  locale: "pt",
+  sectorSlug: "email-marketing",
+  articleSlug: "getresponse-vs-aweber",
+  title: "GetResponse vs AWeber (2026): tudo-em-um moderno vs confiabilidade classica",
+  description: "GetResponse vs AWeber comparados em precos, automacao, webinars e entregabilidade de email.",
+  h1: "GetResponse vs AWeber (2026)",
+  subtitle: "A plataforma de marketing tudo-em-um com webinars integrados contra o veterano do email marketing focado em simplicidade — comparados em precos, funcionalidades e suporte.",
+  date: "2026-12-22",
+  readTime: "12 min de leitura",
+  sectorName: "Email Marketing",
+  shortTitle: "GetResponse vs AWeber",
+  verdict: {
+    toolA: { icon: "🚀", toolName: "GetResponse", reasons: ["Voce quer webinars integrados na mesma plataforma", "Voce precisa de funis de vendas e landing pages avancadas", "Voce quer ferramentas de IA para redacao de emails", "Voce quer uma plataforma tudo-em-um para substituir varias ferramentas"] },
+    toolB: { icon: "📬", toolName: "AWeber", reasons: ["Voce quer suporte telefonico 24/7 em todos os planos", "Voce prefere uma plataforma simples e direta", "Voce precisa de mais de 600 templates de email", "Voce quer comecar a enviar campanhas rapidamente"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🚀 GetResponse",
+    toolBHeader: "📬 AWeber",
+    rows: [
+      { feature: "Plano gratuito", toolA: "500 contatos, 2.500 emails/mes", toolB: "500 assinantes, 3.000 emails/mes" },
+      { feature: "Preco inicial pago", toolA: "$19/mes (1.000 contatos)", toolB: "$15/mes (500 assinantes)", winner: "b" },
+      { feature: "Webinars", toolA: "Integrados (plano Creator)", toolB: "Nao disponivel", winner: "a" },
+      { feature: "Landing pages", toolA: "Construtor avancado em todos os planos", toolB: "Construtor basico em todos os planos", winner: "a" },
+      { feature: "Automacao", toolA: "Fluxos visuais avancados", toolB: "Campanhas basicas (3 no Lite)", winner: "a" },
+      { feature: "Ferramentas de IA", toolA: "Redator de email IA, linhas de assunto", toolB: "Assistente de escrita IA (beta)", winner: "a" },
+      { feature: "Funis de conversao", toolA: "Funis de vendas integrados", toolB: "Nao disponivel", winner: "a" },
+      { feature: "Suporte telefonico", toolA: "Nao disponivel", toolB: "24/7 em todos os planos", winner: "b" },
+      { feature: "Templates de email", toolA: "150+ templates", toolB: "600+ templates", winner: "b" },
+      { feature: "Ideal para", toolA: "Profissionais de marketing tudo-em-um", toolB: "Simplicidade para pequenos negocios" },
+    ],
+  },
+  sections: [
+    { title: "Comparacao de precos", paragraphs: [
+      "O GetResponse oferece um plano gratuito para ate 500 contatos com 2.500 emails por mes. O plano Starter comeca em $19 por mes para 1.000 contatos com emails ilimitados. O plano Marketer a $54 por mes adiciona automacao avancada e webinars. O plano Creator a $62 por mes inclui cursos online e recursos de monetizacao. A cobranca anual economiza 18%.",
+      "O AWeber oferece um plano gratuito para ate 500 assinantes com 3.000 emails por mes. O plano Lite comeca em $15 por mes para 500 assinantes. O plano Plus a $30 por mes desbloqueia automacao avancada, testes A/B e relatorios detalhados de entregabilidade. O AWeber aumentou seus precos em 50 a 150% em dezembro de 2024, eliminando precos antigos.",
+      "Na comparacao de precos, o AWeber e mais barato no nivel inicial. Porem, o GetResponse oferece significativamente mais funcionalidades por dolar — incluindo webinars, funis de conversao e ferramentas de IA que o AWeber simplesmente nao possui.",
+    ] },
+    { title: "Webinars e funis de conversao", paragraphs: [
+      "O maior diferencial do GetResponse e ter webinars integrados. No plano Creator, voce pode hospedar webinars ao vivo com ate 300 participantes, gravar sessoes, compartilhar tela e coletar leads — tudo dentro da mesma plataforma. Isso elimina a necessidade de pagar por uma ferramenta de webinar separada.",
+      "O AWeber nao oferece webinars ou funis de conversao. Sua forca esta na confiabilidade e simplicidade do email marketing puro. Se voce precisa apenas enviar newsletters e automacoes basicas, o AWeber faz isso muito bem com uma das maiores bibliotecas de templates do mercado.",
+    ] },
+    { title: "Facilidade de uso e suporte", paragraphs: [
+      "O AWeber se destaca no suporte ao cliente. Ele oferece suporte telefonico 24/7 em todos os planos — algo raro no setor de email marketing. Alem disso, chat ao vivo e suporte por email estao disponiveis. Para pequenos empresarios que valorizam poder ligar e conversar com alguem, isso e um diferencial significativo.",
+      "O GetResponse tem uma interface moderna e intuitiva, mas sua amplitude de funcionalidades pode ser avassaladora para iniciantes. O suporte e via chat ao vivo e email, sem opcao de telefone. Para profissionais de marketing que querem uma plataforma completa, a curva de aprendizado vale a pena pelo poder que ela oferece.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🚀", title: "GetResponse e melhor para:", items: ["Profissionais de marketing que querem consolidar ferramentas", "Empresas que precisam de webinars integrados", "Criadores de cursos online e funis de vendas", "Equipes que valorizam ferramentas de IA para produtividade", "Empresas em crescimento que precisam de automacao avancada"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "📬", title: "AWeber e melhor para:", items: ["Pequenos empresarios que valorizam suporte telefonico 24/7", "Iniciantes que querem comecar rapidamente", "Empresas que precisam de muitos templates de email", "Profissionais que preferem simplicidade e confiabilidade", "Usuarios que querem email marketing sem complicacao"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "GetResponse e AWeber representam duas filosofias diferentes de email marketing. O GetResponse e a plataforma tudo-em-um que pode substituir varias ferramentas. O AWeber e o veterano confiavel que faz email marketing com excelencia e suporte humano incomparavel.",
+    recommendation: "Escolha o GetResponse se voce quer uma plataforma unica que substitua seu email, webinar, landing pages e funis — a consolidacao pode economizar centenas de dolares por mes. Escolha o AWeber se voce quer email marketing confiavel com complexidade minima e suporte telefonico 24/7.",
+  },
+  faq: [
+    { question: "O GetResponse pode substituir minha ferramenta de webinar?", answer: "Sim. O GetResponse inclui webinars integrados no plano Creator e superiores, com ate 300 participantes ao vivo, gravacao de sessoes e compartilhamento de tela. Para muitas empresas, isso elimina a necessidade de uma ferramenta separada." },
+    { question: "Por que o AWeber aumentou seus precos?", answer: "Em dezembro de 2024, o AWeber aumentou precos em 50 a 150% e eliminou todos os precos antigos. A empresa citou investimentos em novas funcionalidades, incluindo ferramentas de IA e automacao aprimorada." },
+    { question: "Qual tem melhor entregabilidade de email?", answer: "Ambos mantem boas taxas de entregabilidade. O AWeber tem uma ligeira vantagem historica devido ao seu foco exclusivo em email e politicas rigorosas de conformidade. O GetResponse tambem entrega bem, especialmente com otimizacao de horario de envio por IA." },
+    { question: "O AWeber tem automacao?", answer: "Sim, mas limitada. O plano Lite permite 3 automacoes basicas. O plano Plus desbloqueia automacao avancada com sequencias de comportamento. Para automacao complexa, o GetResponse e significativamente mais poderoso." },
+  ],
+});
+
+// ============================================================
+// email-marketing/mailerlite-vs-constant-contact
+// ============================================================
+registerArticleContent({
+  locale: "pt",
+  sectorSlug: "email-marketing",
+  articleSlug: "mailerlite-vs-constant-contact",
+  title: "MailerLite vs Constant Contact (2026): alternativa economica vs marca estabelecida",
+  description: "MailerLite vs Constant Contact comparados em precos, funcionalidades, automacao e facilidade de uso.",
+  h1: "MailerLite vs Constant Contact (2026)",
+  subtitle: "A alternativa economica e moderna contra a marca estabelecida com suporte telefonico e marketing de eventos — comparados em precos, funcionalidades e custo-beneficio.",
+  date: "2026-12-22",
+  readTime: "11 min de leitura",
+  sectorName: "Email Marketing",
+  shortTitle: "MailerLite vs Constant Contact",
+  verdict: {
+    toolA: { icon: "💚", toolName: "MailerLite", reasons: ["Voce quer o melhor custo-beneficio em email marketing", "Voce precisa de um plano gratuito para comecar", "Voce quer um construtor de sites integrado", "Voce vende assinaturas digitais pagas"] },
+    toolB: { icon: "📮", toolName: "Constant Contact", reasons: ["Voce precisa de suporte telefonico em todos os planos", "Voce organiza eventos com inscricao e RSVP", "Voce quer anuncios no Facebook e Instagram integrados", "Voce prefere uma marca reconhecida e estabelecida"] },
+  },
+  comparisonTable: {
+    toolAHeader: "💚 MailerLite",
+    toolBHeader: "📮 Constant Contact",
+    rows: [
+      { feature: "Plano gratuito", toolA: "250 assinantes, 2.500 emails/mes", toolB: "Sem plano gratuito (teste de 60 dias)", winner: "a" },
+      { feature: "Preco inicial pago", toolA: "$12/mes (500 assinantes)", toolB: "$12/mes (500 contatos)" },
+      { feature: "Com 2.500 contatos", toolA: "~$25/mes (Comfort)", toolB: "~$50/mes (Lite)", winner: "a" },
+      { feature: "Automacao", toolA: "Construtor visual, todos os planos pagos", toolB: "Plano Standard ou superior", winner: "a" },
+      { feature: "Marketing de eventos", toolA: "Nao disponivel", toolB: "Inscricao e RSVP integrados", winner: "b" },
+      { feature: "Construtor de sites", toolA: "Construtor completo em todos os planos", toolB: "Construtor basico", winner: "a" },
+      { feature: "Anuncios em redes sociais", toolA: "Nao disponivel", toolB: "Facebook e Instagram integrados", winner: "b" },
+      { feature: "Venda de produtos digitais", toolA: "Integrada (assinaturas pagas)", toolB: "Nao disponivel", winner: "a" },
+      { feature: "Suporte telefonico", toolA: "Nao disponivel", toolB: "Todos os planos pagos", winner: "b" },
+      { feature: "Ideal para", toolA: "Equipes modernas com orcamento limitado", toolB: "Negocios locais, eventos" },
+    ],
+  },
+  sections: [
+    { title: "Comparacao de precos", paragraphs: [
+      "O MailerLite e uma das plataformas de email marketing mais acessiveis do mercado. O plano gratuito suporta ate 250 assinantes com 2.500 emails por mes. O plano Comfort comeca em $12 por mes para 500 assinantes com emails ilimitados. O plano Power a $25 por mes adiciona templates HTML personalizados, editor de newsletter e suporte prioritario. Em junho de 2026, os planos foram renomeados de Growing Business e Advanced para Comfort e Power.",
+      "O Constant Contact nao oferece plano gratuito — apenas um teste de 60 dias. O plano Lite comeca em $12 por mes para 500 contatos. O plano Standard a $35 por mes adiciona automacao, agendamento de redes sociais e anuncios. O plano Premium a $80 por mes inclui SEO e relatorios avancados. A cobranca anual economiza ate 15%.",
+      "A diferenca de preco fica dramatica conforme sua lista cresce. Com 2.500 contatos, o MailerLite Comfort custa cerca de $25 por mes, enquanto o Constant Contact Lite custa cerca de $50. Com 10.000 contatos, a diferenca e ainda maior. Para empresas conscientes do orcamento, o MailerLite oferece valor significativamente melhor.",
+    ] },
+    { title: "Funcionalidades e capacidades", paragraphs: [
+      "O MailerLite se destaca em custo-beneficio. Mesmo nos planos mais baratos, voce tem acesso a automacao visual, construtor de sites completo, landing pages ilimitadas, formularios de inscricao e venda de assinaturas digitais. E uma plataforma moderna que inclui tudo o que a maioria das pequenas empresas precisa.",
+      "O Constant Contact brilha em areas que o MailerLite nao cobre. O marketing de eventos com inscricao e RSVP e uma funcionalidade exclusiva valiosa para organizacoes que realizam eventos regularmente. Os anuncios integrados no Facebook e Instagram permitem gerenciar campanhas pagas diretamente da plataforma. E o suporte telefonico em todos os planos pagos e um diferencial importante.",
+    ] },
+    { title: "Facilidade de uso e suporte", paragraphs: [
+      "O MailerLite tem uma das interfaces mais limpas e modernas do setor. O editor de arrastar e soltar e intuitivo, e ate iniciantes conseguem criar campanhas profissionais rapidamente. O suporte e via chat ao vivo e email, com tempos de resposta geralmente rapidos.",
+      "O Constant Contact oferece uma experiencia mais tradicional, com suporte telefonico como grande diferencial. Para pequenos empresarios que preferem falar com alguem ao telefone quando tem um problema, isso e inestimavel. A interface e funcional, mas menos moderna que a do MailerLite.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "💚", title: "MailerLite e melhor para:", items: ["Startups e freelancers com orcamento limitado", "Criadores que vendem assinaturas digitais", "Empresas que precisam de um construtor de sites integrado", "Equipes que valorizam design moderno e simplicidade", "Negocios em crescimento que precisam de automacao acessivel"], colorClass: "bg-green-50 border-green-200" },
+    toolB: { icon: "📮", title: "Constant Contact e melhor para:", items: ["Organizacoes que realizam eventos regularmente", "Empresas que precisam de suporte telefonico", "Negocios locais que gerenciam anuncios em redes sociais", "Organizacoes sem fins lucrativos (descontos de ate 30%)", "Empresas que preferem uma marca reconhecida e estabelecida"], colorClass: "bg-orange-50 border-orange-200" },
+  },
+  finalVerdict: {
+    text: "MailerLite e Constant Contact atendem necessidades diferentes. O MailerLite e imbativel em custo-beneficio com funcionalidades modernas. O Constant Contact justifica seu preco mais alto com marketing de eventos, anuncios em redes sociais e suporte telefonico.",
+    recommendation: "Escolha o MailerLite se sua prioridade e obter o maximo de funcionalidades de email marketing pelo menor custo. Escolha o Constant Contact se voce organiza eventos, precisa de suporte telefonico ou gerencia anuncios em redes sociais junto com campanhas de email.",
+  },
+  faq: [
+    { question: "O MailerLite mudou o nome dos planos em 2026?", answer: "Sim. Em junho de 2026, o MailerLite renomeou seus planos de Growing Business e Advanced para Comfort e Power. As funcionalidades e precos tambem foram ajustados, e o plano gratuito foi reduzido de 500 para 250 assinantes." },
+    { question: "O Constant Contact oferece um plano gratuito?", answer: "Nao. O Constant Contact nao oferece plano gratuito — apenas um teste de 60 dias. Apos o teste, voce precisa escolher um plano pago a partir de $12 por mes." },
+    { question: "Qual e melhor para e-commerce?", answer: "O MailerLite integra-se com Shopify e WooCommerce e oferece venda de assinaturas digitais integrada. O Constant Contact tambem integra-se com plataformas de e-commerce. Para e-commerce basico, ambos funcionam bem, mas o MailerLite e significativamente mais barato." },
+    { question: "Posso gerenciar eventos com o MailerLite?", answer: "Nao. O MailerLite nao possui funcionalidades de marketing de eventos. Se voce precisa de inscricao de eventos, RSVP e gerenciamento de participantes integrado ao email marketing, o Constant Contact e a melhor opcao." },
+  ],
+});
+
+// ============================================================
+// email-marketing/klicktipp-vs-mailchimp
+// ============================================================
+registerArticleContent({
+  locale: "pt",
+  sectorSlug: "email-marketing",
+  articleSlug: "klicktipp-vs-mailchimp",
+  title: "KlickTipp vs Mailchimp (2026): campeao DACH vs lider global",
+  description: "KlickTipp vs Mailchimp comparados para o mercado alemao — precos, GDPR, automacao e CRM baseado em tags.",
+  h1: "KlickTipp vs Mailchimp (2026)",
+  subtitle: "A plataforma de email marketing alema com hospedagem de dados na UE contra o lider global do mercado — comparados em precos, conformidade com GDPR, automacao e gestao de contatos.",
+  date: "2026-12-22",
+  readTime: "11 min de leitura",
+  sectorName: "Email Marketing",
+  shortTitle: "KlickTipp vs Mailchimp",
+  verdict: {
+    toolA: { icon: "🇩🇪", toolName: "KlickTipp", reasons: ["Voce opera principalmente na Alemanha, Austria ou Suica", "A conformidade com o GDPR e inegociavel para voce", "Voce prefere gestao de contatos baseada em tags", "Voce precisa de SMS integrado na mesma plataforma"] },
+    toolB: { icon: "📧", toolName: "Mailchimp", reasons: ["Voce tem um publico global", "Voce precisa de integracoes extensivas com terceiros", "Voce quer comecar com um plano gratuito", "Voce administra um e-commerce com integracoes profundas"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🇩🇪 KlickTipp",
+    toolBHeader: "📧 Mailchimp",
+    rows: [
+      { feature: "Preco inicial", toolA: "30 euros/mes (2.500 contatos)", toolB: "Gratuito (500 contatos)", winner: "b" },
+      { feature: "Plano gratuito", toolA: "Sem plano gratuito", toolB: "500 contatos, 1.000 emails/mes", winner: "b" },
+      { feature: "Hospedagem de dados", toolA: "Servidores na UE (Alemanha)", toolB: "Servidores nos EUA (Intuit)", winner: "a" },
+      { feature: "Conformidade GDPR", toolA: "Nativa, integrada por design", toolB: "Suportada (baseada nos EUA)", winner: "a" },
+      { feature: "Gestao de contatos", toolA: "Baseada em tags (sem listas)", toolB: "Baseada em listas com tags", winner: "a" },
+      { feature: "Automacao", toolA: "Fluxos avancados baseados em tags", toolB: "Construtor visual de jornadas", winner: "a" },
+      { feature: "SMS marketing", toolA: "Integrado", toolB: "Complemento (Standard+)", winner: "a" },
+      { feature: "Integracoes", toolA: "Limitadas (ecossistema alemao)", toolB: "300+ integracoes nativas", winner: "b" },
+      { feature: "Idioma da interface", toolA: "Alemao prioritario", toolB: "Multilingue (EN prioritario)", winner: "b" },
+      { feature: "Ideal para", toolA: "Empresas DACH, coaches", toolB: "E-commerce global, marcas" },
+    ],
+  },
+  sections: [
+    { title: "Comparacao de precos", paragraphs: [
+      "O KlickTipp comeca em 30 euros por mes para o plano Standard com 2.500 contatos. O plano Premium a 50 euros por mes suporta 5.000 contatos. O plano Deluxe a 70 euros por mes suporta 7.500 contatos. O plano Enterprise a 170 euros por mes oferece recursos avancados e suporte dedicado. Nao ha plano gratuito.",
+      "O Mailchimp oferece um plano gratuito para ate 500 contatos com 1.000 envios por mes. O plano Essentials comeca em $13 por mes para 500 contatos. O plano Standard a $20 por mes adiciona automacao e segmentacao comportamental. O plano Premium a $350 por mes inclui testes multivariados e segmentacao avancada.",
+      "O KlickTipp e claramente mais caro no nivel inicial. Porem, para empresas no espaco DACH que precisam de conformidade rigorosa com o GDPR e hospedagem de dados na UE, o custo adicional representa seguranca juridica e tranquilidade regulatoria.",
+    ] },
+    { title: "GDPR e privacidade de dados", paragraphs: [
+      "O KlickTipp foi construido com o GDPR como prioridade desde o inicio. Todos os dados sao hospedados em servidores na Alemanha, sujeitos a legislacao alema e europeia de protecao de dados. O processamento de consentimento, exclusao de dados e portabilidade sao funcionalidades nativas. Para empresas na Alemanha, Austria e Suica, isso elimina riscos regulatorios.",
+      "O Mailchimp e compativel com o GDPR, mas e uma empresa americana pertencente a Intuit, com dados hospedados nos EUA. Embora ofereca ferramentas de conformidade com o GDPR, a transferencia de dados para os EUA pode ser uma preocupacao para empresas europeias, especialmente apos decisoes juridicas como Schrems II.",
+    ] },
+    { title: "Gestao de contatos baseada em tags vs listas", paragraphs: [
+      "O KlickTipp usa um sistema puramente baseado em tags. Em vez de organizar contatos em listas separadas, voce atribui tags que descrevem interesses, comportamentos e estagios do funil. Um contato pode ter dezenas de tags sem precisar estar em varias listas. Isso elimina duplicatas e permite segmentacao precisa.",
+      "O Mailchimp usa um sistema baseado em listas com tags opcionais. Voce cria listas separadas para diferentes publicos, e cada contato em uma lista conta separadamente na sua cota. Se o mesmo contato estiver em tres listas, voce paga por tres contatos. Para empresas com segmentacao complexa, o modelo de tags do KlickTipp e mais eficiente e economico.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🇩🇪", title: "KlickTipp e melhor para:", items: ["Empresas na Alemanha, Austria e Suica", "Coaches e consultores no espaco DACH", "Empresas que exigem hospedagem de dados na UE", "Negocios que precisam de gestao de contatos baseada em tags", "Empresas com conformidade GDPR rigorosa"], colorClass: "bg-yellow-50 border-yellow-200" },
+    toolB: { icon: "📧", title: "Mailchimp e melhor para:", items: ["Empresas com publico global", "Lojas de e-commerce com integracoes profundas", "Startups que querem comecar com um plano gratuito", "Equipes que precisam de 300+ integracoes", "Marcas que valorizam ferramentas de design de email"], colorClass: "bg-teal-50 border-teal-200" },
+  },
+  finalVerdict: {
+    text: "KlickTipp e Mailchimp servem mercados diferentes. O KlickTipp e a escolha ideal para empresas no espaco DACH que precisam de conformidade GDPR nativa e gestao de contatos baseada em tags. O Mailchimp e a plataforma mais versatil para empresas globais com necessidades de integracao extensivas.",
+    recommendation: "Escolha o KlickTipp se voce opera na Alemanha, Austria ou Suica e a conformidade com o GDPR e prioridade — sua hospedagem alema e arquitetura baseada em tags o tornam a plataforma de email mais forte para negocios DACH. Escolha o Mailchimp se voce tem um publico global e precisa de integracoes extensivas.",
+  },
+  faq: [
+    { question: "O KlickTipp esta disponivel apenas em alemao?", answer: "O KlickTipp e focado no mercado de lingua alema, com interface e suporte prioritariamente em alemao. Porem, pode ser usado em outros idiomas com algumas limitacoes na documentacao e suporte." },
+    { question: "O Mailchimp e compativel com o GDPR?", answer: "Sim. O Mailchimp oferece ferramentas de conformidade com o GDPR, incluindo formularios de consentimento e gerenciamento de dados. Porem, como empresa americana com dados nos EUA, empresas europeias devem avaliar as implicacoes da transferencia de dados transatlantica." },
+    { question: "O que e gestao de contatos baseada em tags?", answer: "Em vez de organizar contatos em listas separadas, voce atribui tags (etiquetas) que descrevem cada contato. Um unico contato pode ter multiplas tags sem duplicatas. Isso permite segmentacao precisa e elimina o problema de pagar por duplicatas em varias listas." },
+    { question: "Posso usar o KlickTipp fora da Alemanha?", answer: "Sim. O KlickTipp pode ser usado em qualquer lugar, mas seus maiores diferenciais — hospedagem de dados alema, suporte em alemao e conformidade GDPR nativa — sao mais relevantes para empresas no espaco DACH." },
+  ],
+});
+
+// ============================================================
+// crm/pipedrive-vs-close
+// ============================================================
+registerArticleContent({
+  locale: "pt",
+  sectorSlug: "crm",
+  articleSlug: "pipedrive-vs-close",
+  title: "Pipedrive vs Close (2026): pipeline visual vs CRM de vendas outbound",
+  description: "Pipedrive vs Close comparados em precos, chamadas integradas, automacao e gestao de pipeline.",
+  h1: "Pipedrive vs Close (2026)",
+  subtitle: "O CRM de pipeline visual contra a potencia de vendas outbound com chamadas integradas — comparados em precos, funcionalidades e abordagem de vendas.",
+  date: "2026-12-22",
+  readTime: "12 min de leitura",
+  sectorName: "CRM",
+  shortTitle: "Pipedrive vs Close",
+  verdict: {
+    toolA: { icon: "🔵", toolName: "Pipedrive", reasons: ["Seu processo de vendas e centrado em negocios e estagios", "Voce precisa de visibilidade sobre a saude do pipeline", "Voce quer 500+ integracoes nativas", "Voce prefere o melhor pipeline visual Kanban da categoria"] },
+    toolB: { icon: "🟢", toolName: "Close", reasons: ["Sua equipe depende de volume de chamadas e prospeccao", "Voce quer discador, SMS e email em uma unica plataforma", "Voce precisa de um agente de vendas com IA (Chloe)", "Voce valoriza sequencias de email integradas em todos os planos"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🔵 Pipedrive",
+    toolBHeader: "🟢 Close",
+    rows: [
+      { feature: "Preco inicial", toolA: "$14/usuario/mes (anual)", toolB: "$9/mes (Solo, 1 usuario)", winner: "b" },
+      { feature: "Plano gratuito", toolA: "Nao (teste de 14 dias)", toolB: "Nao (teste de 14 dias)" },
+      { feature: "Chamadas integradas", toolA: "Complemento (a partir de $41/usuario/mes)", toolB: "Discador integrado", winner: "b" },
+      { feature: "SMS", toolA: "Via integracoes", toolB: "SMS outbound integrado", winner: "b" },
+      { feature: "Sequencias de email", toolA: "Plano Growth ou superior", toolB: "Todos os planos", winner: "b" },
+      { feature: "Funcionalidades de IA", toolA: "Assistente de vendas IA", toolB: "Agente de vendas IA Chloe (Growth+)", winner: "b" },
+      { feature: "Visao de pipeline", toolA: "Melhor Kanban visual da categoria", toolB: "Visao basica de pipeline", winner: "a" },
+      { feature: "Integracoes", toolA: "500+ integracoes nativas", toolB: "100+ integracoes", winner: "a" },
+      { feature: "Relatorios", toolA: "Relatorios personalizados avancados", toolB: "Relatorios de vendas integrados", winner: "a" },
+      { feature: "Ideal para", toolA: "Gestao visual de negocios", toolB: "Vendas outbound de alto volume" },
+    ],
+  },
+  sections: [
+    { title: "Comparacao de precos", paragraphs: [
+      "O Pipedrive oferece quatro planos: Lite a $14/usuario/mes, Growth a $39, Premium a $49 e Ultimate a $79 (precos anuais). Nao ha plano gratuito, mas um teste de 14 dias esta disponivel. Os complementos como LeadBooster, Projetos e Campanhas sao cobrados separadamente, entre $6 e $41 por usuario por mes.",
+      "O Close tem quatro planos: Solo a $9/mes para 1 usuario (anual), Essentials a $35/usuario/mes, Growth a $99/usuario/mes e Scale a $139/usuario/mes. O plano Solo e limitado a um usuario e 10.000 leads. As chamadas e SMS sao cobrados por uso alem dos planos. O plano Growth inclui o agente de vendas IA Chloe.",
+      "Para equipes pequenas que fazem muitas chamadas, o Close pode ser mais economico porque inclui discador integrado. O Pipedrive exige um complemento pago para chamadas. Para equipes que focam em gestao de pipeline visual, o Pipedrive oferece melhor custo-beneficio nos planos iniciais.",
+    ] },
+    { title: "Comunicacao e prospeccao", paragraphs: [
+      "O Close foi construido para equipes de vendas outbound. Seu discador integrado permite chamadas em um clique, gravacao automatica e registro no CRM. O SMS outbound esta disponivel em todos os planos. As sequencias de email permitem criar cadencias automatizadas de prospeccao. No plano Growth, o agente de vendas IA Chloe pode ligar para leads, qualificar prospects e agendar reunioes automaticamente.",
+      "O Pipedrive foca na gestao visual do pipeline. Suas capacidades de comunicacao sao mais limitadas nativamente — as chamadas requerem o complemento LeadBooster ou integracoes com terceiros. As sequencias de email estao disponiveis apenas no plano Growth ou superior. Porem, com 500+ integracoes, voce pode conectar facilmente ferramentas de comunicacao dedicadas.",
+    ] },
+    { title: "Gestao de pipeline e usabilidade", paragraphs: [
+      "O Pipedrive tem o melhor pipeline visual Kanban do mercado de CRM. Arrastar e soltar negocios entre estagios e intuitivo, e os relatorios de saude do pipeline ajudam a prever receita. Para equipes centradas em negocios que gerenciam oportunidades atraves de estagios, a experiencia do Pipedrive e incomparavel.",
+      "O Close tem uma visao de pipeline funcional, mas nao e seu foco principal. O CRM e otimizado para atividades — volume de chamadas, cadencias de email e velocidade de resposta a leads. Se o sucesso da sua equipe depende de metricas de atividade em vez de gestao de estagios, o Close e a melhor escolha.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🔵", title: "Pipedrive e melhor para:", items: ["Equipes centradas em negocios e estagios de pipeline", "Empresas que precisam de relatorios visuais avancados", "Equipes que usam muitas integracoes de terceiros", "Gestores de vendas que monitoram saude do pipeline", "Empresas que preferem o melhor Kanban da categoria"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🟢", title: "Close e melhor para:", items: ["Equipes de vendas outbound de alto volume", "Empresas que fazem muitas chamadas diariamente", "Equipes que precisam de SMS e email em uma plataforma", "Startups SaaS com foco em prospeccao rapida", "Equipes que querem um agente de vendas com IA"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "Pipedrive e Close sao otimizados para abordagens de vendas diferentes. O Pipedrive e centrado em negocios — voce gerencia oportunidades atraves de estagios e precisa de visibilidade sobre o pipeline. O Close e centrado em atividades — o sucesso depende de volume de chamadas, cadencias de email e prospeccao rapida.",
+    recommendation: "Escolha o Pipedrive se seu processo de vendas e centrado em negocios e voce precisa de visibilidade sobre a saude do pipeline. Escolha o Close se o sucesso da sua equipe depende de volume de chamadas, cadencias de email e prospeccao outbound rapida.",
+  },
+  faq: [
+    { question: "O Close inclui custos de chamadas no preco?", answer: "Nao. As chamadas e SMS sao cobrados por uso alem do preco do plano. Chamadas saintes custam aproximadamente $0,02 por minuto. O discador integrado esta incluido, mas o uso da telefonia e cobrado separadamente." },
+    { question: "O Pipedrive suporta chamadas frias?", answer: "Nao nativamente. O Pipedrive requer o complemento LeadBooster (a partir de $41/usuario/mes) ou integracoes com ferramentas de discagem como Aircall ou JustCall para chamadas outbound." },
+    { question: "O que e Chloe, o agente de IA do Close?", answer: "Chloe e um agente de vendas com IA disponivel no plano Growth ou superior. Ela pode ligar para leads, qualificar prospects, agendar reunioes e atualizar o CRM automaticamente, reduzindo significativamente o trabalho manual da equipe de vendas." },
+    { question: "Qual e mais facil de configurar?", answer: "Ambos sao relativamente simples. O Pipedrive tem uma configuracao mais visual e intuitiva. O Close e direto para equipes que focam em comunicacao — a integracao de email e telefone e quase instantanea." },
+  ],
+});
+
+// ============================================================
+// crm/zoho-crm-vs-monday-sales
+// ============================================================
+registerArticleContent({
+  locale: "pt",
+  sectorSlug: "crm",
+  articleSlug: "zoho-crm-vs-monday-sales",
+  title: "Zoho CRM vs Monday Sales CRM (2026): ecossistema profundo vs simplicidade visual",
+  description: "Zoho CRM vs Monday Sales comparados em precos, funcionalidades, automacao e facilidade de uso.",
+  h1: "Zoho CRM vs Monday Sales CRM (2026)",
+  subtitle: "O ecossistema de negocios completo com 40+ aplicativos contra o CRM visual baseado em quadros — comparados em precos, profundidade de funcionalidades e facilidade de adocao.",
+  date: "2026-12-22",
+  readTime: "12 min de leitura",
+  sectorName: "CRM",
+  shortTitle: "Zoho CRM vs Monday Sales",
+  verdict: {
+    toolA: { icon: "🔴", toolName: "Zoho CRM", reasons: ["Voce quer o maximo de funcionalidades pelo menor preco", "Voce precisa de um ecossistema completo (CRM, contabilidade, helpdesk)", "Voce quer IA avancada com Zia (scoring, previsoes, voz)", "Voce precisa de um plano gratuito para ate 3 usuarios"] },
+    toolB: { icon: "🟣", toolName: "Monday Sales CRM", reasons: ["Sua prioridade e que a equipe realmente use o CRM", "Voce prefere fluxos de trabalho visuais e intuitivos", "Voce ja usa Monday.com para gestao de projetos", "Voce quer adocao rapida sem treinamento extensivo"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🔴 Zoho CRM",
+    toolBHeader: "🟣 Monday Sales CRM",
+    rows: [
+      { feature: "Preco inicial", toolA: "$14/usuario/mes (anual)", toolB: "$12/vaga/mes (minimo 3 vagas)", winner: "b" },
+      { feature: "Plano gratuito", toolA: "Sim (ate 3 usuarios)", toolB: "Nao (teste de 14 dias)", winner: "a" },
+      { feature: "Funcionalidades de IA", toolA: "Zia IA (scoring, previsoes, voz)", toolB: "Assistentes de IA basicos", winner: "a" },
+      { feature: "Automacao", toolA: "Blueprints e macros avancados", toolB: "Automacoes visuais (Standard+)", winner: "a" },
+      { feature: "Ecossistema", toolA: "40+ aplicativos Zoho (Desk, Books, etc.)", toolB: "Monday Work OS (PM, Dev, etc.)", winner: "a" },
+      { feature: "Personalizacao", toolA: "Design Canvas, modulos customizados", toolB: "Quadros no-code, qualquer fluxo", winner: "b" },
+      { feature: "Facilidade de uso", toolA: "Curva de aprendizado moderada", toolB: "Extremamente intuitivo", winner: "b" },
+      { feature: "Email marketing", toolA: "Campanhas e templates integrados", toolB: "Rastreamento basico de email", winner: "a" },
+      { feature: "App mobile", toolA: "Completo com IA", toolB: "Bom, baseado em quadros", winner: "a" },
+      { feature: "Ideal para", toolA: "CRM rico em funcionalidades com orcamento limitado", toolB: "Equipes visuais, adocao rapida" },
+    ],
+  },
+  sections: [
+    { title: "Comparacao de precos", paragraphs: [
+      "O Zoho CRM oferece cinco edicoes: Gratuito (ate 3 usuarios), Standard a $14/usuario/mes, Professional a $23/usuario/mes, Enterprise a $40/usuario/mes e Ultimate a $52/usuario/mes. Os precos sao com cobranca anual. O plano gratuito inclui funcionalidades basicas de CRM sem custo — uma raridade no mercado.",
+      "O Monday Sales CRM tem quatro planos: Basic a $12/vaga/mes, Standard a $17/vaga/mes, Pro a $28/vaga/mes e Enterprise com preco personalizado. Todos os planos exigem um minimo de 3 vagas. Os precos sao com cobranca anual. Um teste gratuito de 14 dias esta disponivel.",
+      "O Zoho CRM oferece mais funcionalidades por dolar em todos os niveis de preco. O plano gratuito sozinho o torna a melhor opcao para microempresas. Porem, o Monday Sales CRM pode ser mais economico para equipes de exatamente 3 pessoas que precisam de funcionalidades basicas de CRM.",
+    ] },
+    { title: "Funcionalidades e ecossistema", paragraphs: [
+      "O Zoho CRM e parte de um ecossistema de mais de 40 aplicativos empresariais — incluindo Zoho Desk (helpdesk), Zoho Books (contabilidade), Zoho Projects (gestao de projetos), Zoho Campaigns (email marketing) e muito mais. Para empresas que querem uma plataforma unificada, o Zoho One por $45/usuario/mes da acesso a todos os aplicativos.",
+      "O Monday Sales CRM faz parte do Monday Work OS, que inclui gestao de projetos, desenvolvimento de software e operacoes. Se sua equipe ja usa Monday.com para projetos, adicionar o CRM de vendas cria um espaco de trabalho unificado. Porem, as funcionalidades de CRM sao menos profundas que as do Zoho — sem email marketing integrado, sem IA avancada e sem modulos personalizados.",
+    ] },
+    { title: "Facilidade de uso", paragraphs: [
+      "O Monday Sales CRM brilha na facilidade de adocao. Sua interface baseada em quadros e familiar para qualquer pessoa que ja usou uma planilha ou ferramenta de gestao de projetos. Arrastar e soltar negocios, criar automacoes visuais e personalizar campos e intuitivo. Equipes frequentemente comecam a usar o CRM sem treinamento formal.",
+      "O Zoho CRM tem uma curva de aprendizado moderada. Com tantas funcionalidades e opcoes de personalizacao, pode ser avassalador para iniciantes. Porem, uma vez configurado, oferece poder e flexibilidade incomparaveis. Para equipes tecnicas ou com recursos de administracao dedicados, o investimento em aprendizado vale a pena.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🔴", title: "Zoho CRM e melhor para:", items: ["Empresas que querem o maximo de funcionalidades pelo menor preco", "Equipes que precisam de um ecossistema completo de negocios", "Empresas que valorizam IA avancada (Zia)", "Microempresas que precisam de um CRM gratuito", "Organizacoes com necessidades complexas de personalizacao"], colorClass: "bg-red-50 border-red-200" },
+    toolB: { icon: "🟣", title: "Monday Sales CRM e melhor para:", items: ["Equipes que priorizam adocao rapida e facilidade de uso", "Empresas que ja usam Monday.com para projetos", "Equipes que preferem fluxos de trabalho visuais", "Empresas que precisam de um CRM rapido de implementar", "Equipes nao-tecnicas que querem evitar complexidade"], colorClass: "bg-purple-50 border-purple-200" },
+  },
+  finalVerdict: {
+    text: "Zoho CRM e Monday Sales CRM representam duas abordagens diferentes. O Zoho oferece profundidade incomparavel e custo-beneficio excepcional com seu ecossistema de 40+ aplicativos. O Monday oferece adocao rapida e simplicidade visual que faz equipes realmente usarem o CRM.",
+    recommendation: "Escolha o Zoho CRM se voce quer o maximo de funcionalidades por dolar e planeja construir uma plataforma de negocios completa. Escolha o Monday Sales CRM se sua prioridade e que a equipe realmente use o CRM consistentemente.",
+  },
+  faq: [
+    { question: "O Monday Sales CRM pode substituir um CRM tradicional?", answer: "Para equipes pequenas com necessidades basicas de pipeline, sim. Porem, empresas que precisam de lead scoring, email marketing integrado, automacao avancada ou relatorios complexos acharao o Monday limitado em comparacao com CRMs tradicionais como Zoho." },
+    { question: "O plano gratuito do Zoho CRM e realmente utilizavel?", answer: "Sim. O plano gratuito do Zoho CRM suporta ate 3 usuarios com gestao de contatos, negocios e tarefas basicas. E suficiente para microempresas e freelancers. Para funcionalidades avancadas como automacao e relatorios, voce precisara de um plano pago." },
+    { question: "O que e o minimo de 3 vagas do Monday?", answer: "Todos os planos do Monday Sales CRM exigem a compra de no minimo 3 vagas. Mesmo que voce tenha apenas 1 ou 2 usuarios, pagara por 3 vagas. No plano Basic, isso significa $36 por mes no minimo." },
+    { question: "Qual se integra melhor com outras ferramentas?", answer: "O Zoho CRM se integra nativamente com 40+ aplicativos Zoho e centenas de ferramentas de terceiros. O Monday Sales CRM se integra com o Monday Work OS e oferece integracoes com ferramentas populares via Zapier e integracoes nativas." },
+  ],
+});
+
+// ============================================================
+// crm/freshsales-vs-copper
+// ============================================================
+registerArticleContent({
+  locale: "pt",
+  sectorSlug: "crm",
+  articleSlug: "freshsales-vs-copper",
+  title: "Freshsales vs Copper (2026): CRM com IA vs CRM nativo do Google Workspace",
+  description: "Freshsales vs Copper comparados em precos, funcionalidades IA, integracao Google e facilidade de uso.",
+  h1: "Freshsales vs Copper (2026)",
+  subtitle: "O CRM acessivel com inteligencia artificial contra o CRM nativo do Google Workspace — comparados em precos, funcionalidades e abordagem de gestao de relacionamentos.",
+  date: "2026-12-22",
+  readTime: "11 min de leitura",
+  sectorName: "CRM",
+  shortTitle: "Freshsales vs Copper",
+  verdict: {
+    toolA: { icon: "🟠", toolName: "Freshsales", reasons: ["Voce quer o maximo de funcionalidades pelo menor custo", "Voce precisa de insights e scoring baseados em IA (Freddy)", "Voce se comunica por telefone, email e chat", "Voce quer contatos ilimitados em todos os planos"] },
+    toolB: { icon: "🟤", toolName: "Copper", reasons: ["Sua equipe vive dentro do Google Workspace (Gmail, Calendar, Drive)", "Voce valoriza captura automatica de dados sem entrada manual", "Voce quer um CRM que funcione dentro da barra lateral do Gmail", "Voce e uma agencia, consultoria ou empresa de servicos profissionais"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🟠 Freshsales",
+    toolBHeader: "🟤 Copper",
+    rows: [
+      { feature: "Preco inicial", toolA: "$9/usuario/mes (anual)", toolB: "$23/usuario/mes (anual)", winner: "a" },
+      { feature: "Plano gratuito", toolA: "Nao (teste de 21 dias)", toolB: "Nao (teste de 14 dias)" },
+      { feature: "Funcionalidades de IA", toolA: "Freddy IA (scoring, insights, chatbot)", toolB: "Sugestoes basicas de IA", winner: "a" },
+      { feature: "Integracao Google", toolA: "Sincronizacao Gmail, Google Calendar", toolB: "Barra lateral nativa do Gmail, captura automatica", winner: "b" },
+      { feature: "Telefone integrado", toolA: "Todos os planos (Freshcaller)", toolB: "Apenas via integracoes", winner: "a" },
+      { feature: "Chat ao vivo", toolA: "Integrado (Freshchat)", toolB: "Nao disponivel", winner: "a" },
+      { feature: "Limite de contatos", toolA: "Ilimitado em todos os planos", toolB: "2.500 (Basic) a ilimitado", winner: "a" },
+      { feature: "Gestao de pipeline", toolA: "Pipeline visual com estagios de negocios", toolB: "Pipeline visual com arrastar e soltar" },
+      { feature: "Sequencias de email", toolA: "Plano Pro ou superior", toolB: "Plano Professional ou superior" },
+      { feature: "Ideal para", toolA: "CRM acessivel com IA", toolB: "Equipes centradas no Google" },
+    ],
+  },
+  sections: [
+    { title: "Comparacao de precos", paragraphs: [
+      "O Freshsales oferece tres planos pagos: Growth a $9/usuario/mes, Pro a $39/usuario/mes e Enterprise a $59/usuario/mes (precos anuais). Os precos mensais sao $11, $47 e $71 respectivamente. O plano gratuito foi removido em julho de 2026, substituido por um teste de 21 dias. Todos os planos incluem contatos ilimitados.",
+      "O Copper tem tres planos: Basic a $23/usuario/mes, Professional a $59/usuario/mes e Business a $99/usuario/mes (precos anuais). Os precos mensais sao $29, $69 e $134 respectivamente. O plano Basic limita os contatos a 2.500. Um teste gratuito de 14 dias esta disponivel.",
+      "O Freshsales e significativamente mais barato em todos os niveis. O plano Growth a $9 por mes custa menos de metade do plano Basic do Copper a $23 por mes, e oferece contatos ilimitados. Para equipes preocupadas com orcamento, o Freshsales e a opcao clara.",
+    ] },
+    { title: "Integracao com Google Workspace", paragraphs: [
+      "O Copper e o CRM recomendado pelo Google Workspace. Sua integracao vai muito alem de uma simples sincronizacao — o Copper vive dentro do Gmail como uma barra lateral nativa. Quando voce abre um email, o Copper automaticamente mostra o perfil do contato, historico de negocios e atividades recentes. Contatos, empresas e negocios sao criados automaticamente a partir de emails e eventos do Google Calendar.",
+      "O Freshsales integra-se com Gmail e Google Calendar por sincronizacao, mas nao tem a mesma profundidade nativa. Voce ainda precisa alternar entre as plataformas para acessar todas as funcionalidades do CRM. Para equipes que passam a maior parte do dia dentro do Gmail, o Copper elimina a friccao de alternar entre ferramentas.",
+    ] },
+    { title: "IA e automacao", paragraphs: [
+      "O Freshsales se destaca com Freddy IA — seu assistente de inteligencia artificial. Freddy oferece pontuacao de leads baseada em IA, insights preditivos de vendas, sugestoes de proximas acoes e um chatbot integrado para captura de leads. No plano Pro, Freddy pode prever quais negocios tem maior probabilidade de fechar e sugerir o melhor momento para contato.",
+      "O Copper oferece sugestoes basicas de IA, mas nao tem nada comparavel ao Freddy. Sua forca esta na automacao da entrada de dados — captura automatica de contatos e atividades do Google Workspace. Para equipes que valorizam menos entrada manual de dados acima de insights preditivos de IA, essa abordagem funciona bem.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🟠", title: "Freshsales e melhor para:", items: ["Startups e PMEs com orcamento limitado", "Equipes que precisam de IA para scoring e previsoes", "Empresas que se comunicam por telefone, email e chat", "Equipes de vendas que precisam de contatos ilimitados", "Empresas que querem o maximo de funcionalidades por dolar"], colorClass: "bg-orange-50 border-orange-200" },
+    toolB: { icon: "🟤", title: "Copper e melhor para:", items: ["Equipes 100% integradas ao Google Workspace", "Agencias e consultorias focadas em relacionamentos", "Empresas que valorizam captura automatica de dados", "Equipes que querem um CRM dentro do Gmail", "Empresas de servicos profissionais (advocacia, contabilidade)"], colorClass: "bg-yellow-50 border-yellow-200" },
+  },
+  finalVerdict: {
+    text: "Freshsales e Copper servem necessidades diferentes. O Freshsales oferece o melhor custo-beneficio com funcionalidades de IA avancadas e comunicacao multicanal. O Copper e imbativel para equipes centradas no Google que querem um CRM que funcione dentro do Gmail sem friccao.",
+    recommendation: "Escolha o Freshsales se voce quer mais funcionalidades pelo menor custo, precisa de insights de IA ou se comunica por multiplos canais. Escolha o Copper se sua equipe vive dentro do Google Workspace e valoriza captura automatica de dados acima de IA avancada.",
+  },
+  faq: [
+    { question: "O Copper funciona com Microsoft 365?", answer: "Nao nativamente. O Copper e construido exclusivamente para o Google Workspace. Se sua equipe usa Microsoft 365, o Copper nao e a escolha certa. Considere Freshsales, HubSpot ou Dynamics 365 como alternativas." },
+    { question: "O Freshsales removeu seu plano gratuito?", answer: "Sim. Desde julho de 2026, a pagina de precos do Freshsales nao mostra mais o plano gratuito. Em vez disso, oferece um teste gratuito de 21 dias. O plano Growth comeca em $9 por usuario por mes." },
+    { question: "Qual e o limite de contatos do Copper no plano Basic?", answer: "O plano Basic do Copper limita os contatos a 2.500. Para contatos ilimitados, voce precisa do plano Professional a $59 por usuario por mes ou do plano Business a $99 por usuario por mes." },
+    { question: "Qual e melhor para uma startup?", answer: "Para a maioria das startups, o Freshsales oferece melhor custo-beneficio com funcionalidades de IA, contatos ilimitados e preco mais baixo. Se sua startup e 100% centrada no Google Workspace, o Copper pode justificar o preco mais alto pela experiencia nativa dentro do Gmail." },
+  ],
+});
