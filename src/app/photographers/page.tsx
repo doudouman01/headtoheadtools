@@ -79,6 +79,24 @@ const articles = [
     type: "comparison" as const,
   },
   {
+    slug: "pixpa-vs-squarespace",
+    title: "Pixpa vs Squarespace (2026): Best Website Builder for Photographers",
+    excerpt: "Portfolio galleries, online store, and client proofing — Pixpa's photography focus vs Squarespace's design polish. Pricing and features compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "pixpa-vs-smugmug",
+    title: "Pixpa vs SmugMug (2026): Best Portfolio & Gallery Platform",
+    excerpt: "All-in-one website builder vs print-selling gallery — compared on portfolio features, client galleries, e-commerce, and pricing.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "pixpa-vs-pixieset",
+    title: "Pixpa vs Pixieset (2026): Best All-in-One Photography Platform",
+    excerpt: "Website builder with galleries vs gallery platform with websites — which all-in-one solution fits your photography business better?",
+    type: "comparison" as const,
+  },
+  {
     slug: "best-photography-software",
     title: "7 Best Photography Software in 2026 (Tested & Ranked)",
     excerpt:

@@ -265,8 +265,8 @@ export default function SectorHub({
         )}
       </section>
 
-      {/* Pixpa recommendation — photographers sector only */}
-      {sector.slug === 'photographers' && (
+      {/* Pixpa recommendation — photographers + website-builders sectors */}
+      {(sector.slug === 'photographers' || sector.slug === 'website-builders') && (
         <section className="py-8 px-4 max-w-5xl mx-auto">
           <div className="p-6 bg-indigo-50 border border-indigo-200 rounded-xl text-center">
             <h3 className="text-lg font-bold text-gray-900 mb-2">

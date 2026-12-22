@@ -1922,3 +1922,97 @@ registerArticleContent({ locale: "pt", sectorSlug: "video-podcast", articleSlug:
 
 // BEST-OF-33. website-builders/best-website-builders
 registerArticleContent({ locale: "pt", sectorSlug: "website-builders", articleSlug: "best-website-builders", title: "Melhores Construtores de Sites (2026): Top 7", description: "Compare os 7 melhores construtores de sites em 2026 — Squarespace, Webflow, WordPress e mais — por design, recursos e precos.", h1: "Melhores Construtores de Sites (2026)", subtitle: "Testamos os principais construtores de sites em templates, e-commerce, SEO, performance e custo-beneficio para criar seu site sem codigo.", date: "2026-12-12", readTime: "10 min de leitura", sectorName: "Construtores de Sites", shortTitle: "Melhores Construtores de Sites", verdict: { toolA: { icon: "🥇", toolName: "Squarespace", reasons: ["Voce quer os templates mais bonitos do mercado", "Voce precisa de e-commerce, agendamento e email integrados", "Voce nao quer lidar com codigo ou manutencao", "Voce e pequeno negocio, portfolio ou loja online"] }, toolB: { icon: "🥈", toolName: "Webflow", reasons: ["Voce e designer que quer controle total do CSS", "Voce precisa de CMS flexivel com conteudo dinamico", "Voce quer codigo limpo sem dependencia de desenvolvedor", "Voce cria sites para clientes (agencia/freelancer)"] } }, comparisonTable: { toolAHeader: "🥇 Squarespace", toolBHeader: "🥈 Webflow", rows: [ { feature: "Preco", toolA: "US$16/mes (Personal)", toolB: "Gratuito (2 pag) / US$18/mes", winner: "a" }, { feature: "Templates", toolA: "Excelentes (200+ designs)", toolB: "Bons (customizacao total)", winner: "a" }, { feature: "E-commerce", toolA: "Integrado (todos os planos)", toolB: "Basico (planos pagos)", winner: "a" }, { feature: "Controle CSS", toolA: "Limitado", toolB: "Total (visual CSS editor)", winner: "b" }, { feature: "CMS", toolA: "Blog basico", toolB: "CMS flexivel (dynamic content)", winner: "b" }, { feature: "SEO", toolA: "Bom (integrado)", toolB: "Excelente (codigo limpo)", winner: "b" }, { feature: "Facilidade de uso", toolA: "Muito facil", toolB: "Moderada (curva para designers)", winner: "a" }, { feature: "Email marketing", toolA: "Integrado (Squarespace Email)", toolB: "Nao nativo", winner: "a" }, { feature: "Agendamento", toolA: "Integrado (Acuity)", toolB: "Nao nativo", winner: "a" }, { feature: "Ideal para", toolA: "Pequenos negocios e portfolios", toolB: "Designers e agencias web" } ] }, sections: [ { title: "Visao geral do ranking", paragraphs: ["O Squarespace lidera para a maioria das pessoas — templates lindos, e-commerce integrado, agendamento (Acuity) e email marketing. Tudo sem codigo. Personal a US$16/mes.", "O Webflow (gratuito/US$18/mes) e a ferramenta dos designers — controle CSS total em editor visual, CMS flexivel e codigo limpo. O WordPress (gratuito self-hosted) alimenta 43% da web com 60.000+ plugins.", "O Wix (gratuito/US$17/mes) e versatil com IA para criacao. O Framer (gratuito/US$15/mes) combina design e publicacao. O Carrd (gratuito/US$9/ano) e perfeito para landing pages simples. O Ghost (US$9/mes) e ideal para blogs e newsletters."] }, { title: "Sem codigo vs controle total", paragraphs: ["Squarespace e Wix sao feitos para nao-desenvolvedores — drag-and-drop, templates prontos e manutencao zero. Ideais para 90% dos negocios pequenos.", "Webflow e WordPress oferecem controle total. Webflow para designers que querem CSS visual; WordPress para quem precisa de plugins especificos ou personalizacao extrema. WordPress self-hosted requer hospedagem propria."] }, { title: "Qual construtor escolher", paragraphs: ["Maioria das pessoas/negocios: Squarespace. Designers/agencias: Webflow. Flexibilidade maxima: WordPress. Landing pages simples: Carrd. Blog/newsletter: Ghost."] } ], who: { toolA: { icon: "🥇", title: "Escolha Squarespace se:", items: ["Voce quer site bonito sem codigo", "Voce precisa de e-commerce, agendamento e email integrados", "Voce e pequeno negocio, artista ou portfolio", "Voce quer manutencao zero e templates profissionais"], colorClass: "bg-blue-50 border-blue-200" }, toolB: { icon: "🥈", title: "Escolha Webflow se:", items: ["Voce e designer que quer controle CSS total", "Voce cria sites para clientes (agencia/freelancer)", "Voce precisa de CMS flexivel com conteudo dinamico", "Voce quer codigo limpo e exportavel"], colorClass: "bg-green-50 border-green-200" } }, finalVerdict: { text: "O Squarespace e a melhor opcao para a maioria das pessoas e negocios pequenos com templates lindos e tudo integrado. O Webflow e a ferramenta dos designers com controle CSS total. O WordPress continua imbativel em flexibilidade com 60.000+ plugins.", recommendation: "Escolha Squarespace para simplicidade, Webflow para designers, ou WordPress para flexibilidade maxima." }, faq: [ { question: "Qual e o mais facil para iniciantes?", answer: "O Squarespace e Wix sao os mais faceis. Squarespace tem templates mais bonitos; Wix tem mais flexibilidade de arrastar-e-soltar. Ambos permitem criar site profissional em horas." }, { question: "O WordPress ainda vale a pena em 2026?", answer: "Sim, para quem precisa de flexibilidade maxima (60.000+ plugins) ou quer controle total. Porem, requer hospedagem, atualizacoes e seguranca. Squarespace e melhor para quem quer zero manutencao." }, { question: "Webflow ou Squarespace para site de empresa?", answer: "Squarespace para a maioria — mais rapido, mais facil, e-commerce integrado. Webflow se voce e designer, precisa de design custom ou CMS avancado. Webflow produz codigo mais limpo para SEO." }, { question: "E o Shopify para site de empresa?", answer: "O Shopify e ideal se e-commerce e o foco principal do seu negocio. Para sites com loja como complemento, Squarespace ou Wix incluem e-commerce suficiente. Shopify e superior para lojas com centenas de produtos." } ] });
+
+// Pixpa vs Squarespace
+registerArticleContent({
+  locale: "pt", sectorSlug: "photographers", articleSlug: "pixpa-vs-squarespace",
+  title: "Pixpa vs Squarespace (2026): Melhor criador de sites para fotografos",
+  description: "Pixpa vs Squarespace comparados para fotografos. Galerias de clientes, precos, templates e loja online.",
+  h1: "Pixpa vs Squarespace para fotografos (2026)",
+  subtitle: "A plataforma dedicada a fotografos versus o generalista de design. Galerias de clientes, venda de impressoes, precos e templates comparados.",
+  date: "2026-12-20", readTime: "10 min", sectorName: "Fotografos", shortTitle: "Pixpa vs Squarespace",
+  verdict: {
+    toolA: { icon: "📸", toolName: "Pixpa", reasons: ["Galerias de clientes integradas com revisao", "0 % de comissao em vendas", "A partir de 7,20 $/mes"] },
+    toolB: { icon: "🎨", toolName: "Squarespace", reasons: ["Faturamento e contratos integrados", "Construtor IA para comecar rapido", "Catalogo de produtos ilimitado"] },
+  },
+  comparisonTable: { toolAHeader: "Pixpa", toolBHeader: "Squarespace", rows: [
+    { feature: "Preco inicial (anual)", toolA: "7,20 $/mes", toolB: "19 $/mes" },
+    { feature: "Galerias de clientes", toolA: "Integradas com revisao", toolB: "Nao incluidas" },
+    { feature: "Comissao", toolA: "0 %", toolB: "2 % (Basic)" },
+    { feature: "Templates", toolA: "200+ (trocaveis ao vivo)", toolB: "150+" },
+  ] },
+  sections: [
+    { title: "Precos na pratica", paragraphs: ["Um fotografo com portfolio e galerias de clientes paga 192 $/ano no Pixpa Professional. No Squarespace, o plano Basic custa 228 $/ano e nao inclui galerias de clientes. A maioria dos fotografos adiciona Pixieset (192 $/ano), totalizando 420 $/ano."] },
+  ],
+  who: {
+    toolA: { icon: "📸", title: "Escolher Pixpa para:", items: ["Galerias de clientes com revisao", "Venda sem comissao", "Orcamento apertado"], colorClass: "bg-indigo-50 border-indigo-200" },
+    toolB: { icon: "🎨", title: "Escolher Squarespace para:", items: ["Faturamento e contratos", "Construtor IA", "Grande catalogo de produtos"], colorClass: "bg-gray-50 border-gray-200" },
+  },
+  finalVerdict: { text: "Pixpa oferece tudo que um fotografo precisa por menos da metade do preco do Squarespace mais galerias separadas.", recommendation: "Escolha Pixpa para um site completo de fotografia a bom preco, ou Squarespace se faturamento e contratos sao prioritarios." },
+  faq: [
+    { question: "O Squarespace inclui galerias de clientes?", answer: "Nao. O Squarespace nao oferece revisao nem controle de downloads para clientes." },
+  ],
+});
+
+// Pixpa vs SmugMug
+registerArticleContent({
+  locale: "pt", sectorSlug: "photographers", articleSlug: "pixpa-vs-smugmug",
+  title: "Pixpa vs SmugMug (2026): Melhor portfolio e galeria para fotografos",
+  description: "Pixpa vs SmugMug comparados para fotografos. Precos, armazenamento, venda de impressoes e comissoes.",
+  h1: "Pixpa vs SmugMug para fotografos (2026)",
+  subtitle: "O criador de portfolio completo versus a plataforma de arquivo. Armazenamento, venda de impressoes e comissoes comparados.",
+  date: "2026-12-20", readTime: "10 min", sectorName: "Fotografos", shortTitle: "Pixpa vs SmugMug",
+  verdict: {
+    toolA: { icon: "📸", toolName: "Pixpa", reasons: ["Site + galerias + loja em um plano", "0 % de comissao", "192 $/ano vs SmugMug Pro 444 $/ano"] },
+    toolB: { icon: "🗄️", toolName: "SmugMug", reasons: ["Armazenamento JPEG ilimitado", "Plugin Lightroom nativo", "Backup RAW com Source"] },
+  },
+  comparisonTable: { toolAHeader: "Pixpa", toolBHeader: "SmugMug", rows: [
+    { feature: "Plano Pro (anual)", toolA: "192 $/ano", toolB: "444 $/ano" },
+    { feature: "Armazenamento", toolA: "25 GB", toolB: "JPEG ilimitado" },
+    { feature: "Comissao em impressoes", toolA: "0 %", toolB: "15 % da margem" },
+    { feature: "Revisao de clientes", toolA: "Todos os planos", toolB: "Apenas Pro" },
+  ] },
+  sections: [
+    { title: "Precos na pratica", paragraphs: ["Um fotografo paga 192 $/ano no Pixpa Professional contra 444 $/ano no SmugMug Pro. O SmugMug retém 15 % da margem em impressoes. Com 100 vendas anuais de 50 $ de margem, o SmugMug cobra 750 $ de comissao alem da assinatura."] },
+  ],
+  who: {
+    toolA: { icon: "📸", title: "Escolher Pixpa para:", items: ["Galerias sazonais", "0 % comissao", "Blog e loja integrados"], colorClass: "bg-indigo-50 border-indigo-200" },
+    toolB: { icon: "🗄️", title: "Escolher SmugMug para:", items: ["Arquivo vitalicio", "Plugin Lightroom", "Backup RAW"], colorClass: "bg-gray-50 border-gray-200" },
+  },
+  finalVerdict: { text: "Pixpa e mais acessivel e completo para fotografos com workflow sazonal. SmugMug e ideal para arquivar tudo.", recommendation: "Escolha Pixpa pela melhor relacao custo-beneficio, SmugMug pelo armazenamento ilimitado e integracao Lightroom." },
+  faq: [
+    { question: "O SmugMug vale 444 $/ano?", answer: "Se armazenamento ilimitado e integracao Lightroom sao essenciais, sim. Senao, Pixpa oferece as mesmas funcoes basicas por 252 $ a menos." },
+  ],
+});
+
+// Pixpa vs Pixieset
+registerArticleContent({
+  locale: "pt", sectorSlug: "photographers", articleSlug: "pixpa-vs-pixieset",
+  title: "Pixpa vs Pixieset (2026): Melhor plataforma completa para fotografos",
+  description: "Pixpa vs Pixieset comparados para fotografos. Precos, galerias, site, loja e gestao de estudio.",
+  h1: "Pixpa vs Pixieset para fotografos (2026)",
+  subtitle: "Uma assinatura para tudo versus planos separados. Galerias, site, loja e custo total comparados.",
+  date: "2026-12-20", readTime: "10 min", sectorName: "Fotografos", shortTitle: "Pixpa vs Pixieset",
+  verdict: {
+    toolA: { icon: "📸", toolName: "Pixpa", reasons: ["Site + galerias + loja em um plano", "192 $/ano vs 336 $/ano Pixieset", "200+ templates"] },
+    toolB: { icon: "📂", toolName: "Pixieset", reasons: ["Contratos, faturamento e agendamento", "Entrega RAW e plugin Lightroom", "100 GB de armazenamento"] },
+  },
+  comparisonTable: { toolAHeader: "Pixpa", toolBHeader: "Pixieset", rows: [
+    { feature: "Site + galerias (anual)", toolA: "192 $/ano", toolB: "336 $/ano" },
+    { feature: "Armazenamento galeria", toolA: "25 GB", toolB: "100 GB" },
+    { feature: "Comissao", toolA: "0 %", toolB: "15 % (plano gratis)" },
+    { feature: "Templates", toolA: "200+", toolB: "36" },
+    { feature: "Gestao de estudio", toolA: "Nao incluida", toolB: "Contratos, faturas, agendamento" },
+  ] },
+  sections: [
+    { title: "Precos na pratica", paragraphs: ["Um fotografo paga 192 $/ano no Pixpa Professional. O bundle Pixieset (Gallery Plus + Website Plus) custa 336 $/ano. Sao 144 $/ano de diferenca. Pixieset oferece 100 GB de armazenamento contra 25 GB no Pixpa."] },
+  ],
+  who: {
+    toolA: { icon: "📸", title: "Escolher Pixpa para:", items: ["Um plano para tudo", "Preco mais baixo", "Mais opcoes de templates"], colorClass: "bg-indigo-50 border-indigo-200" },
+    toolB: { icon: "📂", title: "Escolher Pixieset para:", items: ["Contratos e faturamento", "Entrega RAW", "Grande armazenamento"], colorClass: "bg-gray-50 border-gray-200" },
+  },
+  finalVerdict: { text: "Pixpa e o mais simples e acessivel. Pixieset e mais completo para gestao de estudio.", recommendation: "Escolha Pixpa pelo melhor preco completo, Pixieset se contratos e faturamento sao prioritarios." },
+  faq: [
+    { question: "O Pixpa e mais barato que o Pixieset?", answer: "Sim. O Pixpa Professional custa 43 % menos que o bundle do Pixieset. O Pixieset oferece 4 vezes mais armazenamento." },
+  ],
+});

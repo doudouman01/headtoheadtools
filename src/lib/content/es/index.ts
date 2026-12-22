@@ -7827,3 +7827,101 @@ registerArticleContent({
     { question: "¿Freshsales es parte de Freshworks?", answer: "Si. Freshsales es el CRM de la suite Freshworks, que incluye tambien Freshdesk (soporte), Freshservice (ITSM) y Freshmarketer (marketing). Las aplicaciones se integran entre si." },
   ],
 });
+
+// Pixpa vs Squarespace
+registerArticleContent({
+  locale: "es", sectorSlug: "photographers", articleSlug: "pixpa-vs-squarespace",
+  title: "Pixpa vs Squarespace (2026): Mejor creador de sitios web para fotografos",
+  description: "Pixpa vs Squarespace comparados para fotografos. Galerias de clientes, precios, plantillas y tienda en linea.",
+  h1: "Pixpa vs Squarespace para fotografos (2026)",
+  subtitle: "La plataforma dedicada a fotografos frente al generalista de diseno. Galerias de clientes, venta de impresiones, precios y plantillas comparados.",
+  date: "2026-12-20", readTime: "10 min", sectorName: "Fotografos", shortTitle: "Pixpa vs Squarespace",
+  verdict: {
+    toolA: { icon: "📸", toolName: "Pixpa", reasons: ["Galerias de clientes integradas con revision", "0 % de comision en ventas", "Desde 7,20 $/mes"] },
+    toolB: { icon: "🎨", toolName: "Squarespace", reasons: ["Facturacion y contratos integrados", "Constructor IA para empezar rapido", "Catalogo de productos ilimitado"] },
+  },
+  comparisonTable: { toolAHeader: "Pixpa", toolBHeader: "Squarespace", rows: [
+    { feature: "Precio inicial (anual)", toolA: "7,20 $/mes", toolB: "19 $/mes" },
+    { feature: "Galerias de clientes", toolA: "Integradas con revision", toolB: "No incluidas" },
+    { feature: "Comision", toolA: "0 %", toolB: "2 % (Basic)" },
+    { feature: "Plantillas", toolA: "200+ (intercambiables)", toolB: "150+" },
+    { feature: "Facturacion/contratos", toolA: "No incluidos", toolB: "Integrados" },
+  ] },
+  sections: [
+    { title: "Precios en la practica", paragraphs: ["Un fotografo con portfolio y galerias de clientes paga 192 $/ano en Pixpa Professional. En Squarespace, el plan Basic cuesta 228 $/ano y no incluye galerias de clientes. La mayoria de los fotografos agregan Pixieset (192 $/ano), llevando el total a 420 $/ano."] },
+    { title: "Nuestra recomendacion", paragraphs: ["Si la entrega de galerias de clientes es fundamental en tu negocio, Pixpa es la opcion mas practica y economica. Si necesitas facturacion y contratos integrados, Squarespace ofrece mas herramientas de negocio."] },
+  ],
+  who: {
+    toolA: { icon: "📸", title: "Elegir Pixpa para:", items: ["Galerias de clientes con revision", "Venta sin comision", "Presupuesto ajustado"], colorClass: "bg-indigo-50 border-indigo-200" },
+    toolB: { icon: "🎨", title: "Elegir Squarespace para:", items: ["Facturacion y contratos integrados", "Constructor IA", "Gran catalogo de productos"], colorClass: "bg-gray-50 border-gray-200" },
+  },
+  finalVerdict: { text: "Pixpa ofrece todo lo que un fotografo necesita a menos de la mitad del precio de Squarespace mas galerias separadas.", recommendation: "Elige Pixpa para un sitio completo de fotografia a buen precio, o Squarespace si la facturacion y los contratos son prioritarios." },
+  faq: [
+    { question: "Squarespace incluye galerias de clientes?", answer: "No. Squarespace no ofrece revision ni control de descargas para clientes." },
+    { question: "Pixpa tiene un constructor IA?", answer: "No. Pixpa utiliza mas de 200 plantillas y un editor visual de arrastrar y soltar." },
+  ],
+});
+
+// Pixpa vs SmugMug
+registerArticleContent({
+  locale: "es", sectorSlug: "photographers", articleSlug: "pixpa-vs-smugmug",
+  title: "Pixpa vs SmugMug (2026): Mejor portfolio y galeria para fotografos",
+  description: "Pixpa vs SmugMug comparados para fotografos. Precios, almacenamiento, venta de impresiones y comisiones.",
+  h1: "Pixpa vs SmugMug para fotografos (2026)",
+  subtitle: "El creador de portfolio todo en uno frente a la plataforma de archivo. Almacenamiento, venta de impresiones y comisiones comparados.",
+  date: "2026-12-20", readTime: "10 min", sectorName: "Fotografos", shortTitle: "Pixpa vs SmugMug",
+  verdict: {
+    toolA: { icon: "📸", toolName: "Pixpa", reasons: ["Sitio + galerias + tienda en un solo plan", "0 % de comision", "192 $/ano vs SmugMug Pro 444 $/ano"] },
+    toolB: { icon: "🗄️", toolName: "SmugMug", reasons: ["Almacenamiento JPEG ilimitado", "Plugin Lightroom nativo", "Respaldo RAW con Source"] },
+  },
+  comparisonTable: { toolAHeader: "Pixpa", toolBHeader: "SmugMug", rows: [
+    { feature: "Plan Pro (anual)", toolA: "192 $/ano", toolB: "444 $/ano" },
+    { feature: "Almacenamiento", toolA: "25 GB", toolB: "JPEG ilimitado" },
+    { feature: "Comision en impresiones", toolA: "0 %", toolB: "15 % del margen" },
+    { feature: "Revision de clientes", toolA: "Todos los planes", toolB: "Solo Pro" },
+    { feature: "Blog/tienda", toolA: "Integrados", toolB: "No incluidos" },
+  ] },
+  sections: [
+    { title: "Precios en la practica", paragraphs: ["Un fotografo paga 192 $/ano en Pixpa Professional contra 444 $/ano en SmugMug Pro. SmugMug retiene 15 % del margen en impresiones. Con 100 ventas anuales de 50 $ de margen, SmugMug cobra 750 $ de comision ademas de la suscripcion."] },
+  ],
+  who: {
+    toolA: { icon: "📸", title: "Elegir Pixpa para:", items: ["Galerias estacionales", "0 % comision", "Blog y tienda integrados"], colorClass: "bg-indigo-50 border-indigo-200" },
+    toolB: { icon: "🗄️", title: "Elegir SmugMug para:", items: ["Archivo de por vida", "Plugin Lightroom", "Respaldo RAW"], colorClass: "bg-gray-50 border-gray-200" },
+  },
+  finalVerdict: { text: "Pixpa es mas economico y completo para fotografos con workflow estacional. SmugMug es ideal para archivar todo.", recommendation: "Elige Pixpa por la mejor relacion calidad-precio, SmugMug por almacenamiento ilimitado e integracion Lightroom." },
+  faq: [
+    { question: "Vale la pena SmugMug por 444 $/ano?", answer: "Si el almacenamiento ilimitado y la integracion Lightroom son esenciales, si. Sino, Pixpa ofrece las mismas funciones basicas por 252 $ menos." },
+  ],
+});
+
+// Pixpa vs Pixieset
+registerArticleContent({
+  locale: "es", sectorSlug: "photographers", articleSlug: "pixpa-vs-pixieset",
+  title: "Pixpa vs Pixieset (2026): Mejor plataforma todo en uno para fotografos",
+  description: "Pixpa vs Pixieset comparados para fotografos. Precios, galerias, sitio web, tienda y gestion de estudio.",
+  h1: "Pixpa vs Pixieset para fotografos (2026)",
+  subtitle: "Una sola suscripcion para todo frente a planes separados. Galerias, sitio web, tienda y costo total comparados.",
+  date: "2026-12-20", readTime: "10 min", sectorName: "Fotografos", shortTitle: "Pixpa vs Pixieset",
+  verdict: {
+    toolA: { icon: "📸", toolName: "Pixpa", reasons: ["Sitio + galerias + tienda en un plan", "192 $/ano vs 336 $/ano Pixieset", "200+ plantillas"] },
+    toolB: { icon: "📂", toolName: "Pixieset", reasons: ["Contratos, facturacion y reservas", "Entrega RAW y plugin Lightroom", "100 GB de almacenamiento"] },
+  },
+  comparisonTable: { toolAHeader: "Pixpa", toolBHeader: "Pixieset", rows: [
+    { feature: "Sitio + galerias (anual)", toolA: "192 $/ano", toolB: "336 $/ano" },
+    { feature: "Almacenamiento galeria", toolA: "25 GB", toolB: "100 GB" },
+    { feature: "Comision", toolA: "0 %", toolB: "15 % (plan gratis)" },
+    { feature: "Plantillas", toolA: "200+", toolB: "36" },
+    { feature: "Gestion de estudio", toolA: "No incluida", toolB: "Contratos, facturas, reservas" },
+  ] },
+  sections: [
+    { title: "Precios en la practica", paragraphs: ["Un fotografo paga 192 $/ano en Pixpa Professional. El bundle Pixieset (Gallery Plus + Website Plus) cuesta 336 $/ano. Son 144 $/ano de diferencia. Pixieset ofrece 100 GB de almacenamiento contra 25 GB en Pixpa."] },
+  ],
+  who: {
+    toolA: { icon: "📸", title: "Elegir Pixpa para:", items: ["Un plan para todo", "Precio mas bajo", "Mas opciones de plantillas"], colorClass: "bg-indigo-50 border-indigo-200" },
+    toolB: { icon: "📂", title: "Elegir Pixieset para:", items: ["Contratos y facturacion", "Entrega RAW", "Gran almacenamiento"], colorClass: "bg-gray-50 border-gray-200" },
+  },
+  finalVerdict: { text: "Pixpa es el mas simple y economico. Pixieset es mas completo para gestion de estudio.", recommendation: "Elige Pixpa por el mejor precio todo en uno, Pixieset si contratos y facturacion son prioritarios." },
+  faq: [
+    { question: "Pixpa es mas barato que Pixieset?", answer: "Si. Pixpa Professional cuesta 43 % menos que el bundle de Pixieset. Pixieset ofrece 4 veces mas almacenamiento." },
+  ],
+});
