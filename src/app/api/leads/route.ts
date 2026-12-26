@@ -47,21 +47,19 @@ export async function POST(request: NextRequest) {
     if (brevoApiKey) {
       // Map sectors to Brevo list IDs
       const sectorListMap: Record<string, number> = {
-        legal: 11,
-        "real-estate": 12,
-        hr: 13,
-        nursing: 14,
-        "financial-advisors": 15,
-        accounting: 16,
-        coaching: 17,
-        healthcare: 18,
-        insurance: 19,
-        sales: 20,
-        restaurants: 21,
-        ecommerce: 22,
+        legal: 2,
+        "real-estate": 2,
+        "hr-payroll": 2,
+        telehealth: 2,
+        accounting: 2,
+        coaches: 2,
+        insurance: 2,
+        sales: 2,
+        restaurants: 2,
+        ecommerce: 2,
       };
 
-      const listId = sectorListMap[sector] || 11;
+      const listId = sectorListMap[sector] || 2;
 
       try {
         await fetch("https://api.brevo.com/v3/contacts", {
