@@ -30,6 +30,7 @@ const realEstate: ResourceSector = {
       asin: "B0GY1LMFQM",
       asinPaperback: "B0HQD3BD82",
       status: "active",
+      availableLocales: ["en"],
       format: "Kindle + Paperback",
     },
   ],

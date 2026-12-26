@@ -30,6 +30,7 @@ const hr: ResourceSector = {
       asin: "B0HQYF99Q2",
       asinPaperback: "B0HRW2K2J8",
       status: "active",
+      availableLocales: ["en"],
       format: "Kindle + Paperback",
     },
   ],

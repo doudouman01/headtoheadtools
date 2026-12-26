@@ -30,6 +30,7 @@ const accounting: ResourceSector = {
       asin: "B0HNNXQQ5Y",
       asinPaperback: "B0HNJ5SRJS",
       status: "active",
+      availableLocales: ["en"],
       format: "Kindle + Paperback",
     },
   ],

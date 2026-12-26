@@ -14,6 +14,7 @@ export interface ResourceBook {
   status: "active" | "coming-soon";
   coverImage?: string;
   format?: string;
+  availableLocales?: string[];
 }
 
 export interface ResourceLeadMagnet {
