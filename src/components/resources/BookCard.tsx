@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useEffect } from "react";
 import { buildAmazonUrl, getVisitorCountry } from "@/lib/amazonAffiliates";
 import ComingSoonBadge from "./ComingSoonBadge";
 
@@ -15,8 +16,14 @@ interface Props {
 
 export default function BookCard({ title, asin, status, format, coverImage, buyLabel, comingSoonLabel }: Props) {
   const isActive = status === "active";
-  const country = getVisitorCountry();
-  const amazonUrl = buildAmazonUrl(asin, country);
+
+  // Detect country ONLY on client after mount (cookie set by middleware)
+  const [amazonUrl, setAmazonUrl] = useState<string>("");
+
+  useEffect(() => {
+    const country = getVisitorCountry();
+    setAmazonUrl(buildAmazonUrl(asin, country));
+  }, [asin]);
 
   return (
     <div className={`rounded-xl border p-6 transition-all ${isActive ? "bg-amber-50/50 border-amber-200 hover:shadow-lg" : "bg-gray-50 border-gray-100"}`}>
@@ -49,7 +56,7 @@ export default function BookCard({ title, asin, status, format, coverImage, buyL
 
       {isActive ? (
         <a
-          href={amazonUrl}
+          href={amazonUrl || "#"}
           target="_blank"
           rel="noopener noreferrer nofollow"
           className="block w-full text-center text-sm font-semibold text-white bg-amber-600 hover:bg-amber-700 px-4 py-2.5 rounded-lg transition-colors"
