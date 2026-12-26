@@ -44,6 +44,7 @@ const legal: ResourceSector = {
       de: "Kostenlos: 10 unverzichtbare KI-Tools fuer Anwaelte",
     },
     status: "active",
+    availableLocales: ["en"],
     downloadUrl: "/downloads/10-AI-Tools-Every-Lawyer-Should-Use-2027.pdf",
     guideName: {
       en: "10 AI Tools Every Lawyer Should Be Using in 2027",

@@ -20,6 +20,7 @@ export interface ResourceBook {
 export interface ResourceLeadMagnet {
   title: Record<string, string>;
   status: "active" | "coming-soon";
+  availableLocales?: string[];
   brevoFormId?: string;
   downloadUrl?: string;
   guideName?: Record<string, string>;

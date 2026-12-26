@@ -110,24 +110,31 @@ export default function ResourcePage({ data, locale, dict }: Props) {
       {/* Free Resources — Lead Magnet */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 py-16">
         <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">{dict.free_resources}</h2>
-        {data.leadMagnet.downloadUrl ? (
-          <LeadCaptureForm
-            sector={data.sector}
-            source="lead-magnet"
-            downloadUrl={data.leadMagnet.status === "active" ? data.leadMagnet.downloadUrl : undefined}
-            locale={locale}
-            guideName={data.leadMagnet.guideName?.[locale] ?? data.leadMagnet.guideName?.en}
-          />
-        ) : (
-          <LeadMagnetCard
-            title={data.leadMagnet.title[locale] ?? data.leadMagnet.title.en}
-            status={data.leadMagnet.status}
-            brevoFormId={data.leadMagnet.brevoFormId}
-            getLabel={dict.get_free}
-            emailPlaceholder={dict.email_placeholder}
-            comingSoonLabel={dict.coming_soon}
-          />
-        )}
+        {(() => {
+          const lmAvailable = !data.leadMagnet.availableLocales || data.leadMagnet.availableLocales.includes(locale);
+          const lmEffectiveStatus = lmAvailable ? data.leadMagnet.status : "coming-soon";
+          if (data.leadMagnet.downloadUrl && lmAvailable) {
+            return (
+              <LeadCaptureForm
+                sector={data.sector}
+                source="lead-magnet"
+                downloadUrl={lmEffectiveStatus === "active" ? data.leadMagnet.downloadUrl : undefined}
+                locale={locale}
+                guideName={data.leadMagnet.guideName?.[locale] ?? data.leadMagnet.guideName?.en}
+              />
+            );
+          }
+          return (
+            <LeadMagnetCard
+              title={data.leadMagnet.title[locale] ?? data.leadMagnet.title.en}
+              status={lmEffectiveStatus}
+              brevoFormId={data.leadMagnet.brevoFormId}
+              getLabel={dict.get_free}
+              emailPlaceholder={dict.email_placeholder}
+              comingSoonLabel={dict.coming_soon}
+            />
+          );
+        })()}
       </section>
 
       {/* Watch & Learn — Videos */}
