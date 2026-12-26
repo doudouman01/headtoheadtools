@@ -22,7 +22,7 @@ const legal: ResourceSector = {
       name: "Clio",
       url: "https://www.clio.com",
       affiliate: false,
-      status: "coming-soon",
+      status: "active",
       description: {
         en: "The leading cloud-based legal practice management platform for law firms of all sizes.",
         fr: "La principale plateforme cloud de gestion de cabinet juridique pour toutes tailles de cabinets.",
@@ -35,7 +35,7 @@ const legal: ResourceSector = {
       name: "PracticePanther",
       url: "https://www.practicepanther.com",
       affiliate: false,
-      status: "coming-soon",
+      status: "active",
       description: {
         en: "All-in-one legal practice management with built-in billing and time tracking.",
         fr: "Gestion de cabinet juridique tout-en-un avec facturation et suivi du temps integres.",
@@ -48,7 +48,7 @@ const legal: ResourceSector = {
       name: "MyCase",
       url: "https://www.mycase.com",
       affiliate: false,
-      status: "coming-soon",
+      status: "active",
       description: {
         en: "Legal case management software with client portal and document management.",
         fr: "Logiciel de gestion de dossiers juridiques avec portail client et gestion documentaire.",
@@ -61,7 +61,7 @@ const legal: ResourceSector = {
       name: "Smokeball",
       url: "https://www.smokeball.com",
       affiliate: false,
-      status: "coming-soon",
+      status: "active",
       description: {
         en: "Legal practice management focused on productivity and automatic time tracking.",
         fr: "Gestion de cabinet juridique axee sur la productivite et le suivi automatique du temps.",
@@ -74,7 +74,7 @@ const legal: ResourceSector = {
       name: "CASEpeer",
       url: "https://www.casepeer.com",
       affiliate: false,
-      status: "coming-soon",
+      status: "active",
       description: {
         en: "Personal injury case management with built-in demand generation and medical records tracking.",
         fr: "Gestion de dossiers de dommages corporels avec generation de demandes et suivi des dossiers medicaux.",
