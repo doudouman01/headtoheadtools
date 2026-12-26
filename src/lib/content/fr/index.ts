@@ -9571,3 +9571,192 @@ registerArticleContent({
     { question: "Zapier est-il conforme au RGPD ?", answer: "Oui. Zapier propose des clauses contractuelles standard (SCC) et permet le traitement des donnees dans l'UE. L'entreprise est certifiee SOC 2 Type II." },
   ],
 });
+
+// LawPay vs Zola Suite
+registerArticleContent({
+  locale: "fr", sectorSlug: "legal", articleSlug: "lawpay-vs-zola-suite",
+  title: "LawPay vs Zola Suite (2026) : paiements juridiques vs gestion tout-en-un",
+  description: "LawPay vs Zola Suite (CARET Legal) compares : paiements, facturation, gestion de cabinet et tarifs.",
+  h1: "LawPay vs Zola Suite (2026)",
+  subtitle: "Traitement de paiements specialise juridique face a une plateforme tout-en-un avec facturation integree. Tarifs, fonctionnalites et cas d'usage compares.",
+  date: "2026-12-26", readTime: "10 min de lecture", sectorName: "Logiciels Juridiques", shortTitle: "LawPay vs Zola Suite",
+  verdict: {
+    toolA: { icon: "💳", toolName: "LawPay", reasons: ["Traitement de paiements conforme aux barreaux", "Recommande par les 50 barreaux americains", "A partir de 19 $/mois"] },
+    toolB: { icon: "⚖️", toolName: "Zola Suite", reasons: ["Gestion de cabinet tout-en-un", "Messagerie et comptabilite integrees", "A partir de 59 $/utilisateur/mois"] },
+  },
+  comparisonTable: {
+    toolAHeader: "LawPay",
+    toolBHeader: "Zola Suite (CARET Legal)",
+    rows: [
+      { feature: "Tarif d'entree", toolA: "19 $/mois", toolB: "59 $/utilisateur/mois" },
+      { feature: "Type de solution", toolA: "Paiements uniquement", toolB: "Tout-en-un" },
+      { feature: "Gestion de dossiers", toolA: "Non (integration)", toolB: "Oui, integree" },
+      { feature: "Comptabilite", toolA: "Non", toolB: "Oui, comptabilite complete" },
+      { feature: "Messagerie integree", toolA: "Non", toolB: "Oui, liee aux dossiers" },
+      { feature: "Conformite barreaux", toolA: "50 barreaux americains", toolB: "Conforme IOLTA" },
+      { feature: "Integrations", toolA: "100+ outils juridiques", toolB: "Ecossysteme propre" },
+      { feature: "Ideal pour", toolA: "Cabinets avec outils existants", toolB: "Cabinets voulant une solution unique" },
+    ],
+  },
+  sections: [
+    { title: "Paiements et facturation", paragraphs: [
+      "LawPay est specialise dans le traitement des paiements pour les cabinets d'avocats. Il garantit la conformite avec les regles des barreaux en separant les fonds operationnels et fiduciaires. Les clients peuvent payer par carte de credit, debit ou virement ACH directement depuis une facture electronique. Le taux standard est de 2,9 % + 0,30 $ par transaction.",
+      "Zola Suite (rebaptise CARET Legal en 2023) integre la facturation directement dans sa plateforme de gestion de cabinet. Le suivi du temps, la generation de factures et les paiements fonctionnent dans un seul systeme. La comptabilite fiduciaire IOLTA est integree nativement. Le traitement des paiements passe par une integration LawPay ou un autre processeur.",
+      "Si vous avez deja des outils de gestion que vous aimez et avez juste besoin de paiements conformes, LawPay est le complement ideal. Si vous repartez de zero ou voulez tout consolider, Zola Suite offre la facturation dans un package complet.",
+    ] },
+    { title: "Gestion de cabinet et productivite", paragraphs: [
+      "LawPay ne gere pas les dossiers, les documents ou les calendriers — ce n'est pas son role. Il s'integre avec Clio, PracticePanther, MyCase et plus de 100 autres outils pour ajouter les paiements a votre stack existant. Cette approche modulaire vous laisse choisir les meilleurs outils pour chaque fonction.",
+      "Zola Suite fournit la gestion de dossiers, la gestion documentaire, le calendrier, les taches, les contacts et meme un systeme de messagerie integre qui lie automatiquement les emails aux dossiers. Tout est dans une seule plateforme, ce qui elimine les problemes de synchronisation entre outils separés.",
+      "Les cabinets francais qui utilisent deja un ecosysteme d'outils prefereront l'approche modulaire de LawPay. Ceux qui veulent simplifier leur stack trouveront la solution tout-en-un de Zola Suite plus attrayante, bien que son adoption en Europe reste limitee.",
+    ] },
+    { title: "Comptabilite et conformite fiduciaire", paragraphs: [
+      "LawPay separe automatiquement les fonds operationnels et fiduciaires lors du traitement des paiements, assurant la conformite avec les regles des barreaux. Cependant, il ne fournit pas de comptabilite — vous aurez besoin de QuickBooks, Xero ou un autre outil comptable.",
+      "Zola Suite inclut une comptabilite juridique complete avec grand livre, reconciliation bancaire, rapports financiers et gestion des comptes fiduciaires IOLTA. Cela elimine le besoin d'un logiciel comptable separe comme QuickBooks, ce qui est un avantage significatif pour les petits cabinets qui veulent reduire le nombre d'abonnements.",
+    ] },
+    { title: "Tarifs et rapport qualite-prix", paragraphs: [
+      "LawPay demarre a 19 $/mois pour le plan de base, ce qui en fait un ajout economique a n'importe quel stack d'outils juridiques. Les frais de transaction (2,9 % + 0,30 $) sont standards pour l'industrie. C'est un cout previsible qui s'ajoute a vos outils existants.",
+      "Zola Suite coute entre 59 $ et 99 $ par utilisateur par mois selon le plan. C'est plus cher qu'un simple outil de paiement, mais vous obtenez une suite complete de gestion de cabinet. Pour un cabinet solo, cela represente 59-99 $/mois pour remplacer potentiellement 3-4 abonnements separes.",
+      "Le calcul est simple : si LawPay + vos outils existants coutent moins que Zola Suite tout-en-un, restez modulaire. Si la consolidation permet d'economiser, Zola Suite est le meilleur choix financier.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "💳", title: "LawPay convient mieux a :", items: ["Cabinets avec des outils de gestion existants", "Avocats voulant ajouter les paiements conformes", "Cabinets cherchant un cout d'entree bas", "Utilisateurs de Clio, PracticePanther ou MyCase"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "⚖️", title: "Zola Suite convient mieux a :", items: ["Cabinets voulant tout consolider", "Avocats lances de zero sans outils existants", "Cabinets cherchant la comptabilite integree", "Equipes voulant une messagerie liee aux dossiers"], colorClass: "bg-purple-50 border-purple-200" },
+  },
+  finalVerdict: {
+    text: "LawPay est le meilleur outil de paiement juridique autonome. Zola Suite est la meilleure plateforme tout-en-un avec facturation integree.",
+    recommendation: "Vous avez deja des outils que vous aimez ? Ajoutez LawPay. Vous repartez de zero ? Zola Suite consolide tout.",
+  },
+  faq: [
+    { question: "LawPay est-il disponible en France ?", answer: "LawPay est principalement concu pour le marche americain et ses reglementations. Les cabinets francais peuvent l'utiliser mais les reglementations des barreaux francais sont differentes. Des alternatives locales existent pour le traitement des paiements juridiques en France." },
+    { question: "Zola Suite s'appelle-t-il encore Zola Suite ?", answer: "Non. Zola Suite a ete rebaptise CARET Legal en 2023. Les fonctionnalites et tarifs sont restes similaires, mais la marque a change. Certains utilisateurs et sites de comparaison utilisent encore l'ancien nom." },
+    { question: "Peut-on utiliser LawPay avec Zola Suite ?", answer: "Oui. Ironiquement, LawPay est l'un des processeurs de paiement recommandes pour Zola Suite. Les deux outils peuvent fonctionner ensemble si vous souhaitez la gestion de Zola Suite avec le traitement de paiements de LawPay." },
+    { question: "Quelle solution est la plus rapide a mettre en place ?", answer: "LawPay peut etre operationnel en quelques heures — c'est un simple ajout de paiements. Zola Suite necessite une migration complete de vos donnees, contacts et dossiers, ce qui prend generalement 2 a 4 semaines." },
+  ],
+});
+
+// CASEpeer vs Filevine
+registerArticleContent({
+  locale: "fr", sectorSlug: "legal", articleSlug: "casepeer-vs-filevine",
+  title: "CASEpeer vs Filevine (2026) : gestion PI vs plateforme enterprise",
+  description: "CASEpeer vs Filevine compares : tarifs, gestion de dossiers PI, automatisation et evolutivite.",
+  h1: "CASEpeer vs Filevine (2026)",
+  subtitle: "Gestion de dossiers specialisee en dommages corporels face a une plateforme juridique enterprise personnalisable. Tarifs, fonctionnalites et cas d'usage compares.",
+  date: "2026-12-26", readTime: "10 min de lecture", sectorName: "Logiciels Juridiques", shortTitle: "CASEpeer vs Filevine",
+  verdict: {
+    toolA: { icon: "🏥", toolName: "CASEpeer", reasons: ["Specialise dommages corporels (PI)", "Suivi des traitements et gestion des privileges", "Tarifs publics a partir de 79 $/utilisateur/mois"] },
+    toolB: { icon: "🏢", toolName: "Filevine", reasons: ["Plateforme hautement personnalisable", "Support multi-domaines juridiques", "Automatisation avancee des taches"] },
+  },
+  comparisonTable: {
+    toolAHeader: "CASEpeer",
+    toolBHeader: "Filevine",
+    rows: [
+      { feature: "Tarif d'entree", toolA: "79 $/utilisateur/mois", toolB: "Sur devis uniquement" },
+      { feature: "Specialisation", toolA: "Dommages corporels", toolB: "Multi-domaines" },
+      { feature: "Suivi traitements", toolA: "Oui, natif", toolB: "Personnalisable" },
+      { feature: "Gestion des privileges", toolA: "Oui, integree", toolB: "Via configuration" },
+      { feature: "Calculateur de reglement", toolA: "Oui", toolB: "Non standard" },
+      { feature: "Automatisation", toolA: "Workflows de base", toolB: "Automatisation avancee" },
+      { feature: "Personnalisation", toolA: "Limitee au PI", toolB: "Tres flexible" },
+      { feature: "Ideal pour", toolA: "Cabinets PI purs", toolB: "Cabinets multi-domaines" },
+    ],
+  },
+  sections: [
+    { title: "Gestion des dossiers de dommages corporels", paragraphs: [
+      "CASEpeer a ete construit exclusivement pour les cabinets de dommages corporels (personal injury). Le suivi des traitements medicaux est integre nativement : vous pouvez enregistrer chaque visite medicale, procedure et diagnostic directement dans le dossier. La gestion des privileges medicaux (liens) calcule automatiquement les montants dus aux prestataires de sante.",
+      "Filevine est une plateforme generaliste qui peut etre configuree pour les dossiers PI, mais aussi pour le droit de la famille, l'immigration, le contentieux commercial et bien d'autres domaines. Les champs personnalisables permettent de creer des formulaires de suivi medical, mais cela necessite une configuration initiale que CASEpeer offre des le depart.",
+      "Pour les cabinets exclusivement PI, CASEpeer offre une experience prete a l'emploi. Pour les cabinets qui traitent plusieurs types de dossiers dont le PI, Filevine offre la flexibilite necessaire pour gerer tous les domaines dans une seule plateforme.",
+    ] },
+    { title: "Tarifs et transparence", paragraphs: [
+      "CASEpeer publie ses tarifs : Basic a 79-90 $/utilisateur/mois, Pro a 119 $ et Advanced a 149 $. Chaque plan ajoute des fonctionnalites comme l'automatisation avancee, les rapports personnalises et les integrations. Cette transparence permet aux cabinets de budgetiser facilement.",
+      "Filevine ne publie pas ses tarifs et fonctionne sur devis uniquement. Les prix varient en fonction du nombre d'utilisateurs, des modules choisis et du niveau de personnalisation. Les estimations du marche placent les couts entre 50 $ et 100 $+ par utilisateur/mois, mais le cout total peut etre significativement plus eleve avec les services de configuration et de migration.",
+      "La transparence tarifaire de CASEpeer est un avantage net pour les petits et moyens cabinets PI qui veulent savoir exactement ce qu'ils paieront. Filevine convient aux cabinets plus grands qui negocient des contrats enterprise.",
+    ] },
+    { title: "Automatisation et productivite", paragraphs: [
+      "CASEpeer offre des workflows automatises pour les taches courantes en PI : envoi de lettres de mise en demeure, suivi des delais de prescription, rappels de rendez-vous medicaux. Les automatisations sont preconcues pour les flux de travail PI typiques.",
+      "Filevine propose un moteur d'automatisation plus puissant avec des regles conditionnelles, des declencheurs personnalisables et des actions en chaine. Vous pouvez automatiser pratiquement n'importe quel processus, mais il faut le configurer vous-meme ou engager un consultant Filevine.",
+      "CASEpeer est operationnel plus rapidement avec ses automatisations PI preconcues. Filevine demande un investissement initial en configuration mais offre des possibilites d'automatisation quasi illimitees une fois en place.",
+    ] },
+    { title: "Rapports et analyses", paragraphs: [
+      "CASEpeer fournit des tableaux de bord axes sur les metriques PI : valeur du portefeuille de dossiers, duree moyenne des dossiers, taux de reglement, performances par type de dossier et par source de reference. Ces rapports predefinís sont immediatement utiles pour un cabinet PI.",
+      "Filevine offre des outils de reporting plus flexibles avec la possibilite de creer des rapports personnalises sur n'importe quel champ de donnees. L'outil LOIS AI (intelligence artificielle integree) peut analyser les documents et extraire des informations cles pour alimenter les rapports. La puissance analytique est superieure mais necessite une configuration plus importante.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏥", title: "CASEpeer convient mieux a :", items: ["Cabinets exclusivement dommages corporels", "Equipes cherchant des outils PI prets a l'emploi", "Cabinets voulant des tarifs transparents", "Equipes de 2 a 25 avocats"], colorClass: "bg-green-50 border-green-200" },
+    toolB: { icon: "🏢", title: "Filevine convient mieux a :", items: ["Cabinets multi-domaines juridiques", "Grandes structures voulant une personnalisation totale", "Equipes avec un budget implementation", "Cabinets de 25+ avocats"], colorClass: "bg-indigo-50 border-indigo-200" },
+  },
+  finalVerdict: {
+    text: "CASEpeer est le meilleur outil de gestion pour les cabinets purement PI. Filevine est la meilleure plateforme pour les cabinets multi-domaines cherchant la personnalisation.",
+    recommendation: "Cabinet 100 % dommages corporels ? CASEpeer est pret a l'emploi. Cabinet multi-domaines avec budget IT ? Filevine offre une flexibilite inegalee.",
+  },
+  faq: [
+    { question: "CASEpeer gere-t-il d'autres types de dossiers que le PI ?", answer: "CASEpeer est concu exclusivement pour les dossiers de dommages corporels. Si votre cabinet traite aussi du droit de la famille ou du droit commercial, vous aurez besoin d'un outil supplementaire ou d'une solution plus polyvalente comme Filevine." },
+    { question: "Combien de temps faut-il pour deployer Filevine ?", answer: "Le deploiement de Filevine prend generalement 4 a 12 semaines, incluant la configuration personnalisee, la migration des donnees et la formation des utilisateurs. CASEpeer peut etre operationnel en 1 a 2 semaines." },
+    { question: "Filevine publie-t-il ses prix ?", answer: "Non. Filevine fonctionne uniquement sur devis personnalise. Contactez leur equipe commerciale pour obtenir une estimation basee sur la taille de votre cabinet et vos besoins specifiques." },
+    { question: "CASEpeer est-il disponible en francais ?", answer: "CASEpeer est principalement concu pour le marche americain des dommages corporels et est disponible en anglais uniquement. Les cabinets francais specialises en prejudice corporel peuvent neanmoins l'utiliser si leur pratique suit le modele americain." },
+  ],
+});
+
+// Rocket Matter vs CosmoLex
+registerArticleContent({
+  locale: "fr", sectorSlug: "legal", articleSlug: "rocket-matter-vs-cosmolex",
+  title: "Rocket Matter vs CosmoLex (2026) : facturation vs gestion juridique tout-en-un",
+  description: "Rocket Matter vs CosmoLex compares : tarifs, facturation, comptabilite juridique et gestion de cabinet.",
+  h1: "Rocket Matter vs CosmoLex (2026)",
+  subtitle: "Specialiste de la facturation et du suivi du temps face a une plateforme tout-en-un avec comptabilite juridique integree. Tarifs, fonctionnalites et cas d'usage compares.",
+  date: "2026-12-26", readTime: "10 min de lecture", sectorName: "Logiciels Juridiques", shortTitle: "Rocket Matter vs CosmoLex",
+  verdict: {
+    toolA: { icon: "🚀", toolName: "Rocket Matter", reasons: ["Suivi du temps et facturation puissants", "CRM juridique en option", "A partir de 59 $/utilisateur/mois"] },
+    toolB: { icon: "📊", toolName: "CosmoLex", reasons: ["Comptabilite juridique integree", "Pas besoin de QuickBooks", "LawPay integre nativement"] },
+  },
+  comparisonTable: {
+    toolAHeader: "Rocket Matter",
+    toolBHeader: "CosmoLex",
+    rows: [
+      { feature: "Tarif d'entree", toolA: "59 $/utilisateur/mois", toolB: "49 $/utilisateur/mois" },
+      { feature: "Nombre de plans", toolA: "4 plans (Essentials a Elite)", toolB: "3 plans" },
+      { feature: "Suivi du temps", toolA: "Excellent, fonctionnalite phare", toolB: "Bon, integre" },
+      { feature: "Comptabilite integree", toolA: "Non (necessite QuickBooks)", toolB: "Oui, comptabilite complete" },
+      { feature: "Comptes fiduciaires", toolA: "Basique", toolB: "IOLTA natif" },
+      { feature: "CRM", toolA: "Add-on 49 $/mois", toolB: "Non disponible" },
+      { feature: "Essai gratuit", toolA: "10 jours", toolB: "Oui" },
+      { feature: "Ideal pour", toolA: "Cabinets axes facturation", toolB: "Cabinets voulant comptabilite integree" },
+    ],
+  },
+  sections: [
+    { title: "Suivi du temps et facturation", paragraphs: [
+      "Rocket Matter excelle dans le suivi du temps et la facturation. Les minuteries peuvent etre lancees depuis le navigateur, l'application mobile ou le bureau. Les entrees de temps sont facilement converties en factures avec des modeles personnalisables. Le systeme de facturation lot permet de generer des dizaines de factures en quelques clics.",
+      "CosmoLex offre un suivi du temps solide integre a sa suite de gestion de cabinet. La facturation est liee directement a la comptabilite, ce qui signifie que chaque facture emise met automatiquement a jour le grand livre. Cette integration elimine la double saisie entre l'outil de facturation et le logiciel comptable.",
+      "Pour les cabinets ou la facturation est la priorite absolue, Rocket Matter offre plus de flexibilite et de puissance. Pour les cabinets qui veulent que la facturation alimente directement la comptabilite sans intervention manuelle, CosmoLex est superieur.",
+    ] },
+    { title: "Comptabilite et gestion financiere", paragraphs: [
+      "Rocket Matter ne fournit pas de comptabilite integree. Les cabinets doivent utiliser QuickBooks, Xero ou un autre logiciel comptable et configurer une integration. Cela ajoute un abonnement supplementaire (25-80 $/mois pour QuickBooks) et necessite une synchronisation reguliere des donnees.",
+      "CosmoLex inclut une comptabilite juridique complete conforme aux normes des barreaux. Grand livre, comptes fournisseurs et clients, reconciliation bancaire, rapports financiers et gestion des comptes fiduciaires IOLTA — tout est integre sans logiciel comptable externe. LawPay est egalement integre nativement pour le traitement des paiements.",
+      "CosmoLex est le choix evident pour les cabinets qui veulent eliminer QuickBooks de leur stack. Rocket Matter convient aux cabinets qui ont deja un systeme comptable en place et n'ont pas envie de migrer.",
+    ] },
+    { title: "CRM et developpement commercial", paragraphs: [
+      "Rocket Matter propose un module CRM en option a 49 $/mois. Il permet de suivre les prospects, les sources de reference, les etapes du pipeline et les conversions. C'est un ajout utile pour les cabinets qui investissent dans le developpement commercial et veulent mesurer le retour sur investissement de leurs efforts marketing.",
+      "CosmoLex n'offre pas de fonctionnalite CRM native. Les cabinets qui ont besoin de suivi des prospects doivent utiliser un outil CRM externe comme HubSpot ou Lawmatics. Cette lacune est notable pour les cabinets en croissance qui veulent gerer le pipeline de nouveaux clients.",
+    ] },
+    { title: "Tarifs et cout total", paragraphs: [
+      "Rocket Matter propose 4 plans : Essentials (59 $), Pro (95 $), Premier (125 $) et Elite (155 $) par utilisateur/mois en facturation annuelle. Le CRM ajoute 49 $/mois. Le cout total pour un cabinet de 5 avocats sur le plan Pro avec CRM serait d'environ 524 $/mois plus le cout de QuickBooks.",
+      "CosmoLex demarre a 49 $/utilisateur/mois pour le plan de base, avec des plans jusqu'a 129 $/utilisateur/mois. La comptabilite et LawPay sont inclus dans tous les plans. Pour le meme cabinet de 5 avocats, CosmoLex Standard a 119 $ par utilisateur coute 595 $/mois tout inclus — pas de QuickBooks supplementaire.",
+      "Le cout total est souvent comparable une fois qu'on ajoute QuickBooks et le CRM a Rocket Matter. CosmoLex est plus simple a budgetiser car tout est dans un seul abonnement.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🚀", title: "Rocket Matter convient mieux a :", items: ["Cabinets axes sur la facturation haute performance", "Equipes voulant un CRM juridique integre", "Cabinets ayant deja QuickBooks en place", "Avocats voulant un suivi du temps ultra-flexible"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "📊", title: "CosmoLex convient mieux a :", items: ["Cabinets voulant eliminer QuickBooks", "Avocats cherchant la comptabilite juridique integree", "Petits cabinets voulant simplifier leur stack", "Equipes voulant la conformite IOLTA native"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "Rocket Matter est le meilleur choix pour les cabinets ou la facturation et le CRM sont prioritaires. CosmoLex est le meilleur choix pour les cabinets qui veulent la comptabilite juridique integree sans logiciel externe.",
+    recommendation: "Besoin de facturation puissante + CRM ? Rocket Matter. Marre de QuickBooks et envie d'une solution tout-en-un ? CosmoLex.",
+  },
+  faq: [
+    { question: "Peut-on utiliser Rocket Matter sans QuickBooks ?", answer: "Techniquement oui, mais vous perdez la comptabilite. Rocket Matter gere la facturation et les paiements, mais pas la comptabilite en partie double. La plupart des cabinets ont besoin d'un logiciel comptable externe comme QuickBooks ou Xero." },
+    { question: "CosmoLex inclut-il le traitement des paiements ?", answer: "Oui. LawPay est integre nativement dans CosmoLex. Les paiements par carte de credit sont traites directement depuis les factures CosmoLex et les fonds sont automatiquement repartis entre les comptes operationnels et fiduciaires." },
+    { question: "Lequel est le plus facile a mettre en place ?", answer: "Rocket Matter est generalement plus rapide a deployer (1-2 semaines) car il se concentre sur la facturation. CosmoLex prend un peu plus de temps (2-4 semaines) car il faut aussi configurer la comptabilite et migrer les soldes financiers." },
+    { question: "CosmoLex est-il conforme aux normes des barreaux ?", answer: "Oui. CosmoLex est concu specifiquement pour la comptabilite juridique conforme aux reglementations des barreaux americains, incluant la gestion des comptes fiduciaires IOLTA et la separation des fonds clients." },
+  ],
+});

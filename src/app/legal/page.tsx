@@ -34,6 +34,27 @@ const articles = [
     type: "comparison" as const,
   },
   {
+    slug: "lawpay-vs-zola-suite",
+    title: "LawPay vs Zola Suite (2026): Legal Payments vs All-in-One Practice Management",
+    excerpt:
+      "LawPay vs Zola Suite (CARET Legal) compared: payment processing, billing, practice management, and pricing for law firms.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "casepeer-vs-filevine",
+    title: "CASEpeer vs Filevine (2026): PI-Focused vs Enterprise Legal Software",
+    excerpt:
+      "CASEpeer vs Filevine compared: pricing, PI case management, automation, and scalability. Find the best legal software for your firm.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "rocket-matter-vs-cosmolex",
+    title: "Rocket Matter vs CosmoLex (2026): Billing Power vs All-in-One Legal Software",
+    excerpt:
+      "Rocket Matter vs CosmoLex compared: pricing, billing, legal accounting, and practice management features. Find the best fit for your firm.",
+    type: "comparison" as const,
+  },
+  {
     slug: "best-legal-software",
     title: "7 Best Legal Software (2026): Practice Management & Billing",
     excerpt:

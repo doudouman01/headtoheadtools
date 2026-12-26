@@ -1849,6 +1849,93 @@ export const sectorArticles: SectorArticles = {
         },
       },
     },
+    {
+      slug: "lawpay-vs-zola-suite",
+      title: "LawPay vs Zola Suite (2026): Legal Payments vs All-in-One Practice Management",
+      excerpt:
+        "LawPay vs Zola Suite (CARET Legal) compared: payment processing, billing, practice management, and pricing for law firms.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "LawPay vs Zola Suite (2026) : Paiements Juridiques vs Gestion de Cabinet Tout-en-Un",
+          excerpt:
+            "LawPay vs Zola Suite (CARET Legal) compares : traitement des paiements, facturation, gestion de cabinet et tarifs pour les cabinets d'avocats.",
+        },
+        es: {
+          title: "LawPay vs Zola Suite (2026): Pagos Legales vs Gestion de Despacho Todo-en-Uno",
+          excerpt:
+            "LawPay vs Zola Suite (CARET Legal) comparados: procesamiento de pagos, facturacion, gestion de despacho y precios para bufetes.",
+        },
+        pt: {
+          title: "LawPay vs Zola Suite (2026): Pagamentos Juridicos vs Gestao de Escritorio Tudo-em-Um",
+          excerpt:
+            "LawPay vs Zola Suite (CARET Legal) comparados: processamento de pagamentos, faturamento, gestao de escritorio e precos para escritorios.",
+        },
+        de: {
+          title: "LawPay vs Zola Suite (2026): Rechtszahlungen vs All-in-One Kanzleimanagement",
+          excerpt:
+            "LawPay vs Zola Suite (CARET Legal) verglichen: Zahlungsabwicklung, Abrechnung, Kanzleimanagement und Preise fuer Kanzleien.",
+        },
+      },
+    },
+    {
+      slug: "casepeer-vs-filevine",
+      title: "CASEpeer vs Filevine (2026): PI-Focused vs Enterprise Legal Software",
+      excerpt:
+        "CASEpeer vs Filevine compared: pricing, PI case management, automation, and scalability. Find the best legal software for your firm.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "CASEpeer vs Filevine (2026) : Logiciel PI vs Plateforme Juridique Entreprise",
+          excerpt:
+            "CASEpeer vs Filevine compares : tarifs, gestion de dossiers PI, automatisation et evolutivite pour votre cabinet.",
+        },
+        es: {
+          title: "CASEpeer vs Filevine (2026): Software PI vs Plataforma Legal Empresarial",
+          excerpt:
+            "CASEpeer vs Filevine comparados: precios, gestion de casos PI, automatizacion y escalabilidad para tu despacho.",
+        },
+        pt: {
+          title: "CASEpeer vs Filevine (2026): Software PI vs Plataforma Juridica Empresarial",
+          excerpt:
+            "CASEpeer vs Filevine comparados: precos, gestao de casos PI, automacao e escalabilidade para seu escritorio.",
+        },
+        de: {
+          title: "CASEpeer vs Filevine (2026): PI-Software vs Enterprise-Rechtsplattform",
+          excerpt:
+            "CASEpeer vs Filevine verglichen: Preise, PI-Fallmanagement, Automatisierung und Skalierbarkeit fuer Ihre Kanzlei.",
+        },
+      },
+    },
+    {
+      slug: "rocket-matter-vs-cosmolex",
+      title: "Rocket Matter vs CosmoLex (2026): Billing Power vs All-in-One Legal Software",
+      excerpt:
+        "Rocket Matter vs CosmoLex compared: pricing, billing, legal accounting, and practice management features. Find the best fit for your firm.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Rocket Matter vs CosmoLex (2026) : Facturation vs Logiciel Juridique Tout-en-Un",
+          excerpt:
+            "Rocket Matter vs CosmoLex compares : tarifs, facturation, comptabilite juridique et fonctionnalites de gestion pour votre cabinet.",
+        },
+        es: {
+          title: "Rocket Matter vs CosmoLex (2026): Facturacion vs Software Legal Todo-en-Uno",
+          excerpt:
+            "Rocket Matter vs CosmoLex comparados: precios, facturacion, contabilidad legal y gestion de despacho para tu bufete.",
+        },
+        pt: {
+          title: "Rocket Matter vs CosmoLex (2026): Faturamento vs Software Juridico Tudo-em-Um",
+          excerpt:
+            "Rocket Matter vs CosmoLex comparados: precos, faturamento, contabilidade juridica e gestao de escritorio para seu escritorio.",
+        },
+        de: {
+          title: "Rocket Matter vs CosmoLex (2026): Abrechnung vs All-in-One Kanzleisoftware",
+          excerpt:
+            "Rocket Matter vs CosmoLex verglichen: Preise, Abrechnung, Buchhaltung und Kanzleimanagement fuer Ihre Kanzlei.",
+        },
+      },
+    },
   ],
 
   "field-service": [

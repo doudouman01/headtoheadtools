@@ -3183,3 +3183,191 @@ registerArticleContent({
     { question: "Ist Zapier DSGVO-konform?", answer: "Ja. Zapier bietet einen Auftragsverarbeitungsvertrag, EU-Standardvertragsklauseln und SOC 2 Type II Zertifizierung. Daten werden in den USA verarbeitet, aber mit DSGVO-konformen Schutzmassnahmen." },
   ],
 });
+
+// LawPay vs Zola Suite
+registerArticleContent({
+  locale: "de", sectorSlug: "legal", articleSlug: "lawpay-vs-zola-suite",
+  title: "LawPay vs Zola Suite (2026): Rechtszahlungen vs All-in-One Kanzleimanagement",
+  description: "LawPay vs Zola Suite (CARET Legal) verglichen: Zahlungen, Abrechnung, Kanzleimanagement und Preise.",
+  h1: "LawPay vs Zola Suite (2026)",
+  subtitle: "Spezialisierte juristische Zahlungsabwicklung gegenueber All-in-One-Plattform mit integrierter Abrechnung. Preise, Funktionen und Anwendungsfaelle verglichen.",
+  date: "2026-12-26", readTime: "10 Min. Lesezeit", sectorName: "Kanzlei-Software", shortTitle: "LawPay vs Zola Suite",
+  verdict: {
+    toolA: { icon: "💳", toolName: "LawPay", reasons: ["Konforme Zahlungsabwicklung fuer Kanzleien", "Von 50 US-Anwaltskammern empfohlen", "Ab 19 $/Monat"] },
+    toolB: { icon: "⚖️", toolName: "Zola Suite", reasons: ["All-in-One Kanzleimanagement", "Integrierte E-Mail und Buchhaltung", "Ab 59 $/Benutzer/Monat"] },
+  },
+  comparisonTable: {
+    toolAHeader: "LawPay",
+    toolBHeader: "Zola Suite (CARET Legal)",
+    rows: [
+      { feature: "Einstiegspreis", toolA: "19 $/Monat", toolB: "59 $/Benutzer/Monat" },
+      { feature: "Loesungstyp", toolA: "Nur Zahlungen", toolB: "All-in-One" },
+      { feature: "Fallmanagement", toolA: "Nein (Integration)", toolB: "Ja, integriert" },
+      { feature: "Buchhaltung", toolA: "Nein", toolB: "Ja, vollstaendig" },
+      { feature: "Integrierte E-Mail", toolA: "Nein", toolB: "Ja, mit Faellen verknuepft" },
+      { feature: "Konformitaet", toolA: "50 US-Kammern", toolB: "IOLTA-konform" },
+      { feature: "Integrationen", toolA: "100+ juristische Tools", toolB: "Eigenes Oekosystem" },
+      { feature: "Ideal fuer", toolA: "Kanzleien mit bestehenden Tools", toolB: "Kanzleien, die eine Loesung suchen" },
+    ],
+  },
+  sections: [
+    { title: "Zahlungen und Abrechnung", paragraphs: [
+      "LawPay ist auf die Zahlungsabwicklung fuer Anwaltskanzleien spezialisiert. Es garantiert die Einhaltung der Kammerregeln durch Trennung von Betriebs- und Treuhandgeldern. Kunden koennen per Kreditkarte, Debitkarte oder ACH-Ueberweisung direkt aus einer elektronischen Rechnung bezahlen. Der Standardsatz betraegt 2,9 % + 0,30 $ pro Transaktion.",
+      "Zola Suite (2023 in CARET Legal umbenannt) integriert die Abrechnung direkt in seine Kanzleimanagement-Plattform. Zeiterfassung, Rechnungserstellung und Zahlungen funktionieren in einem einzigen System. Die IOLTA-Treuhandkontofuehrung ist nativ integriert.",
+      "Wenn Sie bereits Management-Tools haben, die Sie moegen, und nur konforme Zahlungen benoetigen, ist LawPay die ideale Ergaenzung. Wenn Sie von Grund auf starten oder alles konsolidieren moechten, bietet Zola Suite die Abrechnung in einem Komplettpaket.",
+    ] },
+    { title: "Kanzleimanagement und Produktivitaet", paragraphs: [
+      "LawPay verwaltet keine Faelle, Dokumente oder Kalender — das ist nicht seine Aufgabe. Es integriert sich mit Clio, PracticePanther, MyCase und ueber 100 weiteren Tools, um Zahlungen zu Ihrem bestehenden Stack hinzuzufuegen.",
+      "Zola Suite bietet Fallmanagement, Dokumentenmanagement, Kalender, Aufgaben, Kontakte und ein integriertes E-Mail-System, das E-Mails automatisch mit Faellen verknuepft. Alles in einer Plattform, was Synchronisierungsprobleme zwischen separaten Tools eliminiert.",
+      "Deutsche Kanzleien, die bereits ein Oekosystem von Tools nutzen, bevorzugen den modularen Ansatz von LawPay. Wer vereinfachen moechte, findet die All-in-One-Loesung von Zola Suite attraktiver, obwohl die Verbreitung in Europa begrenzt bleibt.",
+    ] },
+    { title: "Buchhaltung und Treuhand-Konformitaet", paragraphs: [
+      "LawPay trennt automatisch Betriebs- und Treuhandgelder bei der Zahlungsabwicklung. Es bietet jedoch keine Buchhaltung — Sie benoetigen QuickBooks, Xero oder ein anderes Buchhaltungstool.",
+      "Zola Suite umfasst eine vollstaendige juristische Buchhaltung mit Hauptbuch, Bankabstimmung, Finanzberichten und IOLTA-Treuhandkontenverwaltung. Dies eliminiert die Notwendigkeit separater Buchhaltungssoftware wie QuickBooks.",
+    ] },
+    { title: "Preise und Preis-Leistung", paragraphs: [
+      "LawPay startet bei 19 $/Monat fuer den Basisplan — eine kostenguenstige Ergaenzung zu jedem juristischen Tool-Stack. Die Transaktionsgebuehren (2,9 % + 0,30 $) sind branchenstandard.",
+      "Zola Suite kostet zwischen 59 $ und 99 $ pro Benutzer/Monat je nach Plan. Es ist teurer als ein einfacher Zahlungsabwickler, aber Sie erhalten eine komplette Verwaltungssuite.",
+      "Die Rechnung ist einfach: Wenn LawPay + Ihre bestehenden Tools weniger kosten als Zola Suite All-in-One, bleiben Sie modular. Wenn die Konsolidierung Geld spart, ist Zola Suite die bessere finanzielle Wahl.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "💳", title: "LawPay passt besser zu:", items: ["Kanzleien mit bestehenden Management-Tools", "Anwaelten, die konforme Zahlungen benoetigen", "Kanzleien mit begrenztem Budget", "Nutzern von Clio, PracticePanther oder MyCase"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "⚖️", title: "Zola Suite passt besser zu:", items: ["Kanzleien, die alles konsolidieren moechten", "Anwaelten, die von Grund auf starten", "Kanzleien, die integrierte Buchhaltung suchen", "Teams, die fallverknuepfte E-Mail benoetigen"], colorClass: "bg-purple-50 border-purple-200" },
+  },
+  finalVerdict: {
+    text: "LawPay ist das beste eigenstaendige juristische Zahlungstool. Zola Suite ist die beste All-in-One-Plattform mit integrierter Abrechnung.",
+    recommendation: "Haben Sie bereits Tools, die funktionieren? Fuegen Sie LawPay hinzu. Starten Sie von Grund auf? Zola Suite konsolidiert alles.",
+  },
+  faq: [
+    { question: "Ist LawPay in Deutschland verfuegbar?", answer: "LawPay ist hauptsaechlich fuer den US-Markt konzipiert. Deutsche Kanzleien koennen es nutzen, aber die Regulierungen der Rechtsanwaltskammern sind unterschiedlich. Es gibt lokale Alternativen fuer juristische Zahlungsabwicklung in Deutschland." },
+    { question: "Heisst Zola Suite noch Zola Suite?", answer: "Nein. Zola Suite wurde 2023 in CARET Legal umbenannt. Die Funktionen und Preise sind aehnlich geblieben, aber die Marke hat sich geaendert." },
+    { question: "Kann man LawPay mit Zola Suite nutzen?", answer: "Ja. LawPay ist einer der empfohlenen Zahlungsabwickler fuer Zola Suite. Beide Tools koennen zusammenarbeiten." },
+    { question: "Welche Loesung ist schneller einzurichten?", answer: "LawPay kann in wenigen Stunden betriebsbereit sein. Zola Suite erfordert eine vollstaendige Migration, die in der Regel 2 bis 4 Wochen dauert." },
+  ],
+});
+
+// CASEpeer vs Filevine
+registerArticleContent({
+  locale: "de", sectorSlug: "legal", articleSlug: "casepeer-vs-filevine",
+  title: "CASEpeer vs Filevine (2026): PI-Software vs Enterprise-Rechtsplattform",
+  description: "CASEpeer vs Filevine verglichen: Preise, PI-Fallmanagement, Automatisierung und Skalierbarkeit.",
+  h1: "CASEpeer vs Filevine (2026)",
+  subtitle: "Spezialisiertes Fallmanagement fuer Personenschaeden gegenueber anpassbarer Enterprise-Rechtsplattform. Preise, Funktionen und Anwendungsfaelle verglichen.",
+  date: "2026-12-26", readTime: "10 Min. Lesezeit", sectorName: "Kanzlei-Software", shortTitle: "CASEpeer vs Filevine",
+  verdict: {
+    toolA: { icon: "🏥", toolName: "CASEpeer", reasons: ["Spezialisiert auf Personenschaeden (PI)", "Behandlungsverfolgung und Pfandrechtverwaltung", "Oeffentliche Preise ab 79 $/Benutzer/Monat"] },
+    toolB: { icon: "🏢", toolName: "Filevine", reasons: ["Hochgradig anpassbare Plattform", "Multi-Rechtsgebiet-Unterstuetzung", "Erweiterte Aufgabenautomatisierung"] },
+  },
+  comparisonTable: {
+    toolAHeader: "CASEpeer",
+    toolBHeader: "Filevine",
+    rows: [
+      { feature: "Einstiegspreis", toolA: "79 $/Benutzer/Monat", toolB: "Nur auf Anfrage" },
+      { feature: "Spezialisierung", toolA: "Personenschaeden", toolB: "Multi-Gebiet" },
+      { feature: "Behandlungsverfolgung", toolA: "Ja, nativ", toolB: "Anpassbar" },
+      { feature: "Pfandrechtverwaltung", toolA: "Ja, integriert", toolB: "Ueber Konfiguration" },
+      { feature: "Vergleichsrechner", toolA: "Ja", toolB: "Nicht Standard" },
+      { feature: "Automatisierung", toolA: "Basis-Workflows", toolB: "Erweiterte Automatisierung" },
+      { feature: "Anpassung", toolA: "Auf PI beschraenkt", toolB: "Sehr flexibel" },
+      { feature: "Ideal fuer", toolA: "Reine PI-Kanzleien", toolB: "Multi-Gebiet-Kanzleien" },
+    ],
+  },
+  sections: [
+    { title: "Fallmanagement fuer Personenschaeden", paragraphs: [
+      "CASEpeer wurde ausschliesslich fuer Kanzleien im Bereich Personenschaeden gebaut. Die Verfolgung medizinischer Behandlungen ist nativ integriert: Sie koennen jeden Besuch, jede Prozedur und Diagnose direkt im Fall erfassen. Die Verwaltung medizinischer Pfandrechte berechnet automatisch die an Gesundheitsdienstleister geschuldeten Betraege.",
+      "Filevine ist eine generalistische Plattform, die fuer PI-Faelle konfiguriert werden kann, aber auch fuer Familienrecht, Einwanderung, Handelsstreitigkeiten und mehr. Anpassbare Felder ermoeglichen die Erstellung medizinischer Tracking-Formulare, erfordern aber eine anfaengliche Konfiguration.",
+      "Fuer reine PI-Kanzleien bietet CASEpeer eine sofort einsatzbereite Erfahrung. Fuer Kanzleien, die mehrere Rechtsgebiete einschliesslich PI bearbeiten, bietet Filevine die noetige Flexibilitaet.",
+    ] },
+    { title: "Preise und Transparenz", paragraphs: [
+      "CASEpeer veroeffentlicht seine Preise: Basic fuer 79-90 $/Benutzer/Monat, Pro fuer 119 $ und Advanced fuer 149 $. Jeder Plan fuegt Funktionen wie erweiterte Automatisierung, benutzerdefinierte Berichte und Integrationen hinzu.",
+      "Filevine veroeffentlicht keine Preise und arbeitet nur auf Angebotsanfrage. Die Preise variieren je nach Benutzerzahl, gewahlten Modulen und Anpassungsgrad. Marktschaetzungen liegen bei 50 $ bis 100 $+ pro Benutzer/Monat.",
+      "Die Preistransparenz von CASEpeer ist ein klarer Vorteil fuer kleine und mittlere PI-Kanzleien, die genau wissen wollen, was sie zahlen werden.",
+    ] },
+    { title: "Automatisierung und Produktivitaet", paragraphs: [
+      "CASEpeer bietet automatisierte Workflows fuer gaengige PI-Aufgaben: Versand von Forderungsschreiben, Verfolgung von Verjaehrungsfristen, Erinnerungen an Arzttermine.",
+      "Filevine bietet einen leistungsfaehigeren Automatisierungsmotor mit bedingten Regeln, anpassbaren Ausloesern und verketteten Aktionen. Sie koennen praktisch jeden Prozess automatisieren, muessen ihn aber selbst konfigurieren.",
+    ] },
+    { title: "Berichte und Analysen", paragraphs: [
+      "CASEpeer liefert Dashboards mit Fokus auf PI-Metriken: Fallportfoliowert, durchschnittliche Falldauer, Vergleichsraten und Leistung nach Falltyp und Empfehlungsquelle.",
+      "Filevine bietet flexiblere Reporting-Tools mit der Moeglichkeit, benutzerdefinierte Berichte ueber jedes Datenfeld zu erstellen. LOIS AI kann Dokumente analysieren und Schluesselinformationen extrahieren.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏥", title: "CASEpeer passt besser zu:", items: ["Reinen Personenschaeden-Kanzleien", "Teams, die sofort einsatzbereite PI-Tools suchen", "Kanzleien mit transparentem Budget", "Teams von 2 bis 25 Anwaelten"], colorClass: "bg-green-50 border-green-200" },
+    toolB: { icon: "🏢", title: "Filevine passt besser zu:", items: ["Multi-Rechtsgebiet-Kanzleien", "Grossen Strukturen mit Bedarf an vollstaendiger Anpassung", "Teams mit Implementierungsbudget", "Kanzleien mit 25+ Anwaelten"], colorClass: "bg-indigo-50 border-indigo-200" },
+  },
+  finalVerdict: {
+    text: "CASEpeer ist das beste Tool fuer reine PI-Kanzleien. Filevine ist die beste Plattform fuer Multi-Gebiet-Kanzleien, die Anpassung suchen.",
+    recommendation: "100 % Personenschaeden-Kanzlei? CASEpeer ist sofort einsatzbereit. Multi-Gebiet mit IT-Budget? Filevine bietet unuebertroffene Flexibilitaet.",
+  },
+  faq: [
+    { question: "Kann CASEpeer andere Falltypen als PI verwalten?", answer: "CASEpeer ist ausschliesslich fuer Personenschaedenfaelle konzipiert. Wenn Ihre Kanzlei auch Familien- oder Handelsrecht bearbeitet, benoetigen Sie ein zusaetzliches Tool oder eine vielseitigere Loesung wie Filevine." },
+    { question: "Wie lange dauert die Implementierung von Filevine?", answer: "Die Implementierung von Filevine dauert in der Regel 4 bis 12 Wochen, einschliesslich benutzerdefinierter Konfiguration, Datenmigration und Benutzerschulung. CASEpeer kann in 1 bis 2 Wochen betriebsbereit sein." },
+    { question: "Veroeffentlicht Filevine seine Preise?", answer: "Nein. Filevine arbeitet ausschliesslich auf individuelles Angebot. Kontaktieren Sie das Vertriebsteam fuer eine Schaetzung basierend auf der Groesse Ihrer Kanzlei." },
+    { question: "Ist CASEpeer auf Deutsch verfuegbar?", answer: "CASEpeer ist fuer den US-Markt konzipiert und nur auf Englisch verfuegbar. Deutsche Kanzleien, die im Bereich Personenschaeden nach US-Modell arbeiten, koennen es dennoch nutzen." },
+  ],
+});
+
+// Rocket Matter vs CosmoLex
+registerArticleContent({
+  locale: "de", sectorSlug: "legal", articleSlug: "rocket-matter-vs-cosmolex",
+  title: "Rocket Matter vs CosmoLex (2026): Abrechnung vs All-in-One Kanzleisoftware",
+  description: "Rocket Matter vs CosmoLex verglichen: Preise, Abrechnung, Buchhaltung und Kanzleimanagement.",
+  h1: "Rocket Matter vs CosmoLex (2026)",
+  subtitle: "Abrechnungs- und Zeiterfassungsspezialist gegenueber All-in-One-Plattform mit integrierter juristischer Buchhaltung. Preise und Funktionen verglichen.",
+  date: "2026-12-26", readTime: "10 Min. Lesezeit", sectorName: "Kanzlei-Software", shortTitle: "Rocket Matter vs CosmoLex",
+  verdict: {
+    toolA: { icon: "🚀", toolName: "Rocket Matter", reasons: ["Leistungsstarke Zeiterfassung und Abrechnung", "Optionales juristisches CRM", "Ab 59 $/Benutzer/Monat"] },
+    toolB: { icon: "📊", toolName: "CosmoLex", reasons: ["Integrierte juristische Buchhaltung", "Kein QuickBooks noetig", "LawPay nativ integriert"] },
+  },
+  comparisonTable: {
+    toolAHeader: "Rocket Matter",
+    toolBHeader: "CosmoLex",
+    rows: [
+      { feature: "Einstiegspreis", toolA: "59 $/Benutzer/Monat", toolB: "49 $/Benutzer/Monat" },
+      { feature: "Anzahl Plaene", toolA: "4 Plaene (Essentials bis Elite)", toolB: "3 Plaene" },
+      { feature: "Zeiterfassung", toolA: "Ausgezeichnet, Kernfunktion", toolB: "Gut, integriert" },
+      { feature: "Integrierte Buchhaltung", toolA: "Nein (erfordert QuickBooks)", toolB: "Ja, vollstaendige Buchhaltung" },
+      { feature: "Treuhandkonten", toolA: "Grundlegend", toolB: "IOLTA nativ" },
+      { feature: "CRM", toolA: "Add-on 49 $/Monat", toolB: "Nicht verfuegbar" },
+      { feature: "Kostenlose Testversion", toolA: "10 Tage", toolB: "Ja" },
+      { feature: "Ideal fuer", toolA: "Abrechnungsorientierte Kanzleien", toolB: "Kanzleien mit integrierter Buchhaltung" },
+    ],
+  },
+  sections: [
+    { title: "Zeiterfassung und Abrechnung", paragraphs: [
+      "Rocket Matter glaenzt bei Zeiterfassung und Abrechnung. Timer koennen vom Browser, der mobilen App oder dem Desktop gestartet werden. Zeiteintraege werden einfach in Rechnungen mit anpassbaren Vorlagen umgewandelt. Die Stapelabrechnung ermoeglicht die Erstellung dutzender Rechnungen in wenigen Klicks.",
+      "CosmoLex bietet solide Zeiterfassung integriert in seine Verwaltungssuite. Die Abrechnung ist direkt mit der Buchhaltung verknuepft, was bedeutet, dass jede ausgestellte Rechnung automatisch das Hauptbuch aktualisiert.",
+      "Fuer Kanzleien, bei denen die Abrechnung absolute Prioritaet hat, bietet Rocket Matter mehr Flexibilitaet. Fuer Kanzleien, die moechten, dass die Abrechnung direkt die Buchhaltung speist, ist CosmoLex ueberlegen.",
+    ] },
+    { title: "Buchhaltung und Finanzverwaltung", paragraphs: [
+      "Rocket Matter bietet keine integrierte Buchhaltung. Kanzleien muessen QuickBooks, Xero oder eine andere Buchhaltungssoftware verwenden. Dies fuegt ein zusaetzliches Abonnement hinzu (25-80 $/Monat fuer QuickBooks) und erfordert regelmaessige Synchronisierung.",
+      "CosmoLex umfasst vollstaendige juristische Buchhaltung gemaess Kammerstandards. Hauptbuch, Debitoren und Kreditoren, Bankabstimmung, Finanzberichte und IOLTA-Treuhandkontenverwaltung — alles integriert ohne externe Software. LawPay ist ebenfalls nativ integriert.",
+      "CosmoLex ist die offensichtliche Wahl fuer Kanzleien, die QuickBooks eliminieren moechten. Rocket Matter passt zu Kanzleien, die bereits ein Buchhaltungssystem haben und nicht migrieren moechten.",
+    ] },
+    { title: "CRM und Geschaeftsentwicklung", paragraphs: [
+      "Rocket Matter bietet ein optionales CRM-Modul fuer 49 $/Monat. Es ermoeglicht die Verfolgung von Interessenten, Empfehlungsquellen, Pipeline-Stufen und Konversionen.",
+      "CosmoLex bietet keine native CRM-Funktionalitaet. Kanzleien, die Interessenten-Tracking benoetigen, muessen ein externes CRM-Tool wie HubSpot oder Lawmatics verwenden.",
+    ] },
+    { title: "Preise und Gesamtkosten", paragraphs: [
+      "Rocket Matter bietet 4 Plaene: Essentials (59 $), Pro (95 $), Premier (125 $) und Elite (155 $) pro Benutzer/Monat bei jaehrlicher Abrechnung. Das CRM fuegt 49 $/Monat hinzu. Die Gesamtkosten fuer eine Kanzlei mit 5 Anwaelten im Pro-Plan mit CRM wuerden etwa 524 $/Monat plus QuickBooks betragen.",
+      "CosmoLex beginnt bei 49 $/Benutzer/Monat, mit Plaenen bis 129 $/Benutzer/Monat. Buchhaltung und LawPay sind enthalten. Fuer dieselbe Kanzlei mit 5 Anwaelten kostet CosmoLex Standard bei 119 $ pro Benutzer 595 $/Monat alles inklusive.",
+      "Die Gesamtkosten sind vergleichbar, wenn man QuickBooks und CRM zu Rocket Matter hinzurechnet. CosmoLex ist einfacher zu budgetieren, da alles in einem einzigen Abonnement enthalten ist.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🚀", title: "Rocket Matter passt besser zu:", items: ["Kanzleien mit Fokus auf leistungsstarke Abrechnung", "Teams, die ein juristisches CRM integrieren moechten", "Kanzleien, die bereits QuickBooks nutzen", "Anwaelten, die ultra-flexible Zeiterfassung benoetigen"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "📊", title: "CosmoLex passt besser zu:", items: ["Kanzleien, die QuickBooks eliminieren moechten", "Anwaelten, die integrierte juristische Buchhaltung suchen", "Kleinen Kanzleien, die ihren Stack vereinfachen", "Teams, die native IOLTA-Konformitaet benoetigen"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "Rocket Matter ist die beste Wahl fuer Kanzleien, bei denen Abrechnung und CRM Prioritaet haben. CosmoLex ist besser fuer Kanzleien, die integrierte juristische Buchhaltung ohne externe Software moechten.",
+    recommendation: "Brauchen Sie leistungsstarke Abrechnung + CRM? Rocket Matter. Genug von QuickBooks und alles in einem? CosmoLex.",
+  },
+  faq: [
+    { question: "Kann man Rocket Matter ohne QuickBooks nutzen?", answer: "Technisch ja, aber Sie verlieren die Buchhaltung. Rocket Matter verwaltet Abrechnung und Zahlungen, aber keine doppelte Buchfuehrung. Die meisten Kanzleien benoetigen externe Buchhaltungssoftware." },
+    { question: "Beinhaltet CosmoLex Zahlungsabwicklung?", answer: "Ja. LawPay ist nativ in CosmoLex integriert. Kreditkartenzahlungen werden direkt aus CosmoLex-Rechnungen verarbeitet und die Gelder automatisch zwischen Betriebs- und Treuhandkonten verteilt." },
+    { question: "Welches ist einfacher einzurichten?", answer: "Rocket Matter ist schneller (1-2 Wochen), da es sich auf Abrechnung konzentriert. CosmoLex braucht etwas laenger (2-4 Wochen), da auch die Buchhaltung konfiguriert und Finanzsalden migriert werden muessen." },
+    { question: "Entspricht CosmoLex den Kammerstandards?", answer: "Ja. CosmoLex ist speziell fuer juristische Buchhaltung gemaess den Vorschriften der US-amerikanischen Anwaltskammern konzipiert, einschliesslich IOLTA-Treuhandkontenverwaltung und Fondstrennung." },
+  ],
+});
