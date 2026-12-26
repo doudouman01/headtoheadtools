@@ -54,25 +54,27 @@ export default function ResourcePage({ data, locale, dict }: Props) {
         breadcrumbHref={`${prefix}/resources`}
       />
 
-      {/* Recommended Tools */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
-        <h2 className="text-2xl font-bold text-gray-900 mb-2">{dict.recommended_tools}</h2>
-        <p className="text-gray-500 text-sm mb-8">{data.tools.length} {locale === "fr" ? "outils" : locale === "es" ? "herramientas" : locale === "pt" ? "ferramentas" : locale === "de" ? "Tools" : "tools"}</p>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {[...activeTools, ...comingSoonTools].map((tool) => (
-            <ToolCard
-              key={tool.name}
-              name={tool.name}
-              description={tool.description[locale] ?? tool.description.en}
-              url={tool.url}
-              affiliate={tool.affiliate}
-              status={tool.status}
-              visitLabel={dict.visit_website}
-              comingSoonLabel={dict.coming_soon}
-            />
-          ))}
-        </div>
-      </section>
+      {/* Recommended Tools — only show when there are tools */}
+      {data.tools.length > 0 && (
+        <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+          <h2 className="text-2xl font-bold text-gray-900 mb-2">{dict.recommended_tools}</h2>
+          <p className="text-gray-500 text-sm mb-8">{data.tools.length} {locale === "fr" ? "outils" : locale === "es" ? "herramientas" : locale === "pt" ? "ferramentas" : locale === "de" ? "Tools" : "tools"}</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[...activeTools, ...comingSoonTools].map((tool) => (
+              <ToolCard
+                key={tool.name}
+                name={tool.name}
+                description={tool.description[locale] ?? tool.description.en}
+                url={tool.url}
+                affiliate={tool.affiliate}
+                status={tool.status}
+                visitLabel={dict.visit_website}
+                comingSoonLabel={dict.coming_soon}
+              />
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Our Guides — Books */}
       {data.books.length > 0 && (
