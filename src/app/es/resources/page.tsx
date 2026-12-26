@@ -32,27 +32,43 @@ export default function EsResourcesIndexPage() {
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
         <h2 className="text-2xl font-bold text-gray-900 mb-8">{t.browse_resources}</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {sectors.map((s) => (
-            <Link
-              key={s.sector}
-              href={`/es/resources/${s.sector}`}
-              className="flex items-start gap-4 p-6 rounded-xl border border-gray-200 bg-white hover:shadow-lg hover:border-blue-200 transition-all group"
-            >
-              <span className="text-3xl">{s.icon}</span>
-              <div>
-                <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
-                  {s.names["es"] ?? s.names.en}
-                </h3>
-                <p className="text-sm text-gray-500 mt-1 leading-relaxed line-clamp-2">
-                  {s.taglines["es"] ?? s.taglines.en}
-                </p>
-                <div className="mt-3 flex items-center gap-4 text-xs text-gray-400">
-                  <span>{s.tools.length} herramientas</span>
-                  <span>{s.books.length} guias</span>
+          {sectors.map((s) => {
+            const hasActiveBook = s.books.some((b) => b.status === "active");
+            const isActive = hasActiveBook || s.relatedArticles.length > 0;
+            return (
+              <Link
+                key={s.sector}
+                href={`/es/resources/${s.sector}`}
+                className="flex items-start gap-4 p-6 rounded-xl border border-gray-200 bg-white hover:shadow-lg hover:border-blue-200 transition-all group relative"
+              >
+                {!isActive && (
+                  <span className="absolute top-3 right-3 text-[10px] font-semibold uppercase tracking-wide bg-amber-100 text-amber-700 px-2 py-0.5 rounded-full">
+                    Proximamente
+                  </span>
+                )}
+                <span className="text-3xl">{s.icon}</span>
+                <div>
+                  <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
+                    {s.names["es"] ?? s.names.en}
+                  </h3>
+                  <p className="text-sm text-gray-500 mt-1 leading-relaxed line-clamp-2">
+                    {s.taglines["es"] ?? s.taglines.en}
+                  </p>
+                  <div className="mt-3 flex items-center gap-4 text-xs text-gray-400">
+                    {s.relatedArticles.length > 0 && (
+                      <span>{s.relatedArticles.length} comparaciones</span>
+                    )}
+                    {s.books.filter((b) => b.status === "active").length > 0 && (
+                      <span>{s.books.filter((b) => b.status === "active").length} guia{s.books.filter((b) => b.status === "active").length > 1 ? "s" : ""}</span>
+                    )}
+                    {s.tools.length > 0 && (
+                      <span>{s.tools.length} herramientas</span>
+                    )}
+                  </div>
                 </div>
-              </div>
-            </Link>
-          ))}
+              </Link>
+            );
+          })}
         </div>
       </section>
     </>

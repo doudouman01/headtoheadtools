@@ -42,7 +42,15 @@ const legal: ResourceSector = {
       pt: "Gratis: 10 ferramentas IA essenciais para advogados",
       de: "Kostenlos: 10 unverzichtbare KI-Tools fuer Anwaelte",
     },
-    status: "coming-soon",
+    status: "active",
+    downloadUrl: "/downloads/10-AI-Tools-Every-Lawyer-Should-Use-2027.pdf",
+    guideName: {
+      en: "10 AI Tools Every Lawyer Should Be Using in 2027",
+      fr: "10 outils IA que chaque avocat devrait utiliser en 2027",
+      es: "10 herramientas IA que todo abogado deberia usar en 2027",
+      pt: "10 ferramentas IA que todo advogado deveria usar em 2027",
+      de: "10 KI-Tools die jeder Anwalt 2027 nutzen sollte",
+    },
   },
   videos: [
     {
@@ -59,7 +67,11 @@ const legal: ResourceSector = {
   ],
   relatedArticles: [
     "clio-vs-practicepanther",
-    "legalzoom-vs-rocket-lawyer",
+    "mycase-vs-clio",
+    "smokeball-vs-practicepanther",
+    "lawpay-vs-zola-suite",
+    "casepeer-vs-filevine",
+    "rocket-matter-vs-cosmolex",
     "best-legal-software",
   ],
 };

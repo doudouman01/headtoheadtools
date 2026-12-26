@@ -20,6 +20,8 @@ export interface ResourceLeadMagnet {
   title: Record<string, string>;
   status: "active" | "coming-soon";
   brevoFormId?: string;
+  downloadUrl?: string;
+  guideName?: Record<string, string>;
 }
 
 export interface ResourceVideo {

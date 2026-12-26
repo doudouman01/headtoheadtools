@@ -1,0 +1,67 @@
+import type { ResourceSector } from "@/lib/resources";
+
+const realEstate: ResourceSector = {
+  sector: "real-estate",
+  icon: "🏠",
+  names: {
+    en: "Real Estate Agents",
+    fr: "Agents Immobiliers",
+    es: "Agentes Inmobiliarios",
+    pt: "Corretores de Imoveis",
+    de: "Immobilienmakler",
+  },
+  taglines: {
+    en: "AI tools, CRM comparisons, and resources for real estate professionals",
+    fr: "Outils IA, comparatifs CRM et ressources pour les professionnels de l'immobilier",
+    es: "Herramientas IA, comparativas de CRM y recursos para profesionales inmobiliarios",
+    pt: "Ferramentas IA, comparativos de CRM e recursos para profissionais imobiliarios",
+    de: "KI-Tools, CRM-Vergleiche und Ressourcen fuer Immobilienprofis",
+  },
+  tools: [],
+  books: [
+    {
+      title: {
+        en: "AI Express — Real Estate Agents: The Practical Guide to Transform Your Business with AI",
+        fr: "IA Express — Agents Immobiliers : Le Guide Pratique pour Transformer Votre Activite avec l'IA",
+        es: "IA Express — Agentes Inmobiliarios: La Guia Practica para Transformar Tu Negocio con IA",
+        pt: "IA Express — Corretores de Imoveis: O Guia Pratico para Transformar Seu Negocio com IA",
+        de: "KI Express — Immobilienmakler: Der Praktische Leitfaden zur Transformation Ihres Geschaefts mit KI",
+      },
+      asin: "B0GY1LMFQM",
+      asinPaperback: "B0HQD3BD82",
+      status: "active",
+      format: "Kindle + Paperback",
+    },
+  ],
+  leadMagnet: {
+    title: {
+      en: "Free: AI Toolkit for Real Estate Agents",
+      fr: "Gratuit : Boite a outils IA pour agents immobiliers",
+      es: "Gratis: Kit de herramientas IA para agentes inmobiliarios",
+      pt: "Gratis: Kit de ferramentas IA para corretores de imoveis",
+      de: "Kostenlos: KI-Toolkit fuer Immobilienmakler",
+    },
+    status: "coming-soon",
+  },
+  videos: [
+    {
+      title: {
+        en: "Follow Up Boss vs kvCORE — Best Real Estate CRM?",
+        fr: "Follow Up Boss vs kvCORE — Meilleur CRM immobilier ?",
+        es: "Follow Up Boss vs kvCORE — Mejor CRM inmobiliario?",
+        pt: "Follow Up Boss vs kvCORE — Melhor CRM imobiliario?",
+        de: "Follow Up Boss vs kvCORE — Bestes Immobilien-CRM?",
+      },
+      youtubeId: "",
+      status: "coming-soon",
+    },
+  ],
+  relatedArticles: [
+    "follow-up-boss-vs-kvcore",
+    "chime-vs-sierra-interactive",
+    "liondesk-vs-wise-agent",
+    "best-real-estate-crm",
+  ],
+};
+
+export default realEstate;
