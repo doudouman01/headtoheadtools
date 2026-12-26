@@ -27,9 +27,8 @@ const legal: ResourceSector = {
         pt: "IA Express — Advogados: O Guia Pratico para Transformar Seu Escritorio com IA",
         de: "KI Express — Anwaelte: Der Praktische Leitfaden zur Transformation Ihrer Kanzlei mit KI",
       },
-      amazonUrl: {
-        en: "https://www.amazon.com/dp/B0HSH3L9YM?tag=mypagematch20-20",
-      },
+      asin: "B0HSH3L9YM",
+      asinPaperback: "B0HS9FZJRQ",
       status: "active",
       coverImage: "/images/resources/legal-lawyers-cover.png",
       format: "Kindle + Paperback",

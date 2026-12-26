@@ -47,13 +47,21 @@ export function middleware(request: NextRequest) {
     // Already on a localized path — set cookie and continue
     const response = NextResponse.next();
     response.cookies.set("h2h-locale", pathLocale, { maxAge: 60 * 60 * 24 * 365, path: "/" });
+    // Inject visitor country from Vercel geo header
+    const country = request.headers.get("x-vercel-ip-country") || "US";
+    response.cookies.set("visitor-country", country, { httpOnly: false, sameSite: "lax", maxAge: 86400, path: "/" });
     return response;
   }
 
   // Root paths (EN or needs redirect)
   // Check if user has explicitly chosen EN (cookie set)
   const cookieLocale = request.cookies.get("h2h-locale")?.value;
-  if (cookieLocale === "en") return NextResponse.next();
+  if (cookieLocale === "en") {
+    const response = NextResponse.next();
+    const country = request.headers.get("x-vercel-ip-country") || "US";
+    response.cookies.set("visitor-country", country, { httpOnly: false, sameSite: "lax", maxAge: 86400, path: "/" });
+    return response;
+  }
 
   // Detect preferred locale
   const preferred = getPreferredLocale(request);
@@ -64,12 +72,16 @@ export function middleware(request: NextRequest) {
     url.pathname = `/${preferred}${pathname === "/" ? "" : pathname}`;
     const response = NextResponse.redirect(url);
     response.cookies.set("h2h-locale", preferred, { maxAge: 60 * 60 * 24 * 365, path: "/" });
+    const countryR = request.headers.get("x-vercel-ip-country") || "US";
+    response.cookies.set("visitor-country", countryR, { httpOnly: false, sameSite: "lax", maxAge: 86400, path: "/" });
     return response;
   }
 
   // EN — just set cookie and continue
   const response = NextResponse.next();
   response.cookies.set("h2h-locale", "en", { maxAge: 60 * 60 * 24 * 365, path: "/" });
+  const country = request.headers.get("x-vercel-ip-country") || "US";
+  response.cookies.set("visitor-country", country, { httpOnly: false, sameSite: "lax", maxAge: 86400, path: "/" });
   return response;
 }
 

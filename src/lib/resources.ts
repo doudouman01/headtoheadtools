@@ -9,7 +9,8 @@ export interface ResourceTool {
 
 export interface ResourceBook {
   title: Record<string, string>;
-  amazonUrl: Record<string, string>;
+  asin: string;
+  asinPaperback?: string;
   status: "active" | "coming-soon";
   coverImage?: string;
   format?: string;

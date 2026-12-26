@@ -85,23 +85,18 @@ export default function ResourcePage({ data, locale, dict }: Props) {
               <h2 className="text-2xl font-bold text-gray-900">{dict.our_guides}</h2>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {data.books.map((book, i) => {
-                // Book is only active for a locale if it has an amazonUrl for that locale
-                const localeUrl = book.amazonUrl[locale];
-                const effectiveStatus = (book.status === "active" && localeUrl) ? "active" : "coming-soon";
-                return (
+              {data.books.map((book, i) => (
                   <BookCard
                     key={i}
                     title={book.title[locale] ?? book.title.en}
-                    amazonUrl={localeUrl ?? book.amazonUrl.en ?? ""}
-                    status={effectiveStatus}
+                    asin={book.asin}
+                    status={book.status}
                     format={book.format}
                     coverImage={book.coverImage}
                     buyLabel={dict.buy_on_amazon}
                     comingSoonLabel={dict.coming_soon}
                   />
-                );
-              })}
+              ))}
             </div>
           </div>
         </section>

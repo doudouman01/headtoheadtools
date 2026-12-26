@@ -1,8 +1,11 @@
+"use client";
+
+import { buildAmazonUrl, getVisitorCountry } from "@/lib/amazonAffiliates";
 import ComingSoonBadge from "./ComingSoonBadge";
 
 interface Props {
   title: string;
-  amazonUrl: string;
+  asin: string;
   status: "active" | "coming-soon";
   format?: string;
   coverImage?: string;
@@ -10,8 +13,10 @@ interface Props {
   comingSoonLabel: string;
 }
 
-export default function BookCard({ title, amazonUrl, status, format, coverImage, buyLabel, comingSoonLabel }: Props) {
+export default function BookCard({ title, asin, status, format, coverImage, buyLabel, comingSoonLabel }: Props) {
   const isActive = status === "active";
+  const country = getVisitorCountry();
+  const amazonUrl = buildAmazonUrl(asin, country);
 
   return (
     <div className={`rounded-xl border p-6 transition-all ${isActive ? "bg-amber-50/50 border-amber-200 hover:shadow-lg" : "bg-gray-50 border-gray-100"}`}>
