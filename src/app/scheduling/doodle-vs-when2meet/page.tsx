@@ -125,7 +125,7 @@ export default function DoodleVsWhen2meetPage() {
         <p className="font-semibold text-gray-900 dark:text-white">Planning a hangout? When2meet. Scheduling a client call? Doodle. Most people use both depending on the situation.</p>
       </section>
 
-      <ArticleExtras sector="scheduling" slug="doodle-vs-when2meet" />
+      <ArticleExtras url="https://www.headtoheadtools.com/scheduling/doodle-vs-when2meet" title="Doodle vs When2meet" />
     </article>
   );
 }

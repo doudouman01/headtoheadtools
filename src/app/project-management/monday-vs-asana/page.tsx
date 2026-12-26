@@ -162,7 +162,7 @@ export default function MondayVsAsanaPage() {
         <p className="font-semibold text-gray-900 dark:text-white">Both offer free tiers — the best way to decide is to run a two-week trial with your actual team and your actual projects.</p>
       </section>
 
-      <ArticleExtras sector="project-management" slug="monday-vs-asana" />
+      <ArticleExtras url="https://www.headtoheadtools.com/project-management/monday-vs-asana" title="Monday.com vs Asana" />
     </article>
   );
 }

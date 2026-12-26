@@ -125,7 +125,7 @@ export default function PcloudVsMegaPage() {
         <p className="font-semibold text-gray-900 dark:text-white">Best long-term value? pCloud with a lifetime plan. Maximum privacy by default? MEGA.</p>
       </section>
 
-      <ArticleExtras sector="cloud-storage" slug="pcloud-vs-mega" />
+      <ArticleExtras url="https://www.headtoheadtools.com/cloud-storage/pcloud-vs-mega" title="pCloud vs MEGA" />
     </article>
   );
 }

@@ -125,7 +125,7 @@ export default function IftttVsZapierPage() {
         <p className="font-semibold text-gray-900 dark:text-white">Smart home and simple personal automation? IFTTT. Business process automation? Zapier. Many power users run both — IFTTT at home, Zapier at work.</p>
       </section>
 
-      <ArticleExtras sector="automation" slug="ifttt-vs-zapier" />
+      <ArticleExtras url="https://www.headtoheadtools.com/automation/ifttt-vs-zapier" title="IFTTT vs Zapier" />
     </article>
   );
 }

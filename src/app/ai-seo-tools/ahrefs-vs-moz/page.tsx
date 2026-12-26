@@ -125,7 +125,7 @@ export default function AhrefsVsMozPage() {
         <p className="font-semibold text-gray-900 dark:text-white">Professional SEO at scale? Ahrefs. Learning SEO or focused on local? Moz. Many agencies use both — Ahrefs for data, Moz for client-facing reports.</p>
       </section>
 
-      <ArticleExtras sector="ai-seo-tools" slug="ahrefs-vs-moz" />
+      <ArticleExtras url="https://www.headtoheadtools.com/ai-seo-tools/ahrefs-vs-moz" title="Ahrefs vs Moz" />
     </article>
   );
 }

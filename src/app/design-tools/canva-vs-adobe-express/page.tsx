@@ -137,7 +137,7 @@ export default function CanvaVsAdobeExpressPage() {
         <p className="font-semibold text-gray-900 dark:text-white">No Adobe subscription? Go Canva. Already in Creative Cloud? Adobe Express is free and excellent.</p>
       </section>
 
-      <ArticleExtras sector="design-tools" slug="canva-vs-adobe-express" />
+      <ArticleExtras url="https://www.headtoheadtools.com/design-tools/canva-vs-adobe-express" title="Canva vs Adobe Express" />
     </article>
   );
 }

@@ -126,7 +126,7 @@ export default function HubspotVsSalesforcePage() {
         <p className="font-semibold text-gray-900 dark:text-white">Growing team under 200? Start with HubSpot. Enterprise with complex processes and dedicated admin resources? Salesforce is the platform.</p>
       </section>
 
-      <ArticleExtras sector="crm" slug="hubspot-vs-salesforce" />
+      <ArticleExtras url="https://www.headtoheadtools.com/crm/hubspot-vs-salesforce" title="HubSpot vs Salesforce" />
     </article>
   );
 }

@@ -125,7 +125,7 @@ export default function NordvpnVsExpressvpnPage() {
         <p className="font-semibold text-gray-900 dark:text-white">Best value? NordVPN. Best speed and simplicity? ExpressVPN. Both are excellent — you will not regret either choice.</p>
       </section>
 
-      <ArticleExtras sector="cybersecurity" slug="nordvpn-vs-expressvpn" />
+      <ArticleExtras url="https://www.headtoheadtools.com/cybersecurity/nordvpn-vs-expressvpn" title="NordVPN vs ExpressVPN" />
     </article>
   );
 }

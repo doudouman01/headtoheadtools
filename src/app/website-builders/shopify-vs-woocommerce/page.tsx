@@ -125,7 +125,7 @@ export default function ShopifyVsWoocommercePage() {
         <p className="font-semibold text-gray-900 dark:text-white">Want to sell tomorrow? Shopify. Want to build exactly what you envision? WooCommerce.</p>
       </section>
 
-      <ArticleExtras sector="website-builders" slug="shopify-vs-woocommerce" />
+      <ArticleExtras url="https://www.headtoheadtools.com/website-builders/shopify-vs-woocommerce" title="Shopify vs WooCommerce" />
     </article>
   );
 }

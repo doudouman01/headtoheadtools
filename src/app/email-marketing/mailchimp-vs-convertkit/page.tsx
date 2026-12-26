@@ -132,7 +132,7 @@ export default function MailchimpVsConvertkitPage() {
         <p className="font-semibold text-gray-900 dark:text-white">Selling physical products? Mailchimp. Building an audience and selling digital products? ConvertKit.</p>
       </section>
 
-      <ArticleExtras sector="email-marketing" slug="mailchimp-vs-convertkit" />
+      <ArticleExtras url="https://www.headtoheadtools.com/email-marketing/mailchimp-vs-convertkit" title="Mailchimp vs ConvertKit" />
     </article>
   );
 }
