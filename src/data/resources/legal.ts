@@ -97,6 +97,7 @@ const legal: ResourceSector = {
         en: "https://www.amazon.com/dp/B0HSH3L9YM?tag=mypagematch20-20",
       },
       status: "active",
+      coverImage: "/images/resources/legal-lawyers-cover.png",
       format: "Kindle + Paperback",
     },
   ],

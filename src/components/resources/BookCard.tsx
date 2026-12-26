@@ -22,7 +22,7 @@ export default function BookCard({ title, amazonUrl, status, format, coverImage,
         ) : (
           <div className="text-center px-4">
             <div className={`text-xs font-bold tracking-widest uppercase mb-2 ${isActive ? "text-blue-400" : "text-gray-400"}`}>
-              {isActive ? "AI EXPRESS" : "COMING SOON"}
+              {isActive ? "AI EXPRESS" : comingSoonLabel.toUpperCase()}
             </div>
             <div className={`text-sm font-semibold leading-tight ${isActive ? "text-white" : "text-gray-500"}`}>
               {title.length > 60 ? title.substring(0, 57) + "..." : title}
