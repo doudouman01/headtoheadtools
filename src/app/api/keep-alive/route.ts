@@ -16,13 +16,11 @@ export async function GET() {
 
   try {
     const supabase = createClient(supabaseUrl, supabaseKey);
-    // Simple query to keep the Supabase project alive
     const { count, error } = await supabase
       .from('leads')
       .select('*', { count: 'exact', head: true });
 
     if (error) {
-      // Even if the table doesn't exist, the connection keeps Supabase alive
       return NextResponse.json({
         status: 'pinged',
         note: error.message,
