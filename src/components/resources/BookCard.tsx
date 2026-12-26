@@ -17,7 +17,7 @@ export default function BookCard({ title, amazonUrl, status, format, coverImage,
     <div className={`rounded-xl border p-6 transition-all ${isActive ? "bg-amber-50/50 border-amber-200 hover:shadow-lg" : "bg-gray-50 border-gray-100"}`}>
       {/* Book cover */}
       <div className={`w-full h-48 rounded-lg flex items-center justify-center mb-4 overflow-hidden ${isActive ? "bg-gradient-to-br from-slate-800 to-slate-900" : "bg-gray-200"}`}>
-        {coverImage ? (
+        {coverImage && isActive ? (
           <img src={coverImage} alt={title} className="h-full w-auto object-contain" />
         ) : (
           <div className="text-center px-4">
