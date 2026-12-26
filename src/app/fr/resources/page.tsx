@@ -1,0 +1,61 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { getAllResourceSectors } from "@/lib/resources";
+import { getLocalizedAlternates } from "@/lib/hreflang";
+import fr from "@/lib/dictionaries/fr";
+
+export const metadata: Metadata = {
+  title: "Ressources — Outils et Guides Essentiels par Secteur | HeadToHeadTools",
+  description:
+    "Decouvrez les meilleurs outils, guides IA et ressources gratuites organises par secteur d'activite.",
+  alternates: getLocalizedAlternates("/resources", "fr"),
+  openGraph: { locale: "fr_FR" },
+};
+
+export default function FrResourcesIndexPage() {
+  const sectors = getAllResourceSectors();
+  const t = fr.resources;
+
+  return (
+    <>
+      <section className="relative overflow-hidden bg-gradient-to-br from-blue-600 via-blue-700 to-indigo-800 py-16 sm:py-20 px-4">
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4wNSI+PHBhdGggZD0iTTM2IDM0djJoLTJ2LTJoMnptMC00aDJ2MmgtMnYtMnptLTQgOHYtMmgydjJoLTJ6bTIgMHYyaC0ydi0yaDJ6bTItMnYyaC0ydi0yaDJ6Ii8+PC9nPjwvZz48L3N2Zz4=')] opacity-30"></div>
+        <div className="max-w-4xl mx-auto text-center relative">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
+            {t.title}
+          </h1>
+          <p className="mt-4 text-lg sm:text-xl text-blue-100 max-w-2xl mx-auto leading-relaxed">
+            {t.subtitle}
+          </p>
+        </div>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+        <h2 className="text-2xl font-bold text-gray-900 mb-8">{t.browse_resources}</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {sectors.map((s) => (
+            <Link
+              key={s.sector}
+              href={`/fr/resources/${s.sector}`}
+              className="flex items-start gap-4 p-6 rounded-xl border border-gray-200 bg-white hover:shadow-lg hover:border-blue-200 transition-all group"
+            >
+              <span className="text-3xl">{s.icon}</span>
+              <div>
+                <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">
+                  {s.names.fr ?? s.names.en}
+                </h3>
+                <p className="text-sm text-gray-500 mt-1 leading-relaxed line-clamp-2">
+                  {s.taglines.fr ?? s.taglines.en}
+                </p>
+                <div className="mt-3 flex items-center gap-4 text-xs text-gray-400">
+                  <span>{s.tools.length} outils</span>
+                  <span>{s.books.length} guides</span>
+                </div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+    </>
+  );
+}

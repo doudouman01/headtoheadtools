@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { sectors } from "@/lib/sectors";
 import { sectorArticles } from "@/lib/articles";
+import { getAllResourceSectors } from "@/lib/resources";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.headtoheadtools.com";
@@ -36,5 +37,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     )
   );
 
-  return [...staticPages, ...sectorPages, ...articlePages];
+  // Resource pages (index + sector pages × 5 locales)
+  const resSectors = getAllResourceSectors();
+  const resourcePages: MetadataRoute.Sitemap = locales.flatMap((prefix) => [
+    { url: `${base}${prefix}/resources`, lastModified: now, changeFrequency: "weekly" as const, priority: prefix ? 0.7 : 0.8 },
+    ...resSectors.map((rs) => ({
+      url: `${base}${prefix}/resources/${rs.sector}`,
+      lastModified: now,
+      changeFrequency: "weekly" as const,
+      priority: prefix ? 0.6 : 0.7,
+    })),
+  ]);
+
+  return [...staticPages, ...sectorPages, ...articlePages, ...resourcePages];
 }

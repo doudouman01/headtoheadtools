@@ -9,11 +9,11 @@ import DarkModeToggle from "./DarkModeToggle";
 import LanguageSwitcher from "./LanguageSwitcher";
 
 const headerLabels = {
-  en: { industries: "Industries", about: "About", disclosure: "Disclosure" },
-  fr: { industries: "Secteurs", about: "À propos", disclosure: "Divulgation" },
-  es: { industries: "Industrias", about: "Acerca de", disclosure: "Divulgación" },
-  pt: { industries: "Setores", about: "Sobre", disclosure: "Divulgação" },
-  de: { industries: "Branchen", about: "Über uns", disclosure: "Offenlegung" },
+  en: { industries: "Industries", resources: "Resources", about: "About", disclosure: "Disclosure" },
+  fr: { industries: "Secteurs", resources: "Ressources", about: "À propos", disclosure: "Divulgation" },
+  es: { industries: "Industrias", resources: "Recursos", about: "Acerca de", disclosure: "Divulgación" },
+  pt: { industries: "Setores", resources: "Recursos", about: "Sobre", disclosure: "Divulgação" },
+  de: { industries: "Branchen", resources: "Ressourcen", about: "Über uns", disclosure: "Offenlegung" },
 } as const;
 
 type Locale = keyof typeof headerLabels;
@@ -96,6 +96,9 @@ export default function Header() {
                 </div>
               )}
             </div>
+            <Link href={`${prefix}/resources`} className="text-sm text-gray-600 hover:text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-50 transition-all">
+              {t.resources}
+            </Link>
             <Link href={`${prefix}/about`} className="text-sm text-gray-600 hover:text-blue-600 px-3 py-2 rounded-lg hover:bg-blue-50 transition-all">
               {t.about}
             </Link>
@@ -148,6 +151,7 @@ export default function Header() {
               </Link>
             ))}
             <div className="border-t border-gray-100 pt-2 mt-2 flex items-center gap-4">
+              <Link href={`${prefix}/resources`} onClick={() => setMenuOpen(false)} className="text-sm text-gray-500 hover:text-gray-700 px-3 py-2">{t.resources}</Link>
               <Link href={`${prefix}/about`} onClick={() => setMenuOpen(false)} className="text-sm text-gray-500 hover:text-gray-700 px-3 py-2">{t.about}</Link>
               <Link href={`${prefix}/disclosure`} onClick={() => setMenuOpen(false)} className="text-sm text-gray-500 hover:text-gray-700 px-3 py-2">{t.disclosure}</Link>
               <div className="ml-auto">
