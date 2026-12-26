@@ -31,6 +31,7 @@ const realEstate: ResourceSector = {
       asinPaperback: "B0HQD3BD82",
       status: "active",
       availableLocales: ["en"],
+      coverImage: "/images/resources/real-estate-agents-cover.png",
       format: "Kindle + Paperback",
     },
   ],
@@ -42,7 +43,16 @@ const realEstate: ResourceSector = {
       pt: "Gratis: Kit de ferramentas IA para corretores de imoveis",
       de: "Kostenlos: KI-Toolkit fuer Immobilienmakler",
     },
-    status: "coming-soon",
+    status: "active",
+    availableLocales: ["en"],
+    downloadUrl: "/downloads/10-AI-Tools-Every-Real-Estate-Agent-Should-Use-2027.pdf",
+    guideName: {
+      en: "10 AI Tools Every Real Estate Agent Should Use in 2027",
+      fr: "10 outils IA que chaque agent immobilier devrait utiliser en 2027",
+      es: "10 herramientas IA que todo agente inmobiliario deberia usar en 2027",
+      pt: "10 ferramentas IA que todo corretor de imoveis deveria usar em 2027",
+      de: "10 KI-Tools die jeder Immobilienmakler 2027 nutzen sollte",
+    },
   },
   videos: [
     {
@@ -61,7 +71,12 @@ const realEstate: ResourceSector = {
     "follow-up-boss-vs-kvcore",
     "chime-vs-sierra-interactive",
     "liondesk-vs-wise-agent",
+    "follow-up-boss-vs-wise-agent",
+    "buildium-vs-appfolio",
+    "carrot-vs-agentfire",
+    "placester-vs-real-geeks",
     "best-real-estate-crm",
+    "best-real-estate-software-2027",
   ],
 };
 

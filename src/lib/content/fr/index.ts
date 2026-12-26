@@ -9760,3 +9760,261 @@ registerArticleContent({
     { question: "CosmoLex est-il conforme aux normes des barreaux ?", answer: "Oui. CosmoLex est concu specifiquement pour la comptabilite juridique conforme aux reglementations des barreaux americains, incluant la gestion des comptes fiduciaires IOLTA et la separation des fonds clients." },
   ],
 });
+
+// ============================================================
+// Real Estate articles (Dec 2026) - 5 new articles
+// ============================================================
+
+registerArticleContent({
+  locale: "fr", sectorSlug: "real-estate", articleSlug: "follow-up-boss-vs-wise-agent",
+  title: "Follow Up Boss vs Wise Agent (2026) : CRM premium vs economique immobilier",
+  description: "Follow Up Boss vs Wise Agent : gestion des leads, automatisation, integrations et tarifs compares pour les agents immobiliers.",
+  h1: "Follow Up Boss vs Wise Agent (2026)", subtitle: "CRM premium pour equipes vs CRM abordable tout-en-un pour agents solo — gestion des leads, automatisation, integrations et tarifs compares.",
+  date: "2026-12-26", readTime: "10 min de lecture", sectorName: "Immobilier", shortTitle: "Follow Up Boss vs Wise Agent",
+  verdict: {
+    toolA: { icon: "🏆", toolName: "Follow Up Boss", reasons: ["Equipes de 5+ agents avec routage avance", "250+ integrations immobilieres", "Investissement PPC avec speed-to-lead", "Appels et SMS integres dans le CRM"] },
+    toolB: { icon: "💰", toolName: "Wise Agent", reasons: ["Agents solo ou petites equipes (2-5)", "Budget limite avec $49/mois pour 5 utilisateurs", "Gestion des transactions integree", "Support 24/7 apprecie"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🏆 Follow Up Boss", toolBHeader: "💰 Wise Agent",
+    rows: [
+      { feature: "Prix de depart", toolA: "69 $/utilisateur/mois", toolB: "49 $/mois (5 utilisateurs)", winner: "b" },
+      { feature: "Integrations", toolA: "250+", toolB: "30+", winner: "a" },
+      { feature: "Routage des leads", toolA: "Avance", toolB: "Basique", winner: "a" },
+      { feature: "Gestion des transactions", toolA: "Via integrations", toolB: "Integree", winner: "b" },
+      { feature: "Support", toolA: "7j/7", toolB: "24/7", winner: "b" },
+      { feature: "Appels integres", toolA: "Oui", toolB: "Non", winner: "a" },
+      { feature: "Drip campaigns", toolA: "Plans d'action", toolB: "Campagnes automatiques", winner: "tie" },
+      { feature: "Ideal pour", toolA: "Equipes 5+ agents", toolB: "Agents solo" },
+    ],
+  },
+  sections: [
+    { title: "Gestion des leads et automatisation", paragraphs: [
+      "Follow Up Boss excelle dans le routage intelligent des leads provenant de plus de 250 sources (Zillow, Realtor.com, Facebook Ads) avec distribution automatique selon des regles personnalisables. Le speed-to-lead est sa force principale.",
+      "Wise Agent offre une gestion des leads plus simple mais efficace avec tags, categories, rappels automatiques et campagnes de drip pour nourrir les prospects. Depuis l'arret de LionDesk en septembre 2025, Wise Agent est devenu la reference budget.",
+    ] },
+    { title: "Integrations et ecosysteme", paragraphs: [
+      "Follow Up Boss mene avec 250+ integrations natives immobilieres. Wise Agent offre environ 30 integrations, suffisant pour les agents solo mais limitant pour les grandes equipes.",
+    ] },
+    { title: "Tarifs et valeur", paragraphs: [
+      "Follow Up Boss demarre a 69 $/utilisateur/mois (58 $ en annuel). Wise Agent coute 49 $/mois pour 5 utilisateurs (32 $ en annuel). Pour un agent solo, Wise Agent est 3 a 4 fois moins cher.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏆", title: "Follow Up Boss convient mieux a :", items: ["Equipes de 5+ agents immobiliers", "Agents investissant dans le PPC", "Equipes avec routage avance des leads", "Profils avec 250+ integrations"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "💰", title: "Wise Agent convient mieux a :", items: ["Agents independants", "Petites equipes de 2-5 personnes", "Agents avec gestion des transactions", "Profils valorisant le support 24/7"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "Follow Up Boss est le CRM premium pour les equipes immobilieres. Wise Agent offre le meilleur rapport qualite-prix pour les agents independants.",
+    recommendation: "Equipe en croissance ? Follow Up Boss. Agent solo ? Wise Agent.",
+  },
+  faq: [
+    { question: "LionDesk existe-t-il encore ?", answer: "Non. LionDesk a ete arrete en septembre 2025 par Lone Wolf Technologies. Wise Agent est l'alternative budget la plus populaire." },
+    { question: "Follow Up Boss vaut-il le coup pour un agent solo ?", answer: "C'est cher pour un seul agent (69 $/mois). Wise Agent a 49 $/mois pour 5 utilisateurs offre un meilleur rapport qualite-prix." },
+    { question: "Wise Agent peut-il gerer une equipe de 10 ?", answer: "Il inclut 5 utilisateurs dans le plan de base. Pour les equipes de 10+ avec routage avance, Follow Up Boss est plus adapte." },
+    { question: "Peut-on importer ses contacts depuis LionDesk ?", answer: "Oui. Les deux permettent l'import via CSV depuis n'importe quelle plateforme precedente." },
+  ],
+});
+
+registerArticleContent({
+  locale: "fr", sectorSlug: "real-estate", articleSlug: "buildium-vs-appfolio",
+  title: "Buildium vs AppFolio (2026) : logiciel de gestion locative compare",
+  description: "Buildium vs AppFolio : tarifs, fonctionnalites, comptabilite et portails locataires compares pour la gestion immobiliere.",
+  h1: "Buildium vs AppFolio (2026)", subtitle: "Tarifs transparents pour petits portefeuilles vs puissance enterprise pour grands portefeuilles — gestion des locataires, comptabilite et maintenance compares.",
+  date: "2026-12-26", readTime: "9 min de lecture", sectorName: "Immobilier", shortTitle: "Buildium vs AppFolio",
+  verdict: {
+    toolA: { icon: "🏠", toolName: "Buildium", reasons: ["Portefeuilles de moins de 200 unites", "Tarifs transparents et publics", "Petites societes de gestion", "Debutants en gestion locative"] },
+    toolB: { icon: "🏢", toolName: "AppFolio", reasons: ["Portefeuilles de 200+ unites", "IA avancee pour le leasing", "Gestion multi-sites", "Operations a grande echelle"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🏠 Buildium", toolBHeader: "🏢 AppFolio",
+    rows: [
+      { feature: "Prix de depart", toolA: "62 $/mois", toolB: "Sur devis (~1,40 $/unite)", winner: "a" },
+      { feature: "Transparence des prix", toolA: "Publics", toolB: "Devis requis", winner: "a" },
+      { feature: "IA", toolA: "Basique", toolB: "Avancee (leasing IA)", winner: "b" },
+      { feature: "Comptabilite", toolA: "Complete", toolB: "Complete", winner: "tie" },
+      { feature: "Portail locataire", toolA: "Oui", toolB: "Oui (plus avance)", winner: "b" },
+      { feature: "Screening", toolA: "Integre", toolB: "Integre", winner: "tie" },
+      { feature: "Avis", toolA: "2200+", toolB: "1900+", winner: "a" },
+      { feature: "Ideal pour", toolA: "Petits/moyens portefeuilles", toolB: "Grands portefeuilles" },
+    ],
+  },
+  sections: [
+    { title: "Tarifs et modele", paragraphs: [
+      "Buildium propose trois plans avec tarifs publics : Essential (depuis 62 $/mois), Growth et Premium. AppFolio utilise un modele par unite avec trois plans (Core, Plus, Max) et un minimum mensuel d'environ 280 $/mois.",
+    ] },
+    { title: "Fonctionnalites de gestion", paragraphs: [
+      "Buildium couvre la gestion complete : locations, comptabilite, paiements en ligne, portails et maintenance. AppFolio ajoute le leasing par IA, les inspections digitales et la gestion des fournisseurs.",
+    ] },
+    { title: "Comptabilite et rapports", paragraphs: [
+      "Les deux offrent une comptabilite immobiliere complete. Buildium inclut la comptabilite fiduciaire. AppFolio a des rapports plus avances pour les grands portefeuilles.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏠", title: "Buildium convient mieux a :", items: ["Portefeuilles de moins de 200 unites", "Gestionnaires voulant des tarifs transparents", "Petites societes de gestion", "Debutants en gestion locative"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🏢", title: "AppFolio convient mieux a :", items: ["Portefeuilles de 200+ unites", "Entreprises voulant l'IA", "Gestionnaires multi-sites", "Operations a grande echelle"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "Buildium est le choix evident pour les petits et moyens portefeuilles. AppFolio convient aux grands portefeuilles avec des besoins avances.",
+    recommendation: "Moins de 200 unites ? Buildium. Plus de 200 ? AppFolio.",
+  },
+  faq: [
+    { question: "Buildium peut-il gerer des proprietes commerciales ?", answer: "Buildium est concu pour le residentiel. AppFolio est mieux pour les portefeuilles mixtes ou commerciaux." },
+    { question: "AppFolio a-t-il un minimum d'unites ?", answer: "Oui, minimum mensuel d'environ 280 $/mois." },
+    { question: "Lequel est plus facile a mettre en place ?", answer: "Buildium est plus rapide (1-2 semaines). AppFolio peut prendre 2-4 semaines." },
+    { question: "Peut-on migrer de Buildium vers AppFolio ?", answer: "Oui, AppFolio offre une assistance a la migration." },
+  ],
+});
+
+registerArticleContent({
+  locale: "fr", sectorSlug: "real-estate", articleSlug: "carrot-vs-agentfire",
+  title: "Carrot vs AgentFire (2026) : sites web pour investisseurs vs agents",
+  description: "Carrot vs AgentFire : SEO, IDX, generation de leads et tarifs compares pour les professionnels de l'immobilier.",
+  h1: "Carrot vs AgentFire (2026)", subtitle: "Machine a leads pour investisseurs vs plateforme de branding pour agents — SEO, IDX, generation de leads et tarifs compares.",
+  date: "2026-12-26", readTime: "9 min de lecture", sectorName: "Immobilier", shortTitle: "Carrot vs AgentFire",
+  verdict: {
+    toolA: { icon: "🥕", toolName: "Carrot", reasons: ["Investisseurs et wholesalers", "Agents cherchant des vendeurs motives", "ROI SEO et conversion", "CRM inclus dans le tarif"] },
+    toolB: { icon: "🔥", toolName: "AgentFire", reasons: ["Agents voulant un branding premium", "Equipes avec IDX avance", "SEO hyperlocal par quartier", "Marche du luxe"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🥕 Carrot", toolBHeader: "🔥 AgentFire",
+    rows: [
+      { feature: "Prix de depart", toolA: "99 $/mois", toolB: "149 $/mois + 500 $ setup", winner: "a" },
+      { feature: "Public cible", toolA: "Investisseurs, wholesalers", toolB: "Agents, equipes", winner: "tie" },
+      { feature: "SEO", toolA: "Optimisation conversion", toolB: "SEO hyperlocal", winner: "tie" },
+      { feature: "IDX", toolA: "Basique", toolB: "IDX Showcase integre", winner: "b" },
+      { feature: "CRM", toolA: "Inclus", toolB: "Via integration externe", winner: "a" },
+      { feature: "Design", toolA: "Templates conversion", toolB: "WordPress personnalisable", winner: "b" },
+      { feature: "Suivi de mots-cles", toolA: "Oui", toolB: "Non", winner: "a" },
+      { feature: "Note", toolA: "3.5/5", toolB: "5.0/5 (3000+ avis)", winner: "b" },
+    ],
+  },
+  sections: [
+    { title: "Public cible", paragraphs: [
+      "Carrot a ete cree pour les investisseurs immobiliers avec des sites concus pour convertir les vendeurs motives. AgentFire cree des sites WordPress pour agents avec un focus sur le branding premium et le SEO hyperlocal.",
+    ] },
+    { title: "SEO et generation de leads", paragraphs: [
+      "Carrot est obsede par la conversion avec tests A/B et suivi de mots-cles integre. AgentFire excelle en SEO hyperlocal avec des Area Guides detailles par quartier.",
+    ] },
+    { title: "Tarifs", paragraphs: [
+      "Carrot demarre a 99 $/mois avec CRM inclus. AgentFire demarre a 149 $/mois plus 500 $ de setup, avec des couts MLS IDX supplementaires.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🥕", title: "Carrot convient mieux a :", items: ["Investisseurs et wholesalers", "Agents cherchant des vendeurs motives", "Profils cherchant le ROI SEO", "Utilisateurs voulant le CRM inclus"], colorClass: "bg-orange-50 border-orange-200" },
+    toolB: { icon: "🔥", title: "AgentFire convient mieux a :", items: ["Agents voulant un branding premium", "Equipes avec IDX avance", "Agents avec SEO hyperlocal", "Professionnels du luxe"], colorClass: "bg-red-50 border-red-200" },
+  },
+  finalVerdict: {
+    text: "Carrot est la reference pour les investisseurs. AgentFire est le meilleur pour les agents qui veulent un branding premium.",
+    recommendation: "Investisseur ? Carrot. Agent cherchant un site premium ? AgentFire.",
+  },
+  faq: [
+    { question: "Carrot fonctionne-t-il pour les agents classiques ?", answer: "Carrot a des templates pour agents mais est oriente investisseurs. Les agents avec IDX sont mieux servis par AgentFire." },
+    { question: "AgentFire est-il base sur WordPress ?", answer: "Oui, avec un theme proprietaire et l'editeur Spark. Flexible mais necessite la maintenance WordPress." },
+    { question: "Lequel est meilleur pour le SEO ?", answer: "Les deux sont forts mais dans des domaines differents. Carrot pour la conversion. AgentFire pour le SEO hyperlocal." },
+    { question: "Peut-on utiliser les deux ?", answer: "Oui, certains professionnels utilisent Carrot pour l'investissement et AgentFire pour le courtage." },
+  ],
+});
+
+registerArticleContent({
+  locale: "fr", sectorSlug: "real-estate", articleSlug: "placester-vs-real-geeks",
+  title: "Placester vs Real Geeks (2026) : constructeur DIY vs plateforme de leads complete",
+  description: "Placester vs Real Geeks : sites IDX, CRM, PPC et tarifs compares pour les agents immobiliers.",
+  h1: "Placester vs Real Geeks (2026)", subtitle: "Constructeur web abordable avec IA vs plateforme tout-en-un de generation de leads — sites IDX, CRM, PPC et tarifs compares.",
+  date: "2026-12-26", readTime: "9 min de lecture", sectorName: "Immobilier", shortTitle: "Placester vs Real Geeks",
+  verdict: {
+    toolA: { icon: "🎨", toolName: "Placester", reasons: ["Agents solo avec budget limite", "Nouveaux agents", "Constructeur DIY avec IA", "Membres NAR avec reductions"] },
+    toolB: { icon: "🚀", toolName: "Real Geeks", reasons: ["Equipes investissant dans le PPC", "Solution complete de generation de leads", "Suivi comportemental des prospects", "Equipes de 2+ agents"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🎨 Placester", toolBHeader: "🚀 Real Geeks",
+    rows: [
+      { feature: "Prix de depart", toolA: "59 $/mois", toolB: "399 $/mois", winner: "a" },
+      { feature: "Editeur web", toolA: "IA + drag-and-drop", toolB: "Base sur templates", winner: "a" },
+      { feature: "IDX", toolA: "25 $/mois en plus", toolB: "Inclus", winner: "b" },
+      { feature: "CRM", toolA: "Basique", toolB: "Avance", winner: "b" },
+      { feature: "Gestion PPC", toolA: "Non", toolB: "Oui", winner: "b" },
+      { feature: "SMS automatiques", toolA: "Non", toolB: "Oui", winner: "b" },
+      { feature: "Utilisateurs inclus", toolA: "1", toolB: "2", winner: "b" },
+      { feature: "Ideal pour", toolA: "Agents solo", toolB: "Equipes, generation de leads" },
+    ],
+  },
+  sections: [
+    { title: "Constructeur de sites", paragraphs: [
+      "Placester offre un editeur sans code avec IA. Real Geeks fournit des sites IDX optimises pour la capture de leads avec moins de personnalisation mais plus de focus sur la conversion.",
+    ] },
+    { title: "CRM et suivi", paragraphs: [
+      "Placester couvre le basique. Real Geeks offre un CRM avance avec suivi comportemental, SMS automatiques et emails bases sur l'activite.",
+    ] },
+    { title: "Tarifs", paragraphs: [
+      "Placester coute 59 $/mois. L'IDX est 25 $/mois en plus (total 84 $/mois). Real Geeks coute 399 $/mois tout inclus.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🎨", title: "Placester convient mieux a :", items: ["Agents solo avec budget limite", "Nouveaux agents", "Agents preferant le DIY avec IA", "Membres NAR avec reductions"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🚀", title: "Real Geeks convient mieux a :", items: ["Equipes investissant dans le PPC", "Agents cherchant une solution complete", "Profils avec suivi comportemental", "Equipes de 2+ agents"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "Placester est la meilleure option pour les agents avec un budget limite. Real Geeks est ideal pour les equipes qui veulent la generation de leads complete.",
+    recommendation: "Budget limite ? Placester. Pret a investir dans les leads ? Real Geeks.",
+  },
+  faq: [
+    { question: "Placester inclut-il l'IDX ?", answer: "Pas dans le prix de base. L'IDX coute 25 $/mois en plus (total ~84 $/mois)." },
+    { question: "Real Geeks gere-t-il la publicite ?", answer: "Il fournit des outils PPC mais le budget publicitaire est en plus des 399 $/mois." },
+    { question: "Lequel est plus facile ?", answer: "Placester est plus intuitif avec l'IA. Real Geeks a une courbe d'apprentissage plus importante." },
+    { question: "Peut-on utiliser Real Geeks sans publicite ?", answer: "Oui, mais sans PPC, Placester offre un meilleur rapport qualite-prix." },
+  ],
+});
+
+registerArticleContent({
+  locale: "fr", sectorSlug: "real-estate", articleSlug: "best-real-estate-software-2027",
+  title: "10 Meilleurs Logiciels Immobiliers pour 2027 (Classes)",
+  description: "CRM, gestion locative, sites web, generation de leads et analyse d'investissement — les 10 meilleurs logiciels immobiliers compares.",
+  h1: "Top 10 Logiciels Immobiliers 2027", subtitle: "CRM, gestion locative, sites web, generation de leads et analyse d'investissement — les 10 meilleurs compares.",
+  date: "2026-12-26", readTime: "12 min de lecture", sectorName: "Immobilier", shortTitle: "Top 10 Logiciels Immobiliers 2027",
+  verdict: {
+    toolA: { icon: "🏆", toolName: "Par budget", reasons: ["Limite : Wise Agent + Placester", "Moyen : Follow Up Boss + Carrot", "Confortable : AgentFire + Real Geeks", "Enterprise : kvCORE + AppFolio"] },
+    toolB: { icon: "🎯", toolName: "Par fonction", reasons: ["Agent solo : Wise Agent + Placester", "Equipe : Follow Up Boss + Real Geeks", "Investisseur : Carrot + DealCheck", "Gestionnaire : Buildium ou AppFolio"] },
+  },
+  comparisonTable: {
+    toolAHeader: "Outil", toolBHeader: "Categorie",
+    rows: [
+      { feature: "Follow Up Boss", toolA: "69 $/utilisateur/mois", toolB: "CRM equipes" },
+      { feature: "Wise Agent", toolA: "49 $/mois (5 utilisateurs)", toolB: "CRM economique" },
+      { feature: "Buildium", toolA: "Depuis 62 $/mois", toolB: "Gestion locative" },
+      { feature: "AppFolio", toolA: "Sur devis", toolB: "Gestion enterprise" },
+      { feature: "Carrot", toolA: "99 $/mois", toolB: "Sites investisseurs" },
+      { feature: "AgentFire", toolA: "149 $/mois", toolB: "Sites premium" },
+      { feature: "Placester", toolA: "59 $/mois", toolB: "Sites economiques" },
+      { feature: "Real Geeks", toolA: "399 $/mois", toolB: "Generation de leads" },
+    ],
+  },
+  sections: [
+    { title: "Meilleurs CRM immobiliers", paragraphs: [
+      "Follow Up Boss (69 $/utilisateur/mois) est la reference pour les equipes avec 250+ integrations. Wise Agent (49 $/mois pour 5 utilisateurs) est l'option la plus abordable avec gestion des transactions et support 24/7.",
+    ] },
+    { title: "Meilleurs logiciels de gestion", paragraphs: [
+      "Buildium (depuis 62 $/mois) est ideal pour les petits portefeuilles avec des tarifs transparents. AppFolio (sur devis) vise les grands portefeuilles avec l'IA avancee.",
+    ] },
+    { title: "Meilleurs constructeurs de sites", paragraphs: [
+      "Carrot (99 $/mois) est la reference pour les investisseurs. AgentFire (149 $/mois + setup) cree des sites premium. Placester (59 $/mois) est l'alternative economique avec IA.",
+    ] },
+    { title: "Meilleures plateformes de leads", paragraphs: [
+      "Real Geeks (399 $/mois) offre une plateforme complete avec IDX, CRM et PPC. DealCheck est la reference pour l'analyse d'investissement avec un plan gratuit et Pro a 14,99 $/mois.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏆", title: "Par budget :", items: ["Limite : Wise Agent + Placester", "Moyen : Follow Up Boss + Carrot", "Confortable : AgentFire + Real Geeks", "Enterprise : kvCORE + AppFolio"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🎯", title: "Par fonction :", items: ["Agent solo : Wise Agent + Placester", "Equipe : Follow Up Boss + Real Geeks", "Investisseur : Carrot + DealCheck", "Gestionnaire : Buildium ou AppFolio"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "Il n'existe pas de solution unique. Le meilleur logiciel depend de votre role, taille d'equipe et budget.",
+    recommendation: "Identifiez votre besoin principal et comparez les options dans cette categorie.",
+  },
+  faq: [
+    { question: "Quel est le meilleur CRM immobilier gratuit ?", answer: "Il n'existe pas de CRM immobilier gratuit serieux. Wise Agent a 49 $/mois pour 5 utilisateurs est le plus abordable." },
+    { question: "LionDesk est-il encore une option ?", answer: "Non. Arrete en septembre 2025. Alternatives : Wise Agent (economique) et Follow Up Boss (premium)." },
+    { question: "Faut-il un CRM et un site separes ?", answer: "Ca depend. Real Geeks combine les deux. Mais beaucoup d'agents preferent un CRM dedie avec un site independant." },
+    { question: "DealCheck vaut-il le coup ?", answer: "Le plan gratuit permet d'analyser des deals. Le Pro a 14,99 $/mois est excellent pour les investisseurs actifs." },
+  ],
+});

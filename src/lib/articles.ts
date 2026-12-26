@@ -368,6 +368,151 @@ export const sectorArticles: SectorArticles = {
         },
       },
     },
+    {
+      slug: "follow-up-boss-vs-wise-agent",
+      title: "Follow Up Boss vs Wise Agent (2026): Premium vs Budget Real Estate CRM",
+      excerpt:
+        "Follow Up Boss vs Wise Agent compared: pricing, lead management, automation, and integrations for real estate professionals.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Follow Up Boss vs Wise Agent (2026) : CRM Premium vs Economique",
+          excerpt:
+            "Follow Up Boss vs Wise Agent compares : tarifs, gestion des leads, automatisation et integrations pour les professionnels de l'immobilier.",
+        },
+        es: {
+          title: "Follow Up Boss vs Wise Agent (2026): CRM Premium vs Economico",
+          excerpt:
+            "Follow Up Boss vs Wise Agent comparados: precios, gestion de leads, automatizacion e integraciones para profesionales inmobiliarios.",
+        },
+        pt: {
+          title: "Follow Up Boss vs Wise Agent (2026): CRM Premium vs Economico",
+          excerpt:
+            "Follow Up Boss vs Wise Agent comparados: precos, gestao de leads, automacao e integracoes para profissionais imobiliarios.",
+        },
+        de: {
+          title: "Follow Up Boss vs Wise Agent (2026): Premium vs Guenstiges Immobilien-CRM",
+          excerpt:
+            "Follow Up Boss vs Wise Agent verglichen: Preise, Lead-Management, Automatisierung und Integrationen fuer Immobilienprofis.",
+        },
+      },
+    },
+    {
+      slug: "buildium-vs-appfolio",
+      title: "Buildium vs AppFolio (2026): Property Management Software Compared",
+      excerpt:
+        "Buildium vs AppFolio compared: pricing, tenant management, accounting, and which fits your property portfolio size.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Buildium vs AppFolio (2026) : Logiciels de Gestion Immobiliere Compares",
+          excerpt:
+            "Buildium vs AppFolio compares : tarifs, gestion des locataires, comptabilite et lequel convient a votre portefeuille immobilier.",
+        },
+        es: {
+          title: "Buildium vs AppFolio (2026): Software de Gestion de Propiedades Comparado",
+          excerpt:
+            "Buildium vs AppFolio comparados: precios, gestion de inquilinos, contabilidad y cual se adapta a tu cartera inmobiliaria.",
+        },
+        pt: {
+          title: "Buildium vs AppFolio (2026): Software de Gestao Imobiliaria Comparado",
+          excerpt:
+            "Buildium vs AppFolio comparados: precos, gestao de inquilinos, contabilidade e qual se adapta ao seu portfolio imobiliario.",
+        },
+        de: {
+          title: "Buildium vs AppFolio (2026): Hausverwaltungssoftware im Vergleich",
+          excerpt:
+            "Buildium vs AppFolio verglichen: Preise, Mieterverwaltung, Buchhaltung und welches zu Ihrem Portfolio passt.",
+        },
+      },
+    },
+    {
+      slug: "carrot-vs-agentfire",
+      title: "Carrot vs AgentFire (2026): Best Real Estate Website Builder",
+      excerpt:
+        "Carrot vs AgentFire compared: pricing, SEO, lead generation, and IDX for real estate investors and agents.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Carrot vs AgentFire (2026) : Meilleur Createur de Sites Immobiliers",
+          excerpt:
+            "Carrot vs AgentFire compares : tarifs, SEO, generation de leads et IDX pour investisseurs et agents immobiliers.",
+        },
+        es: {
+          title: "Carrot vs AgentFire (2026): Mejor Creador de Sitios Web Inmobiliarios",
+          excerpt:
+            "Carrot vs AgentFire comparados: precios, SEO, generacion de leads e IDX para inversores y agentes inmobiliarios.",
+        },
+        pt: {
+          title: "Carrot vs AgentFire (2026): Melhor Criador de Sites Imobiliarios",
+          excerpt:
+            "Carrot vs AgentFire comparados: precos, SEO, geracao de leads e IDX para investidores e corretores de imoveis.",
+        },
+        de: {
+          title: "Carrot vs AgentFire (2026): Bester Immobilien-Website-Builder",
+          excerpt:
+            "Carrot vs AgentFire verglichen: Preise, SEO, Lead-Generierung und IDX fuer Immobilieninvestoren und Makler.",
+        },
+      },
+    },
+    {
+      slug: "placester-vs-real-geeks",
+      title: "Placester vs Real Geeks (2026): DIY vs Full-Stack Real Estate Platform",
+      excerpt:
+        "Placester vs Real Geeks compared: pricing, website builder, CRM, PPC, and lead generation for real estate agents.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Placester vs Real Geeks (2026) : DIY vs Plateforme Immobiliere Complete",
+          excerpt:
+            "Placester vs Real Geeks compares : tarifs, createur de site, CRM, PPC et generation de leads pour agents immobiliers.",
+        },
+        es: {
+          title: "Placester vs Real Geeks (2026): DIY vs Plataforma Inmobiliaria Completa",
+          excerpt:
+            "Placester vs Real Geeks comparados: precios, creador de sitios, CRM, PPC y generacion de leads para agentes inmobiliarios.",
+        },
+        pt: {
+          title: "Placester vs Real Geeks (2026): DIY vs Plataforma Imobiliaria Completa",
+          excerpt:
+            "Placester vs Real Geeks comparados: precos, criador de sites, CRM, PPC e geracao de leads para corretores de imoveis.",
+        },
+        de: {
+          title: "Placester vs Real Geeks (2026): DIY vs Komplette Immobilienplattform",
+          excerpt:
+            "Placester vs Real Geeks verglichen: Preise, Website-Builder, CRM, PPC und Lead-Generierung fuer Immobilienmakler.",
+        },
+      },
+    },
+    {
+      slug: "best-real-estate-software-2027",
+      title: "10 Best Real Estate Software Tools for 2027 (Ranked)",
+      excerpt:
+        "Compare the top real estate software for agents, teams, and investors. CRM, property management, websites, and deal analysis ranked.",
+      type: "best-of",
+      translations: {
+        fr: {
+          title: "Meilleur Logiciel Immobilier (2027) : Top 10 Classes",
+          excerpt:
+            "Comparez les meilleurs logiciels immobiliers pour agents, equipes et investisseurs. CRM, gestion, sites web et analyse classes.",
+        },
+        es: {
+          title: "Mejor Software Inmobiliario (2027): Top 10 Clasificados",
+          excerpt:
+            "Compara los mejores softwares inmobiliarios para agentes, equipos e inversores. CRM, gestion, webs y analisis clasificados.",
+        },
+        pt: {
+          title: "Melhor Software Imobiliario (2027): Top 10 Classificados",
+          excerpt:
+            "Compare os melhores softwares imobiliarios para corretores, equipes e investidores. CRM, gestao, sites e analise classificados.",
+        },
+        de: {
+          title: "Beste Immobiliensoftware (2027): Top 10 im Vergleich",
+          excerpt:
+            "Vergleichen Sie die beste Immobiliensoftware fuer Makler, Teams und Investoren. CRM, Verwaltung, Websites und Analyse.",
+        },
+      },
+    },
   ],
 
   freelancers: [

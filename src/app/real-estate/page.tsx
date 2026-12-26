@@ -34,10 +34,45 @@ const articles = [
     type: "comparison" as const,
   },
   {
+    slug: "follow-up-boss-vs-wise-agent",
+    title: "Follow Up Boss vs Wise Agent (2026): Premium vs Budget Real Estate CRM",
+    excerpt:
+      "Follow Up Boss vs Wise Agent compared: pricing, lead management, automation, and integrations for real estate professionals.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "buildium-vs-appfolio",
+    title: "Buildium vs AppFolio (2026): Property Management Software Compared",
+    excerpt:
+      "Buildium vs AppFolio compared: pricing, tenant management, accounting, and which fits your property portfolio size.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "carrot-vs-agentfire",
+    title: "Carrot vs AgentFire (2026): Best Real Estate Website Builder",
+    excerpt:
+      "Carrot vs AgentFire compared: pricing, SEO, lead generation, and IDX for real estate investors and agents.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "placester-vs-real-geeks",
+    title: "Placester vs Real Geeks (2026): DIY vs Full-Stack Real Estate Platform",
+    excerpt:
+      "Placester vs Real Geeks compared: pricing, website builder, CRM, PPC, and lead generation for real estate agents.",
+    type: "comparison" as const,
+  },
+  {
     slug: "best-real-estate-crm",
     title: "7 Best Real Estate CRM Software in 2026 (Ranked)",
     excerpt:
       "Compare the best real estate CRMs for agents and teams. Follow Up Boss, kvCORE, LionDesk, and more ranked on leads, automation, and pricing.",
+    type: "best-of" as const,
+  },
+  {
+    slug: "best-real-estate-software-2027",
+    title: "10 Best Real Estate Software Tools for 2027 (Ranked)",
+    excerpt:
+      "Compare the top real estate software for agents, teams, and investors. CRM, property management, websites, and deal analysis ranked.",
     type: "best-of" as const,
   },
 ];

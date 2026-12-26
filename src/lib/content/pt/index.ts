@@ -3285,3 +3285,211 @@ registerArticleContent({
     { question: "CosmoLex cumpre as normas das ordens?", answer: "Sim. CosmoLex e projetado especificamente para contabilidade juridica conforme as regulamentacoes das ordens de advogados americanas, incluindo gestao de contas fiduciarias IOLTA." },
   ],
 });
+
+// ============================================================
+// Real Estate articles (Dec 2026) - 5 new articles
+// ============================================================
+
+registerArticleContent({
+  locale: "pt", sectorSlug: "real-estate", articleSlug: "follow-up-boss-vs-wise-agent",
+  title: "Follow Up Boss vs Wise Agent (2026): CRM Premium vs Economico para Imobiliarias",
+  description: "Follow Up Boss vs Wise Agent: gestao de leads, automacao, integracoes e precos comparados para corretores de imoveis.",
+  h1: "Follow Up Boss vs Wise Agent (2026)", subtitle: "CRM premium para equipes vs CRM acessivel tudo-em-um para corretores independentes — gestao de leads, automacao, integracoes e precos comparados.",
+  date: "26 de dezembro de 2026", readTime: "10 min de leitura", sectorName: "Imobiliario", shortTitle: "Follow Up Boss vs Wise Agent",
+  verdict: {
+    toolA: { icon: "🏆", toolName: "Follow Up Boss", reasons: ["Equipes de 5+ corretores com roteamento avancado", "250+ integracoes imobiliarias", "Investimento PPC com speed-to-lead", "Chamadas e SMS integrados no CRM"] },
+    toolB: { icon: "💰", toolName: "Wise Agent", reasons: ["Corretores independentes ou equipes pequenas (2-5)", "Orcamento limitado com $49/mes para 5 usuarios", "Gestao de transacoes integrada", "Suporte 24/7"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🏆 Follow Up Boss", toolBHeader: "💰 Wise Agent",
+    rows: [
+      { feature: "Preco inicial", toolA: "$69/usuario/mes", toolB: "$49/mes (5 usuarios)", winner: "b" },
+      { feature: "Integracoes", toolA: "250+", toolB: "30+", winner: "a" },
+      { feature: "Roteamento de leads", toolA: "Avancado", toolB: "Basico", winner: "a" },
+      { feature: "Gestao de transacoes", toolA: "Via integracoes", toolB: "Integrada", winner: "b" },
+      { feature: "Suporte", toolA: "7 dias/semana", toolB: "24/7", winner: "b" },
+      { feature: "Chamadas integradas", toolA: "Sim", toolB: "Nao", winner: "a" },
+      { feature: "Drip campaigns", toolA: "Planos de acao", toolB: "Campanhas automaticas", winner: "tie" },
+      { feature: "Ideal para", toolA: "Equipes 5+ corretores", toolB: "Corretores independentes" },
+    ],
+  },
+  sections: [
+    { title: "Gestao de leads e automacao", paragraphs: [
+      "Follow Up Boss se destaca no roteamento inteligente de leads de mais de 250 fontes (Zillow, Realtor.com, Facebook Ads) com distribuicao automatica por regras personalizaveis.",
+      "Wise Agent oferece gestao de leads mais simples mas eficaz com tags, categorias, lembretes automaticos e campanhas de gotejamento. Desde o encerramento do LionDesk em setembro 2025, Wise Agent se tornou a referencia economica.",
+    ] },
+    { title: "Integracoes e ecossistema", paragraphs: [
+      "Follow Up Boss lidera com 250+ integracoes nativas imobiliarias. Wise Agent oferece cerca de 30 integracoes, suficiente para corretores independentes mas limitante para grandes equipes.",
+    ] },
+    { title: "Precos e valor", paragraphs: [
+      "Follow Up Boss comeca em $69/usuario/mes ($58 anual). Wise Agent custa $49/mes para 5 usuarios ($32 anual). Para um corretor solo, Wise Agent e 3 a 4 vezes mais barato.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏆", title: "Follow Up Boss e melhor para:", items: ["Equipes de 5+ corretores", "Corretores investindo em PPC", "Equipes com roteamento avancado", "Profissionais com 250+ integracoes"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "💰", title: "Wise Agent e melhor para:", items: ["Corretores independentes", "Pequenas equipes de 2-5 pessoas", "Corretores com gestao de transacoes", "Profissionais que valorizam suporte 24/7"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "Follow Up Boss e o CRM premium para equipes imobiliarias. Wise Agent oferece o melhor custo-beneficio para corretores independentes.",
+    recommendation: "Equipe em crescimento? Follow Up Boss. Corretor independente? Wise Agent.",
+  },
+  faq: [
+    { question: "LionDesk ainda existe?", answer: "Nao. LionDesk foi encerrado em setembro 2025 pela Lone Wolf Technologies. Wise Agent e a alternativa economica mais popular." },
+    { question: "Follow Up Boss vale a pena para um corretor solo?", answer: "E caro para um unico corretor ($69/mes). Wise Agent a $49/mes para 5 usuarios oferece melhor custo-beneficio." },
+    { question: "Wise Agent pode gerenciar uma equipe de 10?", answer: "Inclui 5 usuarios no plano base. Para equipes de 10+ com roteamento avancado, Follow Up Boss e mais adequado." },
+    { question: "Posso importar contatos do LionDesk?", answer: "Sim. Ambos permitem importacao via CSV de qualquer plataforma anterior." },
+  ],
+});
+
+registerArticleContent({
+  locale: "pt", sectorSlug: "real-estate", articleSlug: "buildium-vs-appfolio",
+  title: "Buildium vs AppFolio (2026): Software de Gestao Imobiliaria Comparado",
+  description: "Buildium vs AppFolio: precos, funcoes, contabilidade e portais de inquilinos comparados para gestao imobiliaria.",
+  h1: "Buildium vs AppFolio (2026)", subtitle: "Precos transparentes para portfolios pequenos vs potencia empresarial para grandes portfolios.",
+  date: "26 de dezembro de 2026", readTime: "9 min de leitura", sectorName: "Imobiliario", shortTitle: "Buildium vs AppFolio",
+  verdict: {
+    toolA: { icon: "🏠", toolName: "Buildium", reasons: ["Portfolios de menos de 200 unidades", "Precos transparentes e publicos", "Pequenas empresas de gestao", "Iniciantes em gestao imobiliaria"] },
+    toolB: { icon: "🏢", toolName: "AppFolio", reasons: ["Portfolios de 200+ unidades", "IA avancada para leasing", "Gestao multi-sede", "Operacoes em grande escala"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🏠 Buildium", toolBHeader: "🏢 AppFolio",
+    rows: [
+      { feature: "Preco inicial", toolA: "$62/mes", toolB: "Sob consulta (~$1.40/unidade)", winner: "a" },
+      { feature: "Transparencia de precos", toolA: "Publicos", toolB: "Consulta necessaria", winner: "a" },
+      { feature: "IA", toolA: "Basica", toolB: "Avancada (leasing IA)", winner: "b" },
+      { feature: "Contabilidade", toolA: "Completa", toolB: "Completa", winner: "tie" },
+      { feature: "Portal inquilino", toolA: "Sim", toolB: "Sim (mais avancado)", winner: "b" },
+      { feature: "Screening", toolA: "Integrado", toolB: "Integrado", winner: "tie" },
+      { feature: "Avaliacoes", toolA: "2200+", toolB: "1900+", winner: "a" },
+      { feature: "Ideal para", toolA: "Portfolios pequenos/medios", toolB: "Grandes portfolios" },
+    ],
+  },
+  sections: [
+    { title: "Precos e modelo", paragraphs: [
+      "Buildium oferece tres planos com precos publicos: Essential (desde $62/mes), Growth e Premium. AppFolio usa modelo por unidade com tres planos (Core, Plus, Max) e minimo mensal de aproximadamente $280/mes.",
+    ] },
+    { title: "Funcionalidades de gestao", paragraphs: [
+      "Buildium cobre gestao completa: alugueis, contabilidade, pagamentos online, portais e manutencao. AppFolio adiciona leasing com IA, inspecoes digitais e gestao de fornecedores.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏠", title: "Buildium e melhor para:", items: ["Portfolios de menos de 200 unidades", "Gestores que querem precos transparentes", "Pequenas empresas de gestao", "Iniciantes em gestao imobiliaria"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🏢", title: "AppFolio e melhor para:", items: ["Portfolios de 200+ unidades", "Empresas que querem IA", "Gestores multi-sede", "Operacoes em grande escala"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: { text: "Buildium e a escolha obvia para portfolios pequenos e medios. AppFolio convem a grandes portfolios.", recommendation: "Menos de 200 unidades? Buildium. Mais de 200? AppFolio." },
+  faq: [
+    { question: "Buildium pode gerenciar propriedades comerciais?", answer: "Buildium e projetado para residenciais. AppFolio e melhor para portfolios mistos ou comerciais." },
+    { question: "AppFolio tem minimo de unidades?", answer: "Sim, minimo mensal de aproximadamente $280/mes." },
+  ],
+});
+
+registerArticleContent({
+  locale: "pt", sectorSlug: "real-estate", articleSlug: "carrot-vs-agentfire",
+  title: "Carrot vs AgentFire (2026): Sites Web para Investidores vs Corretores",
+  description: "Carrot vs AgentFire: SEO, IDX, geracao de leads e precos comparados para profissionais imobiliarios.",
+  h1: "Carrot vs AgentFire (2026)", subtitle: "Maquina de leads para investidores vs plataforma de branding para corretores.",
+  date: "26 de dezembro de 2026", readTime: "9 min de leitura", sectorName: "Imobiliario", shortTitle: "Carrot vs AgentFire",
+  verdict: {
+    toolA: { icon: "🥕", toolName: "Carrot", reasons: ["Investidores e wholesalers", "Corretores buscando vendedores motivados", "ROI SEO e conversao", "CRM incluido no preco"] },
+    toolB: { icon: "🔥", toolName: "AgentFire", reasons: ["Corretores que querem branding premium", "Equipes com IDX avancado", "SEO hiperlocal por bairro", "Mercado de luxo"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🥕 Carrot", toolBHeader: "🔥 AgentFire",
+    rows: [
+      { feature: "Preco inicial", toolA: "$99/mes", toolB: "$149/mes + $500 setup", winner: "a" },
+      { feature: "Publico-alvo", toolA: "Investidores, wholesalers", toolB: "Corretores, equipes", winner: "tie" },
+      { feature: "SEO", toolA: "Otimizacao conversao", toolB: "SEO hiperlocal", winner: "tie" },
+      { feature: "IDX", toolA: "Basico", toolB: "IDX Showcase integrado", winner: "b" },
+      { feature: "CRM", toolA: "Incluido", toolB: "Via integracao externa", winner: "a" },
+      { feature: "Design", toolA: "Templates conversao", toolB: "WordPress personalizavel", winner: "b" },
+    ],
+  },
+  sections: [
+    { title: "Publico-alvo", paragraphs: ["Carrot foi criado para investidores imobiliarios. AgentFire cria sites WordPress para corretores com foco em branding premium e SEO hiperlocal."] },
+    { title: "SEO e geracao de leads", paragraphs: ["Carrot e obcecado por conversao com testes A/B. AgentFire se destaca em SEO hiperlocal com Area Guides detalhados por bairro."] },
+  ],
+  who: {
+    toolA: { icon: "🥕", title: "Carrot e melhor para:", items: ["Investidores e wholesalers", "Corretores buscando vendedores motivados", "Profissionais buscando ROI de SEO"], colorClass: "bg-orange-50 border-orange-200" },
+    toolB: { icon: "🔥", title: "AgentFire e melhor para:", items: ["Corretores que querem branding premium", "Equipes com IDX avancado", "Corretores focados em SEO hiperlocal"], colorClass: "bg-red-50 border-red-200" },
+  },
+  finalVerdict: { text: "Carrot e referencia para investidores. AgentFire e o melhor para corretores que querem branding premium.", recommendation: "Investidor? Carrot. Corretor buscando site premium? AgentFire." },
+  faq: [
+    { question: "Carrot funciona para corretores classicos?", answer: "Carrot tem templates para corretores mas e orientado a investidores. Corretores com IDX ficam melhor com AgentFire." },
+    { question: "AgentFire e baseado em WordPress?", answer: "Sim, com tema proprietario e editor Spark. Flexivel mas requer manutencao WordPress." },
+  ],
+});
+
+registerArticleContent({
+  locale: "pt", sectorSlug: "real-estate", articleSlug: "placester-vs-real-geeks",
+  title: "Placester vs Real Geeks (2026): Construtor DIY vs Plataforma Completa de Leads",
+  description: "Placester vs Real Geeks: sites IDX, CRM, PPC e precos comparados para corretores de imoveis.",
+  h1: "Placester vs Real Geeks (2026)", subtitle: "Construtor web acessivel com IA vs plataforma tudo-em-um de geracao de leads.",
+  date: "26 de dezembro de 2026", readTime: "9 min de leitura", sectorName: "Imobiliario", shortTitle: "Placester vs Real Geeks",
+  verdict: {
+    toolA: { icon: "🎨", toolName: "Placester", reasons: ["Corretores solo com orcamento limitado", "Novos corretores", "Construtor DIY com IA", "Membros NAR com descontos"] },
+    toolB: { icon: "🚀", toolName: "Real Geeks", reasons: ["Equipes investindo em PPC", "Solucao completa de geracao de leads", "Rastreamento comportamental", "Equipes de 2+ corretores"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🎨 Placester", toolBHeader: "🚀 Real Geeks",
+    rows: [
+      { feature: "Preco inicial", toolA: "$59/mes", toolB: "$399/mes", winner: "a" },
+      { feature: "Editor web", toolA: "IA + drag-and-drop", toolB: "Baseado em templates", winner: "a" },
+      { feature: "IDX", toolA: "$25/mes extra", toolB: "Incluido", winner: "b" },
+      { feature: "CRM", toolA: "Basico", toolB: "Avancado", winner: "b" },
+      { feature: "Gestao PPC", toolA: "Nao", toolB: "Sim", winner: "b" },
+      { feature: "SMS automaticos", toolA: "Nao", toolB: "Sim", winner: "b" },
+    ],
+  },
+  sections: [
+    { title: "Construtor de sites", paragraphs: ["Placester oferece editor sem codigo com IA. Real Geeks fornece sites IDX otimizados para captura de leads com mais foco em conversao."] },
+    { title: "CRM e acompanhamento", paragraphs: ["Placester cobre o basico. Real Geeks oferece CRM avancado com rastreamento comportamental, SMS automaticos e emails baseados em atividade."] },
+  ],
+  who: {
+    toolA: { icon: "🎨", title: "Placester e melhor para:", items: ["Corretores solo com orcamento limitado", "Novos corretores", "Corretores que preferem DIY com IA"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🚀", title: "Real Geeks e melhor para:", items: ["Equipes investindo em PPC", "Corretores buscando solucao completa", "Equipes de 2+ corretores"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: { text: "Placester e a melhor opcao para corretores com orcamento limitado. Real Geeks e ideal para equipes que querem geracao de leads completa.", recommendation: "Orcamento limitado? Placester. Pronto para investir em leads? Real Geeks." },
+  faq: [
+    { question: "Placester inclui IDX?", answer: "Nao no preco base. IDX custa $25/mes extra (total ~$84/mes)." },
+    { question: "Real Geeks gerencia publicidade?", answer: "Fornece ferramentas PPC mas o orcamento publicitario e adicional ao $399/mes." },
+  ],
+});
+
+registerArticleContent({
+  locale: "pt", sectorSlug: "real-estate", articleSlug: "best-real-estate-software-2027",
+  title: "10 Melhores Softwares Imobiliarios para 2027 (Classificados)",
+  description: "CRM, gestao de propriedades, sites web, geracao de leads e analise de investimentos — os 10 melhores softwares imobiliarios comparados.",
+  h1: "Top 10 Software Imobiliario 2027", subtitle: "CRM, gestao de propriedades, sites web, geracao de leads e analise de investimentos — os 10 melhores comparados.",
+  date: "26 de dezembro de 2026", readTime: "12 min de leitura", sectorName: "Imobiliario", shortTitle: "Top 10 Software Imobiliario 2027",
+  verdict: {
+    toolA: { icon: "🏆", toolName: "Por orcamento", reasons: ["Limitado: Wise Agent + Placester", "Medio: Follow Up Boss + Carrot", "Confortavel: AgentFire + Real Geeks", "Enterprise: kvCORE + AppFolio"] },
+    toolB: { icon: "🎯", toolName: "Por funcao", reasons: ["Corretor solo: Wise Agent + Placester", "Equipe: Follow Up Boss + Real Geeks", "Investidor: Carrot + DealCheck", "Gestor: Buildium ou AppFolio"] },
+  },
+  comparisonTable: {
+    toolAHeader: "Ferramenta", toolBHeader: "Categoria",
+    rows: [
+      { feature: "Follow Up Boss", toolA: "$69/usuario/mes", toolB: "CRM equipes" },
+      { feature: "Wise Agent", toolA: "$49/mes (5 usuarios)", toolB: "CRM economico" },
+      { feature: "Buildium", toolA: "Desde $62/mes", toolB: "Gestao propriedades" },
+      { feature: "AppFolio", toolA: "Sob consulta", toolB: "Gestao enterprise" },
+      { feature: "Carrot", toolA: "$99/mes", toolB: "Sites investidores" },
+      { feature: "AgentFire", toolA: "$149/mes", toolB: "Sites premium" },
+      { feature: "Placester", toolA: "$59/mes", toolB: "Sites economicos" },
+      { feature: "Real Geeks", toolA: "$399/mes", toolB: "Geracao de leads" },
+    ],
+  },
+  sections: [
+    { title: "Melhores CRMs imobiliarios", paragraphs: ["Follow Up Boss ($69/usuario/mes) e referencia para equipes com 250+ integracoes. Wise Agent ($49/mes para 5 usuarios) e a opcao mais acessivel com gestao de transacoes e suporte 24/7."] },
+    { title: "Melhores softwares de gestao", paragraphs: ["Buildium (desde $62/mes) e ideal para portfolios pequenos com precos transparentes. AppFolio (sob consulta) mira grandes portfolios com IA avancada."] },
+    { title: "Melhores plataformas de leads", paragraphs: ["Real Geeks ($399/mes) oferece plataforma completa com IDX, CRM e PPC. DealCheck e referencia para analise de investimentos com plano gratuito e Pro a $14.99/mes."] },
+  ],
+  who: {
+    toolA: { icon: "🏆", title: "Por orcamento:", items: ["Limitado: Wise Agent + Placester", "Medio: Follow Up Boss + Carrot", "Confortavel: AgentFire + Real Geeks", "Enterprise: kvCORE + AppFolio"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🎯", title: "Por funcao:", items: ["Corretor solo: Wise Agent + Placester", "Equipe: Follow Up Boss + Real Geeks", "Investidor: Carrot + DealCheck", "Gestor: Buildium ou AppFolio"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: { text: "Nao existe solucao unica. O melhor software depende do seu papel, tamanho da equipe e orcamento.", recommendation: "Identifique sua necessidade principal e compare as opcoes nessa categoria." },
+  faq: [
+    { question: "Qual o melhor CRM imobiliario gratuito?", answer: "Nao existe CRM imobiliario gratuito serio. Wise Agent a $49/mes para 5 usuarios e o mais acessivel." },
+    { question: "LionDesk ainda e opcao?", answer: "Nao. Encerrado em setembro 2025. Alternativas: Wise Agent (economico) e Follow Up Boss (premium)." },
+  ],
+});
