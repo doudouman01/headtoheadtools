@@ -95,10 +95,6 @@ const legal: ResourceSector = {
       },
       amazonUrl: {
         en: "https://www.amazon.com/dp/B0HSH3L9YM?tag=mypagematch20-20",
-        fr: "https://www.amazon.fr/dp/B0HSH3L9YM?tag=mypagematch-21",
-        es: "https://www.amazon.es/dp/B0HSH3L9YM?tag=mypagematches-21",
-        pt: "https://www.amazon.com/dp/B0HSH3L9YM?tag=mypagematch20-20",
-        de: "https://www.amazon.de/dp/B0HSH3L9YM?tag=mypagematch04-21",
       },
       status: "active",
       format: "Kindle + Paperback",

@@ -5,18 +5,31 @@ interface Props {
   amazonUrl: string;
   status: "active" | "coming-soon";
   format?: string;
+  coverImage?: string;
   buyLabel: string;
   comingSoonLabel: string;
 }
 
-export default function BookCard({ title, amazonUrl, status, format, buyLabel, comingSoonLabel }: Props) {
+export default function BookCard({ title, amazonUrl, status, format, coverImage, buyLabel, comingSoonLabel }: Props) {
   const isActive = status === "active";
 
   return (
     <div className={`rounded-xl border p-6 transition-all ${isActive ? "bg-amber-50/50 border-amber-200 hover:shadow-lg" : "bg-gray-50 border-gray-100"}`}>
-      {/* Book icon placeholder */}
-      <div className={`w-full h-40 rounded-lg flex items-center justify-center mb-4 ${isActive ? "bg-gradient-to-br from-amber-100 to-amber-200" : "bg-gray-100"}`}>
-        <span className="text-5xl">{isActive ? "📘" : "📕"}</span>
+      {/* Book cover */}
+      <div className={`w-full h-48 rounded-lg flex items-center justify-center mb-4 overflow-hidden ${isActive ? "bg-gradient-to-br from-slate-800 to-slate-900" : "bg-gray-200"}`}>
+        {coverImage ? (
+          <img src={coverImage} alt={title} className="h-full w-auto object-contain" />
+        ) : (
+          <div className="text-center px-4">
+            <div className={`text-xs font-bold tracking-widest uppercase mb-2 ${isActive ? "text-blue-400" : "text-gray-400"}`}>
+              {isActive ? "AI EXPRESS" : "COMING SOON"}
+            </div>
+            <div className={`text-sm font-semibold leading-tight ${isActive ? "text-white" : "text-gray-500"}`}>
+              {title.length > 60 ? title.substring(0, 57) + "..." : title}
+            </div>
+            <div className={`mt-2 w-8 h-0.5 mx-auto ${isActive ? "bg-amber-400" : "bg-gray-300"}`} />
+          </div>
+        )}
       </div>
 
       <h3 className={`font-bold text-sm leading-tight mb-2 ${isActive ? "text-gray-900" : "text-gray-400"}`}>
