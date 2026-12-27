@@ -3481,7 +3481,7 @@ registerArticleContent({
   sections: [
     { title: "Melhores CRMs imobiliarios", paragraphs: ["Follow Up Boss ($69/usuario/mes) e referencia para equipes com 250+ integracoes. Wise Agent ($49/mes para 5 usuarios) e a opcao mais acessivel com gestao de transacoes e suporte 24/7."] },
     { title: "Melhores softwares de gestao", paragraphs: ["Buildium (desde $62/mes) e ideal para portfolios pequenos com precos transparentes. AppFolio (sob consulta) mira grandes portfolios com IA avancada."] },
-    { title: "Melhores plataformas de leads", paragraphs: ["Real Geeks ($399/mes) oferece plataforma completa com IDX, CRM e PPC. DealCheck e referencia para analise de investimentos com plano gratuito e Pro a $14.99/mes."] },
+    { title: "Melhores plataformas de leads", paragraphs: ["Real Geeks ($399/mes) oferece plataforma completa com IDX, CRM e PPC. <a href='https://dealcheck.io?fp_ref=xavier-21b09b' target='_blank' rel='noopener noreferrer'>DealCheck</a> e referencia para analise de investimentos com plano gratuito e Pro a $14.99/mes."] },
   ],
   who: {
     toolA: { icon: "🏆", title: "Por orcamento:", items: ["Limitado: Wise Agent + Placester", "Medio: Follow Up Boss + Carrot", "Confortavel: AgentFire + Real Geeks", "Enterprise: kvCORE + AppFolio"], colorClass: "bg-blue-50 border-blue-200" },

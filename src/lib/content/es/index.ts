@@ -8884,7 +8884,7 @@ registerArticleContent({
       "Carrot ($99/mes) es la referencia para inversores. AgentFire ($149/mes + setup) crea sitios premium. Placester ($59/mes) es la alternativa economica con IA.",
     ] },
     { title: "Mejores plataformas de leads", paragraphs: [
-      "Real Geeks ($399/mes) ofrece una plataforma completa con IDX, CRM y PPC. DealCheck es la referencia para analisis de inversiones con plan gratuito y Pro a $14.99/mes.",
+      "Real Geeks ($399/mes) ofrece una plataforma completa con IDX, CRM y PPC. <a href='https://dealcheck.io?fp_ref=xavier-21b09b' target='_blank' rel='noopener noreferrer'>DealCheck</a> es la referencia para analisis de inversiones con plan gratuito y Pro a $14.99/mes.",
     ] },
   ],
   who: {
