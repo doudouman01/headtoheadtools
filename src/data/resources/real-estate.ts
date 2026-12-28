@@ -70,7 +70,6 @@ const realEstate: ResourceSector = {
   relatedArticles: [
     "follow-up-boss-vs-kvcore",
     "chime-vs-sierra-interactive",
-    "liondesk-vs-wise-agent",
     "follow-up-boss-vs-wise-agent",
     "buildium-vs-appfolio",
     "carrot-vs-agentfire",

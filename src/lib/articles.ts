@@ -302,25 +302,6 @@ export const sectorArticles: SectorArticles = {
       },
     },
     {
-      slug: "liondesk-vs-wise-agent",
-      title: "LionDesk vs Wise Agent (2026): Real Estate CRM Comparison",
-      excerpt:
-        "AI lead follow-up vs simplicity and transaction management — which affordable real estate CRM is right for your business?",
-      type: "comparison",
-      translations: {
-        fr: {
-          title: "LionDesk vs Wise Agent (2026) : Comparatif CRM Immobilier",
-          excerpt:
-            "Suivi IA des leads vs simplicité et gestion des transactions — quel CRM immobilier abordable vous convient ?",
-        },
-        es: {
-          title: "LionDesk vs Wise Agent (2026): Comparativa de CRM Inmobiliario",
-          excerpt:
-            "Seguimiento IA de leads vs simplicidad y gestión de transacciones — ¿cuál CRM inmobiliario asequible es mejor para ti?",
-        },
-      },
-    },
-    {
       slug: "chime-vs-sierra-interactive",
       title: "Chime vs Sierra Interactive (2026): Premium Lead Gen Platforms",
       excerpt:

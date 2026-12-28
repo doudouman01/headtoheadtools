@@ -20,13 +20,6 @@ const articles = [
     type: "comparison" as const,
   },
   {
-    slug: "liondesk-vs-wise-agent",
-    title: "LionDesk vs Wise Agent (2026): Real Estate CRM Comparison",
-    excerpt:
-      "AI lead follow-up vs simplicity and transaction management — which affordable real estate CRM is right for your business?",
-    type: "comparison" as const,
-  },
-  {
     slug: "chime-vs-sierra-interactive",
     title: "Chime vs Sierra Interactive (2026): Premium Lead Gen Platforms",
     excerpt:
