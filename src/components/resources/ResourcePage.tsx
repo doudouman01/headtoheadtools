@@ -77,8 +77,8 @@ export default function ResourcePage({ data, locale, dict }: Props) {
         </section>
       )}
 
-      {/* Our Guides — Books */}
-      {data.books.length > 0 && (
+      {/* Our Guides — Books — only books available in this locale */}
+      {data.books.some((b) => !b.availableLocales || b.availableLocales.includes(locale)) && (
         <section className="bg-gradient-to-b from-amber-50/30 to-white py-16">
           <div className="max-w-6xl mx-auto px-4 sm:px-6">
             <div className="flex items-center gap-3 mb-8">
@@ -87,6 +87,7 @@ export default function ResourcePage({ data, locale, dict }: Props) {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {data.books.map((book, i) => {
+                  if (book.availableLocales && !book.availableLocales.includes(locale)) return null;
                   const localeAsin = book.asinByLocale?.[locale];
                   const resolvedAsin = localeAsin?.kindle ?? book.asin;
                   return (
@@ -107,14 +108,15 @@ export default function ResourcePage({ data, locale, dict }: Props) {
         </section>
       )}
 
-      {/* Free Resources — Lead Magnet */}
-      <section className="max-w-4xl mx-auto px-4 sm:px-6 py-16">
-        <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">{dict.free_resources}</h2>
-        {(() => {
-          const rawDl = data.leadMagnet.downloadUrl;
-          const resolvedDl = typeof rawDl === "object" ? (rawDl[locale] ?? rawDl.en) : rawDl;
-          if (resolvedDl) {
-            return (
+      {/* Free Resources — Lead Magnet — only when available in this locale */}
+      {(() => {
+        if (data.leadMagnet.availableLocales && !data.leadMagnet.availableLocales.includes(locale)) return null;
+        const rawDl = data.leadMagnet.downloadUrl;
+        const resolvedDl = typeof rawDl === "object" ? (rawDl[locale] ?? rawDl.en) : rawDl;
+        return (
+          <section className="max-w-4xl mx-auto px-4 sm:px-6 py-16">
+            <h2 className="text-2xl font-bold text-gray-900 mb-6 text-center">{dict.free_resources}</h2>
+            {resolvedDl ? (
               <LeadCaptureForm
                 sector={data.sector}
                 source={`lead-magnet${locale !== "en" ? `-${locale}` : ""}`}
@@ -122,20 +124,19 @@ export default function ResourcePage({ data, locale, dict }: Props) {
                 locale={locale}
                 guideName={data.leadMagnet.guideName?.[locale] ?? data.leadMagnet.guideName?.en}
               />
-            );
-          }
-          return (
-            <LeadMagnetCard
-              title={data.leadMagnet.title[locale] ?? data.leadMagnet.title.en}
-              status={data.leadMagnet.status}
-              brevoFormId={data.leadMagnet.brevoFormId}
-              getLabel={dict.get_free}
-              emailPlaceholder={dict.email_placeholder}
-              comingSoonLabel={dict.coming_soon}
-            />
-          );
-        })()}
-      </section>
+            ) : (
+              <LeadMagnetCard
+                title={data.leadMagnet.title[locale] ?? data.leadMagnet.title.en}
+                status={data.leadMagnet.status}
+                brevoFormId={data.leadMagnet.brevoFormId}
+                getLabel={dict.get_free}
+                emailPlaceholder={dict.email_placeholder}
+                comingSoonLabel={dict.coming_soon}
+              />
+            )}
+          </section>
+        );
+      })()}
 
       {/* Watch & Learn — Videos */}
       {data.videos.length > 0 && (

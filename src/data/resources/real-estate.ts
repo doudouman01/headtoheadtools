@@ -33,6 +33,7 @@ const realEstate: ResourceSector = {
         fr: { kindle: "B0HJDN4Y2Q", paperback: "B0HJFD4569" },
       },
       status: "active",
+      availableLocales: ["en", "fr"],
       coverImage: {
         en: "/images/resources/real-estate-agents-cover.png",
         fr: "/images/resources/ia-express-agents-immobiliers-cover-fr.jpg",
@@ -49,6 +50,7 @@ const realEstate: ResourceSector = {
       de: "Kostenlos: KI-Toolkit fuer Immobilienmakler",
     },
     status: "active",
+    availableLocales: ["en", "fr"],
     downloadUrl: {
       en: "/downloads/10-AI-Tools-Every-Real-Estate-Agent-Should-Use-2027.pdf",
       fr: "/downloads/10-Outils-IA-Agents-Immobiliers-2027.pdf",
