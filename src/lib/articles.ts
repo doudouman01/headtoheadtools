@@ -279,6 +279,151 @@ export const sectorArticles: SectorArticles = {
         },
       },
     },
+    {
+      slug: "calendly-vs-acuity",
+      title: "Calendly vs Acuity Scheduling (2027): Best Scheduling for Coaches",
+      excerpt:
+        "Free scheduling simplicity vs paid appointment booking with payments — which tool fits your coaching practice?",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Calendly vs Acuity Scheduling (2027) : Meilleure Planification pour Coachs",
+          excerpt:
+            "Planification gratuite et simple vs reservation payante avec paiement integre. Quel outil convient a votre cabinet de coaching ?",
+        },
+        es: {
+          title: "Calendly vs Acuity Scheduling (2027): Mejor Agenda para Coaches",
+          excerpt:
+            "Agenda gratuita y sencilla vs reservas de pago con cobro integrado. Cual herramienta se adapta a tu practica de coaching?",
+        },
+        pt: {
+          title: "Calendly vs Acuity Scheduling (2027): Melhor Agenda para Coaches",
+          excerpt:
+            "Agendamento gratuito e simples vs reservas pagas com cobranca integrada. Qual ferramenta se adapta ao seu consultorio de coaching?",
+        },
+        de: {
+          title: "Calendly vs Acuity Scheduling (2027): Beste Terminplanung fuer Coaches",
+          excerpt:
+            "Kostenlose einfache Terminplanung vs bezahlte Buchungen mit integrierter Zahlung. Welches Tool passt zu Ihrer Coaching-Praxis?",
+        },
+      },
+    },
+    {
+      slug: "teachable-vs-thinkific",
+      title: "Teachable vs Thinkific (2027): Best Course Platform for Coaches",
+      excerpt:
+        "Marketing-optimized course selling vs community-driven learning — which platform fits your coaching business?",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Teachable vs Thinkific (2027) : Meilleure Plateforme de Cours pour Coachs",
+          excerpt:
+            "Vente de cours optimisee marketing vs apprentissage communautaire. Quelle plateforme convient a votre business de coaching ?",
+        },
+        es: {
+          title: "Teachable vs Thinkific (2027): Mejor Plataforma de Cursos para Coaches",
+          excerpt:
+            "Venta de cursos optimizada para marketing vs aprendizaje comunitario. Cual plataforma se adapta a tu negocio de coaching?",
+        },
+        pt: {
+          title: "Teachable vs Thinkific (2027): Melhor Plataforma de Cursos para Coaches",
+          excerpt:
+            "Venda de cursos otimizada para marketing vs aprendizado comunitario. Qual plataforma se adapta ao seu negocio de coaching?",
+        },
+        de: {
+          title: "Teachable vs Thinkific (2027): Beste Kursplattform fuer Coaches",
+          excerpt:
+            "Marketing-optimierter Kursverkauf vs Community-basiertes Lernen. Welche Plattform passt zu Ihrem Coaching-Business?",
+        },
+      },
+    },
+    {
+      slug: "kajabi-vs-teachable",
+      title: "Kajabi vs Teachable (2027): All-in-One Premium vs Affordable Specialist",
+      excerpt:
+        "Premium all-in-one platform with email marketing and pipelines vs affordable course specialist — is centralizing everything worth 4x the price?",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Kajabi vs Teachable (2027) : Premium Tout-en-Un vs Specialiste Abordable",
+          excerpt:
+            "Plateforme premium tout-en-un avec email et tunnels de vente vs specialiste cours abordable. Centraliser vaut-il 4x le prix ?",
+        },
+        es: {
+          title: "Kajabi vs Teachable (2027): Premium Todo-en-Uno vs Especialista Accesible",
+          excerpt:
+            "Plataforma premium todo-en-uno con email y embudos vs especialista de cursos accesible. Vale la pena centralizar a 4x el precio?",
+        },
+        pt: {
+          title: "Kajabi vs Teachable (2027): Premium Tudo-em-Um vs Especialista Acessivel",
+          excerpt:
+            "Plataforma premium tudo-em-um com email e funis vs especialista em cursos acessivel. Vale a pena centralizar a 4x o preco?",
+        },
+        de: {
+          title: "Kajabi vs Teachable (2027): Premium All-in-One vs Erschwinglicher Spezialist",
+          excerpt:
+            "Premium-All-in-One-Plattform mit E-Mail und Funnels vs erschwinglicher Kursspezialist. Lohnt sich die Zentralisierung zum 4-fachen Preis?",
+        },
+      },
+    },
+    {
+      slug: "honeybook-vs-dubsado",
+      title: "HoneyBook vs Dubsado (2027): Best CRM for Coaches and Consultants",
+      excerpt:
+        "Modern UX with quick setup vs deep customization for client management — which CRM fits your coaching practice?",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "HoneyBook vs Dubsado (2027) : Meilleur CRM pour Coachs et Consultants",
+          excerpt:
+            "UX moderne et mise en route rapide vs personnalisation avancee de la gestion client. Quel CRM pour votre cabinet de coaching ?",
+        },
+        es: {
+          title: "HoneyBook vs Dubsado (2027): Mejor CRM para Coaches y Consultores",
+          excerpt:
+            "UX moderna con configuracion rapida vs personalizacion profunda de gestion de clientes. Cual CRM se adapta a tu practica?",
+        },
+        pt: {
+          title: "HoneyBook vs Dubsado (2027): Melhor CRM para Coaches e Consultores",
+          excerpt:
+            "UX moderna com configuracao rapida vs personalizacao avancada na gestao de clientes. Qual CRM se adapta ao seu consultorio?",
+        },
+        de: {
+          title: "HoneyBook vs Dubsado (2027): Bestes CRM fuer Coaches und Berater",
+          excerpt:
+            "Modernes UX mit schnellem Setup vs tiefgreifende Anpassung im Kundenmanagement. Welches CRM passt zu Ihrer Coaching-Praxis?",
+        },
+      },
+    },
+    {
+      slug: "best-coaching-software-2027",
+      title: "Top 10 Best Software for Coaches and Consultants 2027",
+      excerpt:
+        "Scheduling, online courses, CRM, email marketing, community, and payments — the essential stack for every coaching business ranked and reviewed.",
+      type: "best-of",
+      translations: {
+        fr: {
+          title: "Top 10 Meilleurs Logiciels pour Coachs et Consultants 2027",
+          excerpt:
+            "Planification, cours en ligne, CRM, email marketing, communaute et paiements. La pile essentielle pour chaque business de coaching.",
+        },
+        es: {
+          title: "Top 10 Mejores Software para Coaches y Consultores 2027",
+          excerpt:
+            "Agenda, cursos online, CRM, email marketing, comunidad y pagos. La pila esencial para todo negocio de coaching.",
+        },
+        pt: {
+          title: "Top 10 Melhores Softwares para Coaches e Consultores 2027",
+          excerpt:
+            "Agendamento, cursos online, CRM, email marketing, comunidade e pagamentos. A pilha essencial para todo negocio de coaching.",
+        },
+        de: {
+          title: "Top 10 Beste Software fuer Coaches und Berater 2027",
+          excerpt:
+            "Terminplanung, Online-Kurse, CRM, E-Mail-Marketing, Community und Zahlungen. Der essentielle Stack fuer jedes Coaching-Business.",
+        },
+      },
+    },
   ],
 
   "real-estate": [

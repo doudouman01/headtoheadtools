@@ -5,176 +5,41 @@ import ArticleExtras from "@/components/ArticleExtras";
 import { getAlternates } from "@/lib/hreflang";
 
 export const metadata: Metadata = {
-  title: "HoneyBook vs Dubsado (2026): Best CRM for Coaches & Therapists",
-  description:
-    "HoneyBook vs Dubsado compared for coaches, therapists, and wellness professionals. Pricing, workflows, client portals, and which fits your practice.",
+  title: "HoneyBook vs Dubsado (2027): Best CRM for Coaches and Consultants",
+  description: "HoneyBook vs Dubsado compared: pricing, contracts, invoicing, workflows, and client management for coaches.",
   alternates: getAlternates("/coaches/honeybook-vs-dubsado"),
 };
 
-export default function HoneyBookVsDubsado() {
+export default function Page() {
   return (
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
-      <ArticleSchema
-        title="HoneyBook vs Dubsado (2026): Best CRM for Coaches & Therapists"
-        description="HoneyBook vs Dubsado compared for coaches, therapists, and wellness professionals."
-        url="https://www.headtoheadtools.com/coaches/honeybook-vs-dubsado"
-        datePublished="2026-12-01"
-        dateModified="2026-12-01"
-      />
-
-      <nav className="pt-6 pb-2 text-sm text-gray-400">
-        <Link href="/" className="hover:text-blue-600">Home</Link>
-        <span className="mx-2">/</span>
-        <Link href="/coaches" className="hover:text-blue-600">Coaches &amp; Therapists</Link>
-        <span className="mx-2">/</span>
-        <span className="text-gray-600">HoneyBook vs Dubsado</span>
-      </nav>
-
+      <ArticleSchema title="HoneyBook vs Dubsado (2027): Best CRM for Coaches and Consultants" description="HoneyBook vs Dubsado compared: pricing, contracts, invoicing, workflows, and client management for coaches." url="https://www.headtoheadtools.com/coaches/honeybook-vs-dubsado" datePublished="2026-12-28" dateModified="2026-12-28" />
+      <nav className="pt-6 pb-2 text-sm text-gray-400"><Link href="/" className="hover:text-blue-600">Home</Link><span className="mx-2">/</span><Link href="/coaches" className="hover:text-blue-600">Coaching</Link><span className="mx-2">/</span><span className="text-gray-600">HoneyBook vs Dubsado</span></nav>
       <header className="py-8 border-b border-gray-100">
-        <span className="inline-block text-xs font-semibold text-purple-600 bg-purple-50 px-3 py-1 rounded-full mb-4">
-          ⚔️ Head-to-Head Comparison
-        </span>
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">
-          HoneyBook vs Dubsado for Coaches &amp; Therapists (2026)
-        </h1>
-        <p className="mt-3 text-lg text-gray-500">
-          The two most popular client management platforms for service-based businesses, compared on pricing, ease of use, automations, and which fits coaches and therapists best.
-        </p>
-        <div className="mt-4 flex items-center gap-4 text-xs text-gray-400">
-          <span>Last updated: December 2026</span>
-          <span>·</span>
-          <span>11 min read</span>
-        </div>
+        <span className="inline-block text-xs font-semibold text-blue-600 bg-blue-50 px-3 py-1 rounded-full mb-4">&#x2694;&#xFE0F; Head-to-Head Comparison</span>
+        <h1 className="text-3xl sm:text-4xl font-extrabold text-gray-900 tracking-tight leading-tight">HoneyBook vs Dubsado (2027)</h1>
+        <p className="mt-3 text-lg text-gray-500">Modern UX with quick setup vs deep customization for client management — which CRM fits your coaching practice?</p>
+        <div className="mt-4 flex items-center gap-4 text-xs text-gray-400"><span>Last updated: December 2026</span><span>&middot;</span><span>12 min read</span></div>
       </header>
 
-      <section className="my-10 bg-purple-50 border border-purple-200 rounded-2xl p-6 sm:p-8">
-        <h2 className="text-lg font-bold text-purple-900 mb-3">⚡ Quick Verdict</h2>
-        <div className="grid sm:grid-cols-2 gap-6">
-          <div className="bg-white rounded-xl p-5 border border-purple-100">
-            <h3 className="font-bold text-gray-900">Choose HoneyBook if...</h3>
-            <ul className="mt-2 space-y-1.5 text-sm text-gray-600">
-              <li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">✓</span> You want the easiest setup and onboarding</li>
-              <li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">✓</span> You value a polished, modern client experience</li>
-              <li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">✓</span> You&apos;re a newer coach building your practice</li>
-              <li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">✓</span> You prefer simplicity over deep customization</li>
-            </ul>
-          </div>
-          <div className="bg-white rounded-xl p-5 border border-purple-100">
-            <h3 className="font-bold text-gray-900">Choose Dubsado if...</h3>
-            <ul className="mt-2 space-y-1.5 text-sm text-gray-600">
-              <li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">✓</span> You need advanced workflow automations</li>
-              <li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">✓</span> You want full control over forms and contracts</li>
-              <li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">✓</span> You run a therapy practice with complex intake</li>
-              <li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">✓</span> You manage multiple brands or service types</li>
-            </ul>
-          </div>
-        </div>
+      <section className="my-10 bg-blue-50 border border-blue-200 rounded-2xl p-6 sm:p-8"><h2 className="text-lg font-bold text-blue-900 mb-3">&#x26A1; Quick Verdict</h2><div className="grid sm:grid-cols-2 gap-6"><div className="bg-white rounded-xl p-5 border border-blue-100"><div className="text-2xl mb-2">&#x1F41D;</div><h3 className="font-bold text-gray-900">Choose HoneyBook if...</h3><ul className="mt-2 space-y-1.5 text-sm text-gray-600"><li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">&#x2713;</span> You want to be up and running in hours, not weeks</li><li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">&#x2713;</span> You value a modern, polished interface</li><li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">&#x2713;</span> You need AI-powered email and proposals</li><li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">&#x2713;</span> You want mobile-first client management</li></ul></div><div className="bg-white rounded-xl p-5 border border-blue-100"><div className="text-2xl mb-2">&#x1F4CB;</div><h3 className="font-bold text-gray-900">Choose Dubsado if...</h3><ul className="mt-2 space-y-1.5 text-sm text-gray-600"><li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">&#x2713;</span> You need deeply customizable workflows</li><li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">&#x2713;</span> You want a free plan to test with real clients</li><li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">&#x2713;</span> You need advanced form builders for intake</li><li className="flex items-start gap-2"><span className="text-green-500 mt-0.5">&#x2713;</span> You want a branded client portal</li></ul></div></div></section>
+
+      <section className="my-10"><h2 className="text-2xl font-bold text-gray-900 mb-6">Side-by-Side Comparison</h2><div className="overflow-x-auto"><table className="w-full text-sm border-collapse"><thead><tr className="bg-gray-50"><th className="text-left p-4 font-semibold text-gray-700 border-b-2 border-gray-200">Feature</th><th className="text-center p-4 font-semibold text-gray-700 border-b-2 border-gray-200">&#x1F41D; HoneyBook</th><th className="text-center p-4 font-semibold text-gray-700 border-b-2 border-gray-200">&#x1F4CB; Dubsado</th></tr></thead><tbody className="divide-y divide-gray-100"><tr><td className="p-4 font-medium text-gray-900">Starting Price</td><td className="p-4 text-center">$36/mo (Starter)</td><td className="p-4 text-center text-green-700 font-medium">$20/mo (Starter)</td></tr><tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Free Plan</td><td className="p-4 text-center text-red-600">No (7-day trial)</td><td className="p-4 text-center text-green-700 font-medium">Yes (up to 3 clients)</td></tr><tr><td className="p-4 font-medium text-gray-900">Contracts</td><td className="p-4 text-center text-green-700 font-medium">Templates + e-sign</td><td className="p-4 text-center text-green-700 font-medium">Custom + e-sign</td></tr><tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Invoicing</td><td className="p-4 text-center text-green-700 font-medium">Auto-pay, recurring</td><td className="p-4 text-center text-green-700 font-medium">Auto-pay, recurring</td></tr><tr><td className="p-4 font-medium text-gray-900">Workflows</td><td className="p-4 text-center">Template-based</td><td className="p-4 text-center text-green-700 font-medium">Node-based visual builder</td></tr><tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Client Portal</td><td className="p-4 text-center">Basic</td><td className="p-4 text-center text-green-700 font-medium">Branded portal</td></tr><tr><td className="p-4 font-medium text-gray-900">AI Features</td><td className="p-4 text-center text-green-700 font-medium">Email + proposal AI</td><td className="p-4 text-center">Not yet</td></tr><tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Best For</td><td className="p-4 text-center font-medium">Quick setup, modern UX</td><td className="p-4 text-center font-medium">Custom workflows, budget</td></tr></tbody></table></div></section>
+
+      <section className="my-10 space-y-10"><div><h2 className="text-2xl font-bold text-gray-900 mb-4">Pricing Breakdown</h2><p className="text-gray-600 leading-relaxed mb-4">HoneyBook costs $36/month (Starter), $66/month (Essentials), or $129/month (Premium) with a 7-day free trial. HoneyBook raised prices in early 2026, pushing the entry point higher than Dubsado. All plans include unlimited clients and projects.</p><p className="text-gray-600 leading-relaxed"><a href="https://refer.dubsado.com/toolfaceoff" target="_blank" rel="noopener noreferrer nofollow">Dubsado</a> charges $20/month (Starter) or $40/month (Premier) with a free plan for up to 3 clients. The free plan lets you test with real clients before committing — a significant advantage for new coaches. Dubsado 3.0 launched in 2026 with a rebuilt interface, visual workflow builder (Flows), and improved scheduling.</p></div><div><h2 className="text-2xl font-bold text-gray-900 mb-4">Setup Speed vs Customization Depth</h2><p className="text-gray-600 leading-relaxed mb-4">HoneyBook is designed for speed. You can set up contracts, proposals, and invoices in hours using polished templates. The interface is modern and intuitive. AI features help draft emails and proposals. For coaches who want to start taking clients immediately, HoneyBook reduces the setup friction.</p><p className="text-gray-600 leading-relaxed"><a href="https://refer.dubsado.com/toolfaceoff" target="_blank" rel="noopener noreferrer nofollow">Dubsado</a> is designed for customization. The form builder creates complex intake questionnaires, the workflow automation uses a visual node-based editor (Flows in 3.0), and every client touchpoint can be branded. Setup takes days or weeks, but the result is a system tailored exactly to your process. For coaches with established workflows, Dubsado adapts to you rather than making you adapt to it.</p></div></section>
+
+      <section className="my-10 bg-gradient-to-r from-blue-50 to-green-50 rounded-2xl p-6 sm:p-8 border border-blue-100">
+        <h2 className="text-xl font-bold text-gray-900 mb-4">&#x1F3AF; Final Verdict</h2>
+        <p className="text-gray-700 leading-relaxed mb-4">HoneyBook wins on speed and modern UX — you will be operational faster with less effort. Dubsado wins on customization and price — deeper workflows, branded client portal, and free plan for testing. For new coaches starting from scratch, HoneyBook gets you booking clients sooner. For established coaches with specific processes, Dubsado molds to your workflow.</p>
+        <p className="text-gray-700 leading-relaxed">Both handle the core coaching CRM needs: proposals, contracts, invoicing, and scheduling. The difference is polish vs depth.</p>
       </section>
 
-      <section className="my-10">
-        <h2 className="text-2xl font-bold text-gray-900 mb-6">Side-by-Side Comparison</h2>
-        <div className="overflow-x-auto">
-          <table className="w-full text-sm border-collapse">
-            <thead>
-              <tr className="bg-gray-50">
-                <th className="text-left p-4 font-semibold text-gray-700 border-b-2 border-gray-200">Feature</th>
-                <th className="text-center p-4 font-semibold text-gray-700 border-b-2 border-gray-200">HoneyBook</th>
-                <th className="text-center p-4 font-semibold text-gray-700 border-b-2 border-gray-200">Dubsado</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-100">
-              <tr><td className="p-4 font-medium text-gray-900">Starting Price</td><td className="p-4 text-center text-green-700 font-medium">$16/month</td><td className="p-4 text-center">$20/month (Starter)</td></tr>
-              <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Free Trial</td><td className="p-4 text-center">7 days</td><td className="p-4 text-center text-green-700 font-medium">Unlimited (3 clients)</td></tr>
-              <tr><td className="p-4 font-medium text-gray-900">Ease of Use</td><td className="p-4 text-center text-green-700 font-medium">4.6/5 (very easy)</td><td className="p-4 text-center">3.7/5 (learning curve)</td></tr>
-              <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Workflow Automation</td><td className="p-4 text-center">Good (simpler)</td><td className="p-4 text-center text-green-700 font-medium">Excellent (branching logic)</td></tr>
-              <tr><td className="p-4 font-medium text-gray-900">Client Portal</td><td className="p-4 text-center text-green-700 font-medium">Polished, modern</td><td className="p-4 text-center">Functional, customizable</td></tr>
-              <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Contract Templates</td><td className="p-4 text-center">Yes</td><td className="p-4 text-center text-green-700 font-medium">Yes (more templates by profession)</td></tr>
-              <tr><td className="p-4 font-medium text-gray-900">Multiple Brands</td><td className="p-4 text-center">No</td><td className="p-4 text-center text-green-700 font-medium">Yes</td></tr>
-              <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Payment Processing</td><td className="p-4 text-center">Stripe, PayPal, Square</td><td className="p-4 text-center">Stripe, PayPal, Square</td></tr>
-              <tr><td className="p-4 font-medium text-gray-900">Best For</td><td className="p-4 text-center font-medium">Newer coaches, simplicity</td><td className="p-4 text-center font-medium">Established practices, customization</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
+      <section className="my-10"><h2 className="text-2xl font-bold text-gray-900 mb-6">FAQ</h2><div className="space-y-4">
+        <div className="bg-gray-50 rounded-xl p-5"><h3 className="font-semibold text-gray-900">Can Dubsado match HoneyBook UX?</h3><p className="mt-1 text-gray-600">Dubsado 3.0 (launched 2026) significantly improved the interface with a rebuilt UI, visual Flows builder, and better mobile experience. The gap has narrowed, but HoneyBook still feels more polished out of the box.</p></div>
+        <div className="bg-gray-50 rounded-xl p-5"><h3 className="font-semibold text-gray-900">Which is better for a team of coaches?</h3><p className="mt-1 text-gray-600">HoneyBook scales better for teams with its per-seat pricing and round-robin lead assignment. Dubsado can handle teams but requires more manual configuration. For multi-coach practices, also consider Monday.com for project management.</p></div>
+      </div></section>
 
-      <section className="my-10 space-y-10">
-        <div>
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">The Setup Experience</h2>
-          <p className="text-gray-600 leading-relaxed mb-4">
-            HoneyBook wins here, decisively. You can set up your entire client workflow — proposals, contracts, invoicing, scheduling — in an afternoon. The interface is intuitive and modern. For coaches just starting out, this removes a massive barrier.
-          </p>
-          <p className="text-gray-600 leading-relaxed">
-            Dubsado has a steeper learning curve. It&apos;s more powerful once configured, but expect to spend several days getting your workflows, forms, and automations dialed in. The payoff is a system that runs your entire practice on autopilot — but only after the initial investment of time.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Automation &amp; Workflows</h2>
-          <p className="text-gray-600 leading-relaxed mb-4">
-            This is Dubsado&apos;s strongest card. Its workflow automation supports branching logic — meaning you can create different paths based on client actions (e.g., if they book a discovery call, send form A; if they buy a package, send form B). For therapists with complex intake processes, this is invaluable.
-          </p>
-          <p className="text-gray-600 leading-relaxed">
-            HoneyBook&apos;s automations are simpler but cover the basics well: auto-send proposals, follow-up reminders, payment schedules. For most coaches, this is more than enough.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Who Should Pick What</h2>
-          <div className="grid sm:grid-cols-2 gap-6">
-            <div className="bg-amber-50 border border-amber-200 rounded-xl p-5">
-              <h3 className="font-bold text-gray-900 mb-3">HoneyBook is better for:</h3>
-              <ul className="space-y-2 text-sm text-gray-600">
-                <li>• Life and business coaches starting out</li>
-                <li>• Practitioners who want quick setup</li>
-                <li>• Anyone who values a polished client experience</li>
-                <li>• Solo practitioners with straightforward workflows</li>
-              </ul>
-            </div>
-            <div className="bg-indigo-50 border border-indigo-200 rounded-xl p-5">
-              <h3 className="font-bold text-gray-900 mb-3">Dubsado is better for:</h3>
-              <ul className="space-y-2 text-sm text-gray-600">
-                <li>• Therapists with complex intake and consent forms</li>
-                <li>• Consultants with branching service offerings</li>
-                <li>• Practitioners managing multiple brands</li>
-                <li>• Anyone who wants deep automation control</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="my-10 bg-gradient-to-r from-gray-900 to-gray-800 text-white rounded-2xl p-6 sm:p-8">
-        <h2 className="text-xl font-bold mb-3">Our Verdict</h2>
-        <p className="text-gray-300 leading-relaxed">
-          <strong className="text-white">HoneyBook</strong> is the better choice for most coaches — it&apos;s faster to set up, easier to use, and provides a premium client experience out of the box. <strong className="text-white">Dubsado</strong> is the better choice for therapists and consultants who need advanced automations, complex forms, and multi-brand support. If you&apos;re unsure, try Dubsado&apos;s unlimited free trial (3 clients) and HoneyBook&apos;s 7-day trial side by side.
-        </p>
-      </section>
-
-      <section className="my-10 pb-10">
-        <h2 className="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
-        <div className="space-y-6">
-          <div>
-            <h3 className="font-semibold text-gray-900 mb-1">Is HoneyBook HIPAA compliant?</h3>
-            <p className="text-sm text-gray-600">No. Neither HoneyBook nor Dubsado are HIPAA-compliant practice management tools. Therapists who need HIPAA compliance should consider SimplePractice or TherapyNotes for clinical work, and use HoneyBook/Dubsado only for the business side.</p>
-          </div>
-          <div>
-            <h3 className="font-semibold text-gray-900 mb-1">Can I use both?</h3>
-            <p className="text-sm text-gray-600">Some practitioners use Dubsado for client workflows and a separate tool for scheduling. But both HoneyBook and Dubsado are designed to be your single system — using both creates unnecessary complexity.</p>
-          </div>
-          <div>
-            <h3 className="font-semibold text-gray-900 mb-1">Which has better customer support?</h3>
-            <p className="text-sm text-gray-600">HoneyBook consistently rates higher for customer support. They offer live chat and phone support. Dubsado relies more on email support and their knowledge base.</p>
-          </div>
-        </div>
-      </section>
-
-      <ArticleExtras url="https://www.headtoheadtools.com/coaches/honeybook-vs-dubsado" title="HoneyBook vs Dubsado for Coaches" />
-      <div className="border-t border-gray-100 py-6 mb-10">
-        <p className="text-xs text-gray-400 leading-relaxed">
-          <strong>Disclosure:</strong> This article may contain affiliate links.{" "}
-          <Link href="/disclosure" className="underline hover:text-gray-600">Read our full affiliate disclosure.</Link>
-        </p>
-      </div>
+      <ArticleExtras url="https://www.headtoheadtools.com/coaches/honeybook-vs-dubsado" title="HoneyBook vs Dubsado (2027)" />
     </article>
   );
 }
