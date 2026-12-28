@@ -165,6 +165,7 @@ export default function MondayCrmVsHubspotImmobilierPage() {
               <li>You have 3-10 team members and want affordable per-user pricing</li>
               <li>You prefer visual boards over traditional CRM interfaces</li>
             </ul>
+            <a href="https://try.monday.com/CRM_1w0mxpc12h3d-8divxd" target="_blank" rel="noopener noreferrer" className="mt-4 inline-block bg-violet-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-violet-700 transition-colors">Try Monday CRM Free →</a>
           </div>
           <div className="bg-orange-50 border border-orange-200 rounded-xl p-6">
             <h3 className="font-bold text-lg text-orange-900 mb-3">📈 Choose HubSpot if:</h3>

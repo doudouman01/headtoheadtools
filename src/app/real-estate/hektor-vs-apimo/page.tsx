@@ -7,7 +7,7 @@ import { getAlternates } from "@/lib/hreflang";
 export const metadata: Metadata = {
   title: "Hektor vs Apimo (2027): Best Real Estate Software for French Agencies",
   description:
-    "Hektor vs Apimo compared for French real estate agents: pricing, portal syndication, CRM features, and which fits independent agencies vs international firms.",
+    "Hektor vs Apimo compared: pricing, portal syndication, CRM features for French real estate agents. Independent vs international.",
   alternates: getAlternates("/real-estate/hektor-vs-apimo"),
 };
 
@@ -16,7 +16,7 @@ export default function HektorVsApimoPage() {
     <article className="max-w-4xl mx-auto px-4 sm:px-6">
       <ArticleSchema
         title="Hektor vs Apimo (2027): Best Real Estate Software for French Agencies"
-        description="Hektor vs Apimo compared for French real estate agents: pricing, portal syndication, CRM features, and which fits independent agencies vs international firms."
+        description="Hektor vs Apimo compared: pricing, portal syndication, CRM features for French real estate agents. Independent vs international."
         url="https://www.headtoheadtools.com/real-estate/hektor-vs-apimo"
         datePublished="2026-12-27"
         dateModified="2026-12-27"

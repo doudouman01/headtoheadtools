@@ -98,7 +98,7 @@ export default function ResourcePage({ data, locale, dict }: Props) {
                       asin={resolvedAsin}
                       status={effectiveStatus}
                       format={book.format}
-                      coverImage={isAvailable ? book.coverImage : undefined}
+                      coverImage={isAvailable ? (typeof book.coverImage === "object" ? (book.coverImage[locale] ?? book.coverImage.en) : book.coverImage) : undefined}
                       buyLabel={dict.buy_on_amazon}
                       comingSoonLabel={dict.coming_soon}
                     />

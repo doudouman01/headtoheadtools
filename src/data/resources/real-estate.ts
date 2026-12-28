@@ -34,7 +34,10 @@ const realEstate: ResourceSector = {
       },
       status: "active",
       availableLocales: ["en", "fr"],
-      coverImage: "/images/resources/real-estate-agents-cover.png",
+      coverImage: {
+        en: "/images/resources/real-estate-agents-cover.png",
+        fr: "/images/resources/ia-express-agents-immobiliers-cover-fr.jpg",
+      },
       format: "Kindle + Paperback",
     },
   ],

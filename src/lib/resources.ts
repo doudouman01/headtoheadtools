@@ -13,7 +13,7 @@ export interface ResourceBook {
   asinPaperback?: string;
   asinByLocale?: Record<string, { kindle: string; paperback?: string }>;
   status: "active" | "coming-soon";
-  coverImage?: string;
+  coverImage?: string | Record<string, string>;
   format?: string;
   availableLocales?: string[];
 }

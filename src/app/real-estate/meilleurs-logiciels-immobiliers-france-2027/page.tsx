@@ -7,7 +7,7 @@ import { getAlternates } from "@/lib/hreflang";
 export const metadata: Metadata = {
   title: "10 Best Real Estate Software in France 2027 (Ranked for Agents)",
   description:
-    "Top 10 real estate software for French agents in 2027: Hektor, Apimo, Modelo, Sellsy, Pipedrive, Monday, HubSpot and more compared with pricing and verdicts.",
+    "Top 10 real estate software for French agents in 2027: Hektor, Apimo, Modelo, Sellsy, Pipedrive and more ranked.",
   alternates: getAlternates("/real-estate/meilleurs-logiciels-immobiliers-france-2027"),
 };
 
@@ -139,6 +139,7 @@ export default function MeilleursLogicielsImmobiliersFrance2027Page() {
           <p className="text-sm text-gray-500 mt-1">From 12 EUR/user/month | International</p>
           <p className="mt-3">The most customizable CRM on this list thanks to its visual board system. Build your own lead tracking, mandate management, and task coordination workflows. Also doubles as project management. No marketing automation or real estate features, but unmatched flexibility.</p>
           <p className="mt-2"><strong>Verdict:</strong> For tech-comfortable agencies that want to build their own system from scratch.</p>
+          <a href="https://try.monday.com/CRM_1w0mxpc12h3d-8divxd" target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-violet-600 font-medium text-sm hover:underline">Try Monday CRM Free →</a>
         </div>
 
         <div className="border-l-4 border-orange-500 pl-6">
