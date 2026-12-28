@@ -13,6 +13,41 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    slug: "bamboohr-vs-gusto",
+    title: "BambooHR vs Gusto (2027): Best HR Software for SMBs",
+    excerpt:
+      "BambooHR's people management vs Gusto's payroll-first approach — pricing, HR features, onboarding, and performance reviews compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "workable-vs-breezy",
+    title: "Workable vs Breezy HR (2027): Best ATS for Recruiting",
+    excerpt:
+      "Enterprise AI sourcing vs accessible drag-and-drop recruiting — pricing, pipelines, and hiring workflows compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "monday-hr-vs-bamboohr",
+    title: "Monday.com vs BambooHR (2027): Flexible Platform vs Dedicated HR",
+    excerpt:
+      "Custom flexibility at $12/user vs purpose-built HR at $10/employee — workflows, features, and value compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "remote-vs-deel",
+    title: "Remote vs Deel (2027): Best EOR for Global Hiring",
+    excerpt:
+      "Transparent owned-entity EOR vs all-in-one global HR platform — pricing, country coverage, and compliance compared.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "best-hr-software-2027",
+    title: "Top 10 Best HR Software 2027: Complete Guide",
+    excerpt:
+      "BambooHR, Gusto, Workable, Deel, Remote, Monday.com, and more — ranked by category with recommended stacks by team size.",
+    type: "best-of" as const,
+  },
+  {
     slug: "gusto-vs-adp",
     title: "Gusto vs ADP (2026): Payroll & HR Software Compared",
     excerpt:
