@@ -43,7 +43,9 @@ const accounting: ResourceSector = {
       pt: "Gratis: Kit de ferramentas IA para contadores e consultores financeiros",
       de: "Kostenlos: KI-Toolkit fuer Buchhalter und Finanzberater",
     },
-    status: "coming-soon",
+    downloadUrl: "/downloads/10-AI-Tools-Every-Financial-Advisor-Should-Use-2027.pdf",
+    status: "active",
+    availableLocales: ["en"],
   },
   videos: [
     {
