@@ -3968,6 +3968,66 @@ export const sectorArticles: SectorArticles = {
 
   telehealth: [
     {
+      slug: "medbridge-vs-relias",
+      title: "MedBridge vs Relias (2027): Best Nursing Education Platform Compared",
+      excerpt: "Premium clinical CEUs vs enterprise compliance training — pricing, courses, and accreditation compared.",
+      type: "comparison",
+      translations: {
+        fr: { title: "MedBridge vs Relias (2027) : Meilleures plateformes formation infirmiere", excerpt: "Formation clinique premium vs compliance entreprise — prix, cours et accreditation compares." },
+        es: { title: "MedBridge vs Relias (2027): Mejores plataformas educacion enfermeria", excerpt: "Formacion clinica premium vs compliance empresarial — precios, cursos y acreditacion comparados." },
+        pt: { title: "MedBridge vs Relias (2027): Melhores plataformas educacao enfermagem", excerpt: "Formacao clinica premium vs compliance empresarial — precos, cursos e acreditacao comparados." },
+        de: { title: "MedBridge vs Relias (2027): Beste Pflegefortbildungsplattformen", excerpt: "Premium klinische Fortbildung vs Enterprise Compliance — Preise, Kurse und Akkreditierung." },
+      },
+    },
+    {
+      slug: "simplenursing-vs-boardvitals",
+      title: "SimpleNursing vs BoardVitals (2027): Best NCLEX Prep Compared",
+      excerpt: "Visual learning with mnemonics vs intensive question-bank drilling — pricing, content, and pass rates compared.",
+      type: "comparison",
+      translations: {
+        fr: { title: "SimpleNursing vs BoardVitals (2027) : Meilleure preparation NCLEX", excerpt: "Apprentissage visuel vs banque de questions intensive — prix, contenu et taux de reussite compares." },
+        es: { title: "SimpleNursing vs BoardVitals (2027): Mejor preparacion NCLEX", excerpt: "Aprendizaje visual vs banco de preguntas intensivo — precios, contenido y tasas de aprobacion." },
+        pt: { title: "SimpleNursing vs BoardVitals (2027): Melhor preparacao NCLEX", excerpt: "Aprendizagem visual vs banco de questoes intensivo — precos, conteudo e taxas de aprovacao." },
+        de: { title: "SimpleNursing vs BoardVitals (2027): Beste NCLEX-Vorbereitung", excerpt: "Visuelles Lernen vs intensive Fragendatenbank — Preise, Inhalte und Bestehensquoten." },
+      },
+    },
+    {
+      slug: "epic-vs-cerner",
+      title: "Epic vs Cerner/Oracle Health (2027): EMR Systems Compared for Nurses",
+      excerpt: "The two dominant EMR systems compared from the nursing perspective — documentation, mobile, and AI.",
+      type: "comparison",
+      translations: {
+        fr: { title: "Epic vs Cerner/Oracle Health (2027) : Systemes DME compares pour infirmiers", excerpt: "Les deux systemes DME dominants compares du point de vue infirmier — documentation, mobile et IA." },
+        es: { title: "Epic vs Cerner/Oracle Health (2027): Sistemas EMR comparados para enfermeros", excerpt: "Los dos sistemas EMR dominantes desde la perspectiva de enfermeria — documentacion, movil e IA." },
+        pt: { title: "Epic vs Cerner/Oracle Health (2027): Sistemas EMR comparados para enfermeiros", excerpt: "Os dois sistemas EMR dominantes na perspetiva de enfermagem — documentacao, movel e IA." },
+        de: { title: "Epic vs Cerner/Oracle Health (2027): EMR-Systeme fuer Pflegekraefte", excerpt: "Die zwei dominanten EMR-Systeme aus Pflegeperspektive — Dokumentation, Mobil und KI." },
+      },
+    },
+    {
+      slug: "nurse-scheduling-software-comparison",
+      title: "NurseGrid vs ShiftWizard (2027): Best Nurse Scheduling Software",
+      excerpt: "Free mobile app for nurses vs enterprise workforce management — shift swaps, compliance, and analytics.",
+      type: "comparison",
+      translations: {
+        fr: { title: "NurseGrid vs ShiftWizard (2027) : Meilleur logiciel planning infirmier", excerpt: "App mobile gratuite vs gestion d'effectifs enterprise — echanges de shifts et conformite." },
+        es: { title: "NurseGrid vs ShiftWizard (2027): Mejor software de programacion enfermeria", excerpt: "App movil gratuita vs gestion de personal enterprise — intercambio de turnos y cumplimiento." },
+        pt: { title: "NurseGrid vs ShiftWizard (2027): Melhor software agendamento enfermagem", excerpt: "App movel gratuita vs gestao de pessoal enterprise — troca de turnos e conformidade." },
+        de: { title: "NurseGrid vs ShiftWizard (2027): Beste Pflegedienstplanung", excerpt: "Kostenlose mobile App vs Enterprise Workforce Management — Schichttausch und Compliance." },
+      },
+    },
+    {
+      slug: "best-nursing-software-2027",
+      title: "Top 10 Best Nursing Software and Apps 2027: Complete Guide",
+      excerpt: "EMR, education, NCLEX prep, scheduling, clinical references — the essential stack for every nurse.",
+      type: "best-of",
+      translations: {
+        fr: { title: "Top 10 Meilleurs Logiciels et Apps pour Infirmiers 2027", excerpt: "DME, formation, preparation NCLEX, planning, references cliniques — le stack essentiel pour chaque infirmier." },
+        es: { title: "Top 10 Mejores Software y Apps para Enfermeros 2027", excerpt: "EMR, educacion, preparacion NCLEX, programacion, referencias clinicas — el stack esencial." },
+        pt: { title: "Top 10 Melhores Softwares e Apps para Enfermeiros 2027", excerpt: "EMR, educacao, preparacao NCLEX, agendamento, referencias clinicas — o stack essencial." },
+        de: { title: "Top 10 Beste Software und Apps fuer Pflegekraefte 2027", excerpt: "EMR, Fortbildung, NCLEX-Vorbereitung, Dienstplanung, klinische Referenzen — der essentielle Stack." },
+      },
+    },
+    {
       slug: "simplepractice-vs-therapynotes",
       title: "SimplePractice vs TherapyNotes (2026): Best for Therapists?",
       excerpt:
