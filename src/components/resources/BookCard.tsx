@@ -6,7 +6,7 @@ import ComingSoonBadge from "./ComingSoonBadge";
 
 interface Props {
   title: string;
-  asin: string;
+  asin?: string;
   status: "active" | "coming-soon";
   format?: string;
   coverImage?: string;
@@ -21,8 +21,10 @@ export default function BookCard({ title, asin, status, format, coverImage, buyL
   const [amazonUrl, setAmazonUrl] = useState<string>("");
 
   useEffect(() => {
-    const country = getVisitorCountry();
-    setAmazonUrl(buildAmazonUrl(asin, country));
+    if (asin) {
+      const country = getVisitorCountry();
+      setAmazonUrl(buildAmazonUrl(asin, country));
+    }
   }, [asin]);
 
   return (
