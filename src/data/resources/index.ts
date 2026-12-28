@@ -11,6 +11,7 @@ import restaurants from "./restaurants";
 import ecommerce from "./ecommerce";
 import financialAdvisors from "./financial-advisors";
 import entrepreneurs from "./entrepreneurs";
+import healthcare from "./healthcare";
 
 export const resourceSectors: ResourceSector[] = [
   legal,
@@ -21,6 +22,7 @@ export const resourceSectors: ResourceSector[] = [
   accounting,
   coaching,
   entrepreneurs,
+  healthcare,
   insurance,
   sales,
   restaurants,

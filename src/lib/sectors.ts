@@ -1466,6 +1466,51 @@ export const sectors: Sector[] = [
       },
     },
   },
+  {
+    slug: "healthcare",
+    name: "Healthcare Professionals",
+    tagline: "Scheduling, clinical tools, dictation & decision support",
+    description:
+      "Compare medical scheduling platforms, clinical decision support tools, voice dictation software, and practice management solutions for healthcare professionals.",
+    icon: "\u2695\uFE0F",
+    color: "bg-emerald-50 border-emerald-200 text-emerald-800",
+    tools: [
+      "Doctolib",
+      "Maiia",
+      "Zocdoc",
+      "Dragon Medical One",
+      "UpToDate",
+      "DynaMed",
+      "Weda",
+      "Monday.com",
+    ],
+    translations: {
+      es: {
+        name: "Profesionales de Salud",
+        tagline: "Citas, herramientas clinicas, dictado y soporte de decision",
+        description:
+          "Compara plataformas de citas medicas, herramientas de decision clinica, software de dictado y soluciones de gestion para profesionales de salud.",
+      },
+      fr: {
+        name: "Professionnels de Sante",
+        tagline: "Prise de RDV, outils cliniques, dictee et aide a la decision",
+        description:
+          "Comparez les plateformes de prise de RDV, outils d'aide a la decision clinique, logiciels de dictee et solutions de gestion pour professionnels de sante.",
+      },
+      pt: {
+        name: "Profissionais de Saude",
+        tagline: "Agendamento, ferramentas clinicas, ditado e suporte a decisao",
+        description:
+          "Compare plataformas de agendamento medico, ferramentas de decisao clinica, softwares de ditado e solucoes de gestao para profissionais de saude.",
+      },
+      de: {
+        name: "Gesundheitsfachkraefte",
+        tagline: "Terminplanung, klinische Tools, Diktat und Entscheidungshilfe",
+        description:
+          "Vergleichen Sie medizinische Terminplattformen, klinische Entscheidungshilfen, Diktiersoftware und Praxismanagement fuer Gesundheitsfachkraefte.",
+      },
+    },
+  },
 ];
 
 export function getSector(slug: string): Sector | undefined {

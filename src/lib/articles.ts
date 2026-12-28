@@ -574,6 +574,69 @@ export const sectorArticles: SectorArticles = {
     },
   ],
 
+  healthcare: [
+    {
+      slug: "doctolib-vs-maiia",
+      title: "Doctolib vs Maiia (2027): Best Medical Scheduling in France",
+      excerpt: "Market leader at ~135 EUR/month vs Cegedim challenger — which platform fits your medical practice?",
+      type: "comparison",
+      translations: {
+        fr: { title: "Doctolib vs Maiia (2027) : Meilleure Plateforme de RDV Medical", excerpt: "Leader du marche a ~135 EUR/mois vs challenger Cegedim. Quelle plateforme pour votre cabinet ?" },
+        es: { title: "Doctolib vs Maiia (2027): Mejor Agenda Medica en Francia", excerpt: "Lider del mercado a ~135 EUR/mes vs retador Cegedim. Cual plataforma para tu consulta?" },
+        pt: { title: "Doctolib vs Maiia (2027): Melhor Agendamento Medico na Franca", excerpt: "Lider do mercado a ~135 EUR/mes vs desafiante Cegedim. Qual plataforma para seu consultorio?" },
+        de: { title: "Doctolib vs Maiia (2027): Beste Arztterminplanung in Frankreich", excerpt: "Marktfuehrer bei ~135 EUR/Monat vs Cegedim-Herausforderer. Welche Plattform fuer Ihre Praxis?" },
+      },
+    },
+    {
+      slug: "dragon-medical-vs-nvoq",
+      title: "Dragon Medical One vs nVoq (2027): Best Medical Dictation",
+      excerpt: "Microsoft/Nuance industry standard at $79-99/month vs cloud-based alternative — accuracy and EHR integration compared.",
+      type: "comparison",
+      translations: {
+        fr: { title: "Dragon Medical One vs nVoq (2027) : Meilleure Dictee Medicale", excerpt: "Standard industriel Microsoft/Nuance a 79-99$/mois vs alternative cloud. Precision et integrations DPI comparees." },
+        es: { title: "Dragon Medical One vs nVoq (2027): Mejor Dictado Medico", excerpt: "Estandar industrial a $79-99/mes vs alternativa cloud. Precision e integraciones EHR comparadas." },
+        pt: { title: "Dragon Medical One vs nVoq (2027): Melhor Ditado Medico", excerpt: "Padrao industrial a $79-99/mes vs alternativa cloud. Precisao e integracoes PEP comparadas." },
+        de: { title: "Dragon Medical One vs nVoq (2027): Beste Medizinische Diktiersoftware", excerpt: "Industriestandard bei $79-99/Monat vs Cloud-Alternative. Genauigkeit und KIS-Integration verglichen." },
+      },
+    },
+    {
+      slug: "uptodate-vs-dynamed",
+      title: "UpToDate vs DynaMed (2027): Best Clinical Decision Support",
+      excerpt: "World #1 at $579/year vs EBSCO alternative with AI — evidence coverage, CME credits, and value compared.",
+      type: "comparison",
+      translations: {
+        fr: { title: "UpToDate vs DynaMed (2027) : Meilleure Aide a la Decision Clinique", excerpt: "Reference mondiale #1 a 579$/an vs alternative EBSCO avec IA. Couverture, credits DPC et valeur compares." },
+        es: { title: "UpToDate vs DynaMed (2027): Mejor Soporte de Decision Clinica", excerpt: "Referencia mundial #1 a $579/ano vs alternativa EBSCO con IA. Cobertura y valor comparados." },
+        pt: { title: "UpToDate vs DynaMed (2027): Melhor Suporte a Decisao Clinica", excerpt: "Referencia mundial #1 a $579/ano vs alternativa EBSCO com IA. Cobertura e valor comparados." },
+        de: { title: "UpToDate vs DynaMed (2027): Beste Klinische Entscheidungshilfe", excerpt: "Weltweite Referenz #1 bei $579/Jahr vs EBSCO-Alternative mit KI. Abdeckung und Wert verglichen." },
+      },
+    },
+    {
+      slug: "doctolib-vs-zocdoc",
+      title: "Doctolib vs Zocdoc (2027): EU vs US Medical Scheduling",
+      excerpt: "European leader (80M+ patients) vs American leader — two approaches to online medical booking compared.",
+      type: "comparison",
+      translations: {
+        fr: { title: "Doctolib vs Zocdoc (2027) : Prise de RDV EU vs US", excerpt: "Leader europeen (80M+ patients) vs leader americain. Deux approches de la reservation medicale comparees." },
+        es: { title: "Doctolib vs Zocdoc (2027): Citas Medicas UE vs EE.UU.", excerpt: "Lider europeo (80M+ pacientes) vs lider americano. Dos enfoques comparados." },
+        pt: { title: "Doctolib vs Zocdoc (2027): Agendamento Medico UE vs EUA", excerpt: "Lider europeu (80M+ pacientes) vs lider americano. Duas abordagens comparadas." },
+        de: { title: "Doctolib vs Zocdoc (2027): EU vs US Arztterminplanung", excerpt: "EU-Marktfuehrer (80M+ Patienten) vs US-Marktfuehrer. Zwei Ansaetze verglichen." },
+      },
+    },
+    {
+      slug: "best-healthcare-software-2027",
+      title: "Top 10 Best Software for Healthcare Professionals 2027",
+      excerpt: "Scheduling, dictation, clinical decision support, practice management, and telemedicine — the essential stack.",
+      type: "best-of",
+      translations: {
+        fr: { title: "Top 10 Meilleurs Logiciels pour Professionnels de Sante 2027", excerpt: "Prise de RDV, dictee, aide a la decision clinique, gestion de cabinet et telemedecine." },
+        es: { title: "Top 10 Mejores Software para Profesionales de Salud 2027", excerpt: "Citas, dictado, soporte de decision clinica, gestion de consulta y telemedicina." },
+        pt: { title: "Top 10 Melhores Softwares para Profissionais de Saude 2027", excerpt: "Agendamento, ditado, suporte a decisao clinica, gestao e telemedicina." },
+        de: { title: "Top 10 Beste Software fuer Gesundheitsfachkraefte 2027", excerpt: "Terminplanung, Diktat, klinische Entscheidungshilfe, Praxismanagement und Telemedizin." },
+      },
+    },
+  ],
+
   "real-estate": [
     {
       slug: "follow-up-boss-vs-kvcore",
