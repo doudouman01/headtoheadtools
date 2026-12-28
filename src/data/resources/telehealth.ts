@@ -31,6 +31,7 @@ const telehealth: ResourceSector = {
       asinPaperback: "B0HS44B416",
       status: "active",
       format: "Kindle + Paperback",
+      availableLocales: ["en"],
     },
   ],
   leadMagnet: {

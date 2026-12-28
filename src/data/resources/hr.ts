@@ -31,6 +31,7 @@ const hr: ResourceSector = {
       asinPaperback: "B0HRW2K2J8",
       status: "active",
       format: "Kindle + Paperback",
+      availableLocales: ["en"],
     },
   ],
   leadMagnet: {
