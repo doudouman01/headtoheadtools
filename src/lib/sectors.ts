@@ -1421,6 +1421,51 @@ export const sectors: Sector[] = [
       },
     },
   },
+  {
+    slug: "entrepreneurs",
+    name: "Entrepreneurs & Solopreneurs",
+    tagline: "Funnels, courses, CRM & all-in-one platforms",
+    description:
+      "Compare all-in-one business platforms, funnel builders, course creators, and project management tools for entrepreneurs and solopreneurs. Find the right stack to launch and grow your online business.",
+    icon: "\uD83D\uDE80",
+    color: "bg-amber-50 border-amber-200 text-amber-800",
+    tools: [
+      "ClickFunnels",
+      "Systeme.io",
+      "Kajabi",
+      "Monday.com",
+      "Notion",
+      "WordPress",
+      "AWeber",
+      "Dubsado",
+    ],
+    translations: {
+      es: {
+        name: "Emprendedores y Solopreneurs",
+        tagline: "Embudos, cursos, CRM y plataformas todo-en-uno",
+        description:
+          "Compara plataformas todo-en-uno, creadores de embudos, plataformas de cursos y herramientas de gestion de proyectos para emprendedores y solopreneurs.",
+      },
+      fr: {
+        name: "Entrepreneurs et Solopreneurs",
+        tagline: "Tunnels de vente, cours, CRM et plateformes tout-en-un",
+        description:
+          "Comparez les plateformes tout-en-un, createurs de tunnels, plateformes de cours et outils de gestion de projet pour entrepreneurs et solopreneurs.",
+      },
+      pt: {
+        name: "Empreendedores e Solopreneurs",
+        tagline: "Funis, cursos, CRM e plataformas tudo-em-um",
+        description:
+          "Compare plataformas tudo-em-um, criadores de funis, plataformas de cursos e ferramentas de gestao de projetos para empreendedores e solopreneurs.",
+      },
+      de: {
+        name: "Unternehmer und Solopreneure",
+        tagline: "Funnels, Kurse, CRM und All-in-One-Plattformen",
+        description:
+          "Vergleichen Sie All-in-One-Plattformen, Funnel-Builder, Kursplattformen und Projektmanagement-Tools fuer Unternehmer und Solopreneure.",
+      },
+    },
+  },
 ];
 
 export function getSector(slug: string): Sector | undefined {
