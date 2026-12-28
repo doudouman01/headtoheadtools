@@ -8818,3 +8818,120 @@ registerArticleContent({
     { question: "Vale la pena DealCheck?", answer: "El plan gratuito permite analizar deals. El Pro a $14.99/mes es excelente para inversores activos." },
   ],
 });
+
+// real-estate/hektor-vs-apimo
+registerArticleContent({
+  locale: "es",
+  sectorSlug: "real-estate",
+  articleSlug: "hektor-vs-apimo",
+  title: "Hektor vs Apimo (2027): Mejor software inmobiliario para agencias francesas",
+  description: "Hektor vs Apimo: precios, funcionalidades, portales y cumplimiento normativo para agencias inmobiliarias comparados.",
+  h1: "Hektor vs Apimo (2027)",
+  subtitle: "El lider de las agencias independientes francesas frente al CRM internacional con precios transparentes.",
+  date: "2026-12-27",
+  readTime: "12 min de lectura",
+  sectorName: "Inmobiliario",
+  shortTitle: "Hektor vs Apimo",
+  verdict: {
+    toolA: { icon: "🏠", toolName: "Hektor", reasons: ["Agencia independiente en Francia", "Cumplimiento normativo es prioridad", "Mayor base instalada y ecosistema", "Soporte y comunidad solidos"] },
+    toolB: { icon: "🌍", toolName: "Apimo", reasons: ["Precios transparentes y publicados", "Clientela internacional", "Descripciones de anuncios con IA multilingue", "Inmobiliaria de lujo o prestigio"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🏠 Hektor",
+    toolBHeader: "🌍 Apimo",
+    rows: [
+      { feature: "Precio inicial", toolA: "79 EUR/mes (sin IVA)", toolB: "59 EUR/mes (Starter)", winner: "b" },
+      { feature: "Plan CRM + IA", toolA: "Incluido (presupuesto)", toolB: "89 EUR/mes (CRM AI)", winner: "b" },
+      { feature: "Plan premium", toolA: "Presupuesto", toolB: "139 EUR/mes (CRM AI+)" },
+      { feature: "Portales", toolA: "SeLoger, LeBonCoin + FR", toolB: "250+ mundiales", winner: "b" },
+      { feature: "Multilingue", toolA: "Solo frances", toolB: "15+ idiomas", winner: "b" },
+      { feature: "Base usuarios", toolA: "8.000+ agencias", toolB: "Prestigio e internacional", winner: "a" },
+      { feature: "Soporte", toolA: "Equipo amplio", toolB: "Equipo reducido", winner: "a" },
+      { feature: "Ideal para", toolA: "Agencias independientes FR", toolB: "Agencias internacionales/lujo" },
+    ],
+  },
+  sections: [
+    { title: "Hektor: lider de agencias independientes", paragraphs: ["Hektor de La Boite Immo es el software mas usado por agencias independientes en Francia, con mas de 8.000 agencias y 45.000 profesionales. Cubre todo el ciclo de transaccion: gestion de inmuebles, mandatos, matching automatico, difusion en portales franceses y firma electronica."] },
+    { title: "Apimo: precios transparentes y alcance global", paragraphs: ["Apimo de Apiwork (Cannes) publica sus precios: Starter 59 EUR/mes, CRM AI 89 EUR/mes, CRM AI+ 139 EUR/mes. Soporta 15+ idiomas y 250+ portales mundiales, ideal para agencias con clientes internacionales o de lujo. Su IA genera descripciones en multiples idiomas."] },
+    { title: "Comparacion directa", paragraphs: ["Hektor gana en conformidad regulatoria francesa y base instalada. Apimo gana en transparencia de precios, alcance internacional y funciones IA. Para una agencia domestica francesa, Hektor es la opcion segura. Para lo internacional, Apimo."] },
+  ],
+  who: {
+    toolA: { icon: "🏠", title: "Elija Hektor si:", items: ["Agencia independiente en Francia", "Prioridad en normativa francesa", "Ecosistema y soporte amplios", "Solucion integrada"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🌍", title: "Elija Apimo si:", items: ["Precios transparentes", "Clientes internacionales", "IA para anuncios multilingues", "Lujo o prestigio"], colorClass: "bg-teal-50 border-teal-200" },
+  },
+  finalVerdict: {
+    text: "Hektor es la opcion segura para agencias francesas domesticas. Apimo es ideal para agencias internacionales o de lujo con precios transparentes.",
+    recommendation: "Solicite demos a ambos y compare presupuestos reales para su configuracion.",
+  },
+  faq: [
+    { question: "Puede Hektor gestionar anuncios internacionales?", answer: "Hektor esta disenado para el mercado frances. Para anuncios internacionales, Apimo es mejor opcion con 250+ portales mundiales." },
+    { question: "Apimo cumple con la normativa francesa?", answer: "Si. Apimo gestiona mandatos, diagnosticos y documentos legales con su modulo Clap.legal." },
+    { question: "Cual es mas barato?", answer: "Hektor desde 79 EUR/mes (sin IVA), Apimo desde 59 EUR/mes. El precio final de Hektor depende del presupuesto personalizado." },
+  ],
+});
+
+// real-estate/hektor-vs-modelo
+registerArticleContent({
+  locale: "es",
+  sectorSlug: "real-estate",
+  articleSlug: "hektor-vs-modelo",
+  title: "Hektor vs Modelo (2027): Agencia independiente vs red de mandatarios",
+  description: "Hektor vs Modelo (ex-Netty): precios, gestion de red y cual elegir segun su modelo de agencia inmobiliaria.",
+  h1: "Hektor vs Modelo (2027)",
+  subtitle: "El lider de agencias independientes vs la suite multi-actividad de Septeo para redes de mandatarios.",
+  date: "2026-12-27",
+  readTime: "11 min de lectura",
+  sectorName: "Inmobiliario",
+  shortTitle: "Hektor vs Modelo",
+  verdict: {
+    toolA: { icon: "🏠", toolName: "Hektor", reasons: ["Agencia independiente 1-15 agentes", "Precio de inicio publicado", "Estabilidad y comunidad amplia", "Cumplimiento normativo frances"] },
+    toolB: { icon: "🔗", toolName: "Modelo", reasons: ["Red de mandatarios o franquicia", "Transaccion + gestion + sindico", "50+ agentes en multiples sedes", "Escalabilidad y gestion de red"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🏠 Hektor",
+    toolBHeader: "🔗 Modelo",
+    rows: [
+      { feature: "Precio", toolA: "79 EUR/mes (sin IVA)", toolB: "Presupuesto", winner: "a" },
+      { feature: "Multi-actividad", toolA: "Solo transaccion", toolB: "Transaccion + gestion + sindico", winner: "b" },
+      { feature: "Gestion red", toolA: "No", toolB: "Integrada", winner: "b" },
+      { feature: "Prueba gratis", toolA: "No", toolB: "Si", winner: "b" },
+      { feature: "Resenas", toolA: "Positivas", toolB: "Mixtas (problemas email 2026)", winner: "a" },
+      { feature: "Ideal para", toolA: "Agencias independientes", toolB: "Redes y franquicias" },
+    ],
+  },
+  sections: [
+    { title: "Hektor: agencias independientes", paragraphs: ["Hektor de La Boite Immo es el software mas usado por agencias independientes en Francia. Precio desde 79 EUR/mes, enfocado en transacciones: matching, portales, mandatos y cumplimiento normativo."] },
+    { title: "Modelo: redes de mandatarios", paragraphs: ["Modelo de Septeo (ex-Netty + Rodacom) cubre transaccion, gestion de alquiler y sindico. Disenado para redes como Keller Williams France. Precios por usuario y lote, solo por presupuesto."] },
+    { title: "Eleccion por modelo de negocio", paragraphs: ["Agencia independiente: Hektor. Red de mandatarios o multi-actividad: Modelo. Atencion a los problemas de email reportados en Modelo a mediados de 2026."] },
+  ],
+  who: {
+    toolA: { icon: "🏠", title: "Elija Hektor si:", items: ["Agencia independiente", "Transaccion enfocada", "Estabilidad probada", "1-15 agentes"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🔗", title: "Elija Modelo si:", items: ["Red de mandatarios", "Multi-actividad", "50+ agentes", "Escalabilidad"], colorClass: "bg-purple-50 border-purple-200" },
+  },
+  finalVerdict: {
+    text: "Hektor para agencias independientes. Modelo para redes de mandatarios y multi-actividad.",
+    recommendation: "Solicite demos a ambos editores.",
+  },
+  faq: [
+    { question: "Que paso con Netty?", answer: "Netty fue adquirido por Septeo y fusionado con Rodacom para formar Modelo Office." },
+    { question: "Puede Hektor gestionar una red?", answer: "No. Hektor no tiene gestion de red, comisiones multi-nivel ni reporting de franquicia." },
+    { question: "Los problemas de email de Modelo estan resueltos?", answer: "Contacte con Septeo directamente para el estado actual de su infraestructura de email." },
+  ],
+});
+
+// real-estate/sellsy-vs-pipedrive-immobilier
+registerArticleContent({ locale: "es", sectorSlug: "real-estate", articleSlug: "sellsy-vs-pipedrive-immobilier", title: "Sellsy vs Pipedrive Inmobiliario (2027): CRM frances vs especialista en pipeline", description: "Sellsy vs Pipedrive para inmobiliarias: precios, facturacion y gestion de pipeline comparados.", h1: "Sellsy vs Pipedrive Inmobiliario (2027)", subtitle: "CRM frances todo-en-uno con facturacion vs especialista internacional en pipeline de ventas.", date: "2026-12-27", readTime: "11 min de lectura", sectorName: "Inmobiliario", shortTitle: "Sellsy vs Pipedrive", verdict: { toolA: { icon: "🇫🇷", toolName: "Sellsy", reasons: ["CRM + facturacion en uno", "Conformidad e-facturacion", "Datos en Francia", "Factura a clientes"] }, toolB: { icon: "🔧", toolName: "Pipedrive", reasons: ["Pipeline de ventas", "CRM mas asequible", "350+ integraciones", "Ya tiene facturacion aparte"] } }, comparisonTable: { toolAHeader: "🇫🇷 Sellsy", toolBHeader: "🔧 Pipedrive", rows: [ { feature: "Precio", toolA: "25 EUR/usuario/mes", toolB: "14 EUR/usuario/mes", winner: "b" }, { feature: "Facturacion", toolA: "Nativa", toolB: "No", winner: "a" }, { feature: "Pipeline", toolA: "Bueno", toolB: "Excelente", winner: "b" }, { feature: "Integraciones", toolA: "Basicas", toolB: "350+", winner: "b" }, { feature: "Datos", toolA: "Francia", toolB: "US/UE", winner: "a" }, { feature: "Ideal para", toolA: "Agentes que facturan", toolB: "Pipeline puro" } ] }, sections: [ { title: "Comparacion", paragraphs: ["Sellsy: CRM + facturacion frances conforme (25 EUR/usuario/mes). Pipedrive: pipeline puro a 14 EUR/usuario/mes con 350+ integraciones. Ninguno tiene funciones inmobiliarias dedicadas."] } ], who: { toolA: { icon: "🇫🇷", title: "Sellsy si:", items: ["Factura a clientes", "E-facturacion", "Datos en Francia"], colorClass: "bg-blue-50 border-blue-200" }, toolB: { icon: "🔧", title: "Pipedrive si:", items: ["Pipeline puro", "Precio minimo", "Muchas integraciones"], colorClass: "bg-orange-50 border-orange-200" } }, finalVerdict: { text: "Sellsy para CRM + facturacion. Pipedrive para pipeline puro y asequible.", recommendation: "Ambos ofrecen prueba gratuita." }, faq: [ { question: "Puede Sellsy reemplazar un CRM inmobiliario?", answer: "No completamente. Gestiona contactos y facturacion pero no portales ni mandatos." } ] });
+
+// real-estate/monday-crm-vs-hubspot-immobilier
+registerArticleContent({ locale: "es", sectorSlug: "real-estate", articleSlug: "monday-crm-vs-hubspot-immobilier", title: "Monday CRM vs HubSpot Inmobiliario (2027): Flexibilidad vs potencia de marketing", description: "Monday CRM vs HubSpot para inmobiliarias: precios, automatizacion y workflows comparados.", h1: "Monday CRM vs HubSpot Inmobiliario (2027)", subtitle: "Plataforma de workflows personalizables vs gigante del marketing automation.", date: "2026-12-27", readTime: "11 min de lectura", sectorName: "Inmobiliario", shortTitle: "Monday CRM vs HubSpot", verdict: { toolA: { icon: "📋", toolName: "Monday CRM", reasons: ["Workflows personalizados", "Gestion de proyectos", "3-10 usuarios asequible", "Tableros visuales"] }, toolB: { icon: "📈", toolName: "HubSpot", reasons: ["Generacion de leads", "CRM gratis", "Landing pages y SEO", "Escalabilidad"] } }, comparisonTable: { toolAHeader: "📋 Monday", toolBHeader: "📈 HubSpot", rows: [ { feature: "Precio", toolA: "12 EUR/usuario/mes", toolB: "Gratis (2 usuarios)" }, { feature: "Marketing", toolA: "Basico", toolB: "Avanzado", winner: "b" }, { feature: "Workflows", toolA: "Extremo", toolB: "Bueno", winner: "a" }, { feature: "Integraciones", toolA: "200+", toolB: "1.000+", winner: "b" }, { feature: "Ideal para", toolA: "Workflows a medida", toolB: "Lead generation" } ] }, sections: [ { title: "Comparacion", paragraphs: ["Monday CRM: workflows personalizables desde 12 EUR/mes. HubSpot: marketing automation con CRM gratuito. Ninguno reemplaza un software inmobiliario dedicado."] } ], who: { toolA: { icon: "📋", title: "Monday si:", items: ["Workflows a medida", "Proyectos", "Equipo mediano"], colorClass: "bg-violet-50 border-violet-200" }, toolB: { icon: "📈", title: "HubSpot si:", items: ["Lead generation", "Gratis para empezar", "Marketing integrado"], colorClass: "bg-orange-50 border-orange-200" } }, finalVerdict: { text: "Monday para workflows. HubSpot para marketing y leads.", recommendation: "HubSpot gratis. Monday prueba 14 dias." }, faq: [ { question: "Es el CRM gratuito de HubSpot realmente gratis?", answer: "Si. Contactos (1.000), deals, email tracking y formularios para 2 usuarios sin limite de tiempo." } ] });
+
+// real-estate/meilleurs-logiciels-immobiliers-france-2027
+registerArticleContent({ locale: "es", sectorSlug: "real-estate", articleSlug: "meilleurs-logiciels-immobiliers-france-2027", title: "Top 10 Mejores Software Inmobiliarios en Francia 2027", description: "Ranking de los 10 mejores softwares para agentes inmobiliarios en Francia: Hektor, Apimo, Modelo y mas.", h1: "Top 10 Software Inmobiliario Francia 2027", subtitle: "Desde CRMs inmobiliarios dedicados hasta plataformas generalistas. Todo clasificado con precios actuales.", date: "2026-12-27", readTime: "15 min de lectura", sectorName: "Inmobiliario", shortTitle: "Top 10 Inmobiliario Francia", verdict: {
+    toolA: { icon: "🏠", toolName: "Software dedicado", reasons: ["Portales", "Mandatos", "Normativa", "Matching"] },
+    toolB: { icon: "🔧", toolName: "CRM generalista", reasons: ["Marketing", "Pipeline", "Facturacion", "Integraciones"] },
+  },
+  comparisonTable: { toolAHeader: "Herramienta", toolBHeader: "Detalles", rows: [ { feature: "1. Hektor", toolA: "Dedicado", toolB: "79 EUR/mes — Independientes" }, { feature: "2. Apimo", toolA: "Dedicado", toolB: "59 EUR/mes — Internacional" }, { feature: "3. Modelo", toolA: "Dedicado", toolB: "Presupuesto — Redes" }, { feature: "6. Sellsy", toolA: "Generalista", toolB: "25 EUR/usuario — Facturacion" }, { feature: "7. Pipedrive", toolA: "Generalista", toolB: "14 EUR/usuario — Pipeline" }, { feature: "9. HubSpot", toolA: "Generalista", toolB: "Gratis — Marketing" } ] }, sections: [ { title: "El mercado frances", paragraphs: ["Francia tiene un mercado de software inmobiliario dividido entre herramientas dedicadas (Hektor, Apimo, Modelo) y CRMs generalistas (Sellsy, Pipedrive, Monday, HubSpot). Las primeras cubren portales, mandatos y normativa. Las segundas cubren pipeline, marketing y facturacion."] } ], who: {
+    toolA: { icon: "🏠", title: "Dedicado si:", items: ["Transaccion inmobiliaria", "Portales", "Mandatos", "Matching"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🔧", title: "Generalista si:", items: ["Marketing", "Pipeline", "Facturacion", "Workflows"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: { text: "Empiece por una herramienta dedicada, anada un CRM generalista si necesita marketing o facturacion.", recommendation: "Solicite demos a 2-3 editores antes de comprometerse." }, faq: [ { question: "Necesito un CRM inmobiliario dedicado?", answer: "Si su actividad es la transaccion con portales y mandatos, si. Un CRM generalista funciona como complemento." } ] });

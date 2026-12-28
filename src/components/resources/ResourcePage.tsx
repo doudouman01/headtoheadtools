@@ -89,11 +89,13 @@ export default function ResourcePage({ data, locale, dict }: Props) {
               {data.books.map((book, i) => {
                   const isAvailable = !book.availableLocales || book.availableLocales.includes(locale);
                   const effectiveStatus = isAvailable ? book.status : "coming-soon";
+                  const localeAsin = book.asinByLocale?.[locale];
+                  const resolvedAsin = localeAsin?.kindle ?? book.asin;
                   return (
                     <BookCard
                       key={i}
                       title={book.title[locale] ?? book.title.en}
-                      asin={book.asin}
+                      asin={resolvedAsin}
                       status={effectiveStatus}
                       format={book.format}
                       coverImage={isAvailable ? book.coverImage : undefined}
@@ -113,12 +115,14 @@ export default function ResourcePage({ data, locale, dict }: Props) {
         {(() => {
           const lmAvailable = !data.leadMagnet.availableLocales || data.leadMagnet.availableLocales.includes(locale);
           const lmEffectiveStatus = lmAvailable ? data.leadMagnet.status : "coming-soon";
-          if (data.leadMagnet.downloadUrl && lmAvailable) {
+          const rawDl = data.leadMagnet.downloadUrl;
+          const resolvedDl = typeof rawDl === "object" ? (rawDl[locale] ?? rawDl.en) : rawDl;
+          if (resolvedDl && lmAvailable) {
             return (
               <LeadCaptureForm
                 sector={data.sector}
-                source="lead-magnet"
-                downloadUrl={lmEffectiveStatus === "active" ? data.leadMagnet.downloadUrl : undefined}
+                source={`lead-magnet${locale !== "en" ? `-${locale}` : ""}`}
+                downloadUrl={lmEffectiveStatus === "active" ? resolvedDl : undefined}
                 locale={locale}
                 guideName={data.leadMagnet.guideName?.[locale] ?? data.leadMagnet.guideName?.en}
               />

@@ -62,6 +62,41 @@ const articles = [
     type: "best-of" as const,
   },
   {
+    slug: "sellsy-vs-pipedrive-immobilier",
+    title: "Sellsy vs Pipedrive for Real Estate (2027): French CRM vs Pipeline Specialist",
+    excerpt:
+      "Sellsy vs Pipedrive for real estate: pricing, invoicing, pipeline management, and which generalist CRM fits French agencies.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "monday-crm-vs-hubspot-immobilier",
+    title: "Monday CRM vs HubSpot for Real Estate (2027): Workflow Flexibility vs Marketing Power",
+    excerpt:
+      "Monday CRM vs HubSpot for real estate agents: pricing, marketing automation, and which CRM fits modern agencies.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "meilleurs-logiciels-immobiliers-france-2027",
+    title: "10 Best Real Estate Software in France 2027 (Ranked)",
+    excerpt:
+      "Top 10 real estate software for French agents: Hektor, Apimo, Modelo, Sellsy, Pipedrive, Monday, HubSpot and more ranked.",
+    type: "best-of" as const,
+  },
+  {
+    slug: "hektor-vs-modelo",
+    title: "Hektor vs Modelo (2027): Independent Agency vs Mandataire Network Software",
+    excerpt:
+      "Hektor vs Modelo (ex-Netty) compared: pricing, network management, and which fits independent agencies vs mandataire networks.",
+    type: "comparison" as const,
+  },
+  {
+    slug: "hektor-vs-apimo",
+    title: "Hektor vs Apimo (2027): Best Real Estate Software for French Agencies",
+    excerpt:
+      "France's two leading real estate CRMs compared on pricing, features, compliance, and international reach.",
+    type: "comparison" as const,
+  },
+  {
     slug: "best-real-estate-software-2027",
     title: "10 Best Real Estate Software Tools for 2027 (Ranked)",
     excerpt:

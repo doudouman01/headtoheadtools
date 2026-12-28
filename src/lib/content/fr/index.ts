@@ -9950,3 +9950,343 @@ registerArticleContent({
     { question: "DealCheck vaut-il le coup ?", answer: "Le plan gratuit permet d'analyser des deals. Le Pro a 14,99 $/mois est excellent pour les investisseurs actifs." },
   ],
 });
+
+// ============================================================
+// real-estate/hektor-vs-apimo
+// ============================================================
+registerArticleContent({
+  locale: "fr",
+  sectorSlug: "real-estate",
+  articleSlug: "hektor-vs-apimo",
+  title: "Hektor vs Apimo (2027) : Quel logiciel immobilier choisir ?",
+  description: "Hektor vs Apimo : tarifs, fonctionnalites, diffusion portails et conformite compares pour les agents immobiliers.",
+  h1: "Hektor vs Apimo (2027) : Le comparatif complet pour agents immobiliers",
+  subtitle: "Le leader des agences independantes face au CRM international aux tarifs transparents. Lequel est fait pour votre agence ?",
+  date: "2026-12-27",
+  readTime: "12 min de lecture",
+  sectorName: "Immobilier",
+  shortTitle: "Hektor vs Apimo",
+  verdict: {
+    toolA: { icon: "🏠", toolName: "Hektor", reasons: ["Vous etes une agence independante en France", "La conformite reglementaire est votre priorite (carte T, registre des mandats)", "Vous voulez le logiciel le plus repandu avec un large ecosysteme", "Vous recherchez un accompagnement et une communaute solides"] },
+    toolB: { icon: "🌍", toolName: "Apimo", reasons: ["Vous voulez des tarifs transparents et publies", "Vous travaillez avec une clientele internationale", "Vous avez besoin de descriptions d'annonces generees par l'IA en plusieurs langues", "Vous etes specialise dans l'immobilier de prestige ou de luxe"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🏠 Hektor",
+    toolBHeader: "🌍 Apimo",
+    rows: [
+      { feature: "Prix de depart", toolA: "79 EUR HT/mois", toolB: "59 EUR/mois (Starter)", winner: "b" },
+      { feature: "Formule CRM + IA", toolA: "Inclus (sur devis)", toolB: "89 EUR/mois (CRM AI)", winner: "b" },
+      { feature: "Formule premium", toolA: "Sur devis", toolB: "139 EUR/mois (CRM AI+)" },
+      { feature: "Transparence tarifaire", toolA: "Prix d'entree seulement", toolB: "Grille complete publiee", winner: "b" },
+      { feature: "Diffusion portails", toolA: "SeLoger, LeBonCoin, Bien'ici + FR", toolB: "250+ portails dans le monde", winner: "b" },
+      { feature: "IA", toolA: "Rapprochement automatique", toolB: "Redaction annonces + photos IA", winner: "b" },
+      { feature: "Signature electronique", toolA: "Interkab Solutions", toolB: "Clap.legal inclus", winner: "tie" },
+      { feature: "Multilingue", toolA: "Francais uniquement", toolB: "15+ langues", winner: "b" },
+      { feature: "App mobile", toolA: "Oui", toolB: "Oui (iOS + Android)", winner: "tie" },
+      { feature: "Base installee", toolA: "8 000+ agences, 45K pros", toolB: "Prestige et international", winner: "a" },
+      { feature: "Support", toolA: "Large equipe, formation", toolB: "Equipe plus reduite", winner: "a" },
+      { feature: "Siege", toolA: "Hyeres, France", toolB: "Cannes, France" },
+    ],
+  },
+  sections: [
+    { title: "Hektor : le leader des agences independantes francaises", paragraphs: [
+      "Hektor est le produit phare de La Boite Immo, societe basee a Hyeres qui s'est imposee comme le fournisseur de reference des agences immobilieres independantes en France. Avec plus de 8 000 agences et 45 000 professionnels sur sa plateforme, Hektor est le logiciel de transaction le plus utilise chez les independants.",
+      "La plateforme couvre l'ensemble du cycle de transaction : gestion des biens et des mandats, rapprochement automatique acquereurs-biens, diffusion sur les portails majeurs (SeLoger, LeBonCoin, Bien'ici, LogicImmo), gestion documentaire et conformite reglementaire. Hektor s'integre a Interkab Solutions pour la signature electronique et le registre des mandats numerique.",
+      "Ses forces : une base installee massive qui genere un ecosysteme solide (mises a jour regulieres, formation, support reactif), une conformite profonde avec la loi Alur, la gestion de la carte T et des diagnostics, et un moteur de rapprochement eprouve par des annees d'utilisation. Ses limites : des tarifs opaques au-dela du prix d'entree de 79 EUR HT/mois, pas d'essai gratuit, une interface exclusivement francophone et pas d'API publique.",
+    ] },
+    { title: "Apimo : tarifs transparents et vocation internationale", paragraphs: [
+      "Apimo est developpe par Apiwork, une societe cannoise qui se positionne comme le CRM immobilier international aux tarifs publies. Dans un marche ou la quasi-totalite des editeurs francais fonctionnent sur devis, Apimo affiche sa grille complete : un plan Starter a 59 EUR/mois, CRM AI a 89 EUR/mois et CRM AI+ a 139 EUR/mois.",
+      "La plateforme excelle dans les environnements multilingues et multidevises. L'interface prend en charge plus de 15 langues et les annonces sont diffusees vers plus de 250 portails dans le monde, ce qui en fait le choix naturel des agences qui travaillent avec des acquereurs internationaux ou qui operent sur plusieurs pays. L'IA integree genere des descriptions d'annonces en plusieurs langues et ameliore les photos des biens.",
+      "Ses forces : une transparence tarifaire rare dans le secteur, 250+ portails internationaux, l'IA pour la redaction et le traitement photo, Clap.legal pour la signature electronique et le reseau inter-agences Apimarket. Ses limites : une base installee plus reduite en France, tres peu d'integrations tierces, et une ambiguite sur les prix HT/TTC.",
+    ] },
+    { title: "Comparaison par critere : les 5 points cles", paragraphs: [
+      "Ergonomie : Apimo propose une interface plus moderne et intuitive. Hektor, plus complet, peut sembler dense pour les nouveaux utilisateurs. Avantage Apimo.",
+      "Fonctionnalites metier et conformite : les deux gerent les mandats, le rapprochement, la diffusion et la conformite reglementaire francaise. Hektor va plus loin dans la conformite avec Interkab Solutions. Apimo contre-attaque avec l'IA et les 250 portails internationaux. Avantage Hektor pour la conformite pure, Apimo pour l'international.",
+      "Tarifs et rapport qualite-prix : Apimo publie tout, Hektor impose un devis. Pour une agence mono-bureau, le CRM AI d'Apimo a 89 EUR/mois offre une valeur claire sans surprise. Pour les agences de plus grande taille, Hektor peut etre plus avantageux en volume. Avantage Apimo pour la transparence.",
+      "Support et formation : Hektor beneficie d'une equipe support plus large et d'un ecosysteme de formation bien rode. Apimo offre un support correct mais avec une equipe plus reduite. Avantage Hektor.",
+      "Integrations : aucun des deux ne brille par ses integrations tierces. Hektor fonctionne dans l'ecosysteme La Boite Immo (Interkab, Oskar, sites agences). Apimo a Apimarket et Clap.legal/Clap.show integres. Pour une agence qui a besoin de connecter des outils marketing externes, aucun n'est ideal. Egalite.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏠", title: "Choisissez Hektor si :", items: ["Vous etes une agence independante en France et voulez le leader du marche", "La conformite reglementaire est votre priorite absolue (carte T, registre des mandats, loi Alur)", "Vous valorisez une large communaute d'utilisateurs et un support eprouve", "Vous voulez un ecosysteme integre (sites web, signatures, registre)"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🌍", title: "Choisissez Apimo si :", items: ["Vous voulez des tarifs transparents et publies sans surprise", "Vous travaillez avec des acquereurs internationaux ou operez a l'etranger", "Vous voulez des descriptions d'annonces generees par l'IA en plusieurs langues", "Vous etes specialise dans l'immobilier de prestige ou de luxe"], colorClass: "bg-teal-50 border-teal-200" },
+  },
+  finalVerdict: {
+    text: "Pour l'agence independante francaise concentree sur le marche domestique, Hektor reste le choix sur avec la plus grande base installee et les fonctionnalites de conformite les plus profondes. Pour les agences avec une clientele internationale ou celles qui en ont assez des devis opaques, Apimo offre une alternative convaincante avec des tarifs publies et de vraies capacites multilingues.",
+    recommendation: "Les deux sont des solutions solides et francaises. Si vous hesitez, commencez par demander une demo a chacun et comparez les tarifs reels pour votre configuration.",
+  },
+  promos: [
+    { type: "book", title: "Allez plus loin : maitrisez l'IA pour votre activite immobiliere", description: "IA Express — Agents Immobiliers fournit 50 prompts prets a l'emploi, 5 workflows complets et des etudes de cas pour la conversion de leads, le marketing immobilier et l'analyse de marche.", links: [{ label: "Edition Kindle", url: "https://www.amazon.fr/dp/B0HJDN4Y2Q?tag=mypagematch-21", primary: true }, { label: "Edition Brochee", url: "https://www.amazon.fr/dp/B0HJFD4569?tag=mypagematch-21" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
+  faq: [
+    { question: "Hektor peut-il gerer des annonces internationales ?", answer: "Hektor est concu pour le marche francais. Il diffuse sur les portails francais (SeLoger, LeBonCoin, Bien'ici) mais ne propose pas de capacites multilingues. Pour l'international, Apimo est le meilleur choix." },
+    { question: "Apimo est-il conforme a la reglementation immobiliere francaise ?", answer: "Oui. Apimo gere la conformite francaise : gestion des mandats, suivi des diagnostics et generation de documents juridiques via son module Clap.legal. C'est une solution pleinement conforme pour les agences francaises." },
+    { question: "Lequel est le moins cher : Hektor ou Apimo ?", answer: "Hektor affiche un prix de depart de 79 EUR HT/mois, tandis qu'Apimo demarre a 59 EUR/mois (Starter) et 89 EUR/mois (CRM AI). Mais le prix final d'Hektor depend d'un devis personnalise qui peut varier significativement." },
+    { question: "Peut-on migrer de Hektor vers Apimo (ou inversement) ?", answer: "Les deux plateformes proposent des outils d'import, mais la migration entre CRM immobiliers specialises necessite generalement un effort manuel pour les photos, les documents de mandat et les criteres de rapprochement. Contactez le support de la plateforme cible pour une evaluation." },
+    { question: "Hektor ou Apimo pour un reseau de mandataires ?", answer: "Aucun des deux n'est specifiquement concu pour les reseaux de mandataires. Pour ce cas d'usage, Modelo de Septeo (ex-Netty) est plus couramment utilise par des reseaux comme Keller Williams France et eXp France." },
+  ],
+});
+
+// ============================================================
+// real-estate/hektor-vs-modelo
+// ============================================================
+registerArticleContent({
+  locale: "fr",
+  sectorSlug: "real-estate",
+  articleSlug: "hektor-vs-modelo",
+  title: "Hektor vs Modelo (2027) : Agence independante vs reseau de mandataires",
+  description: "Hektor vs Modelo (ex-Netty) : tarifs, gestion de reseau et quel logiciel choisir selon votre modele d'agence.",
+  h1: "Hektor vs Modelo (2027) : Le comparatif pour choisir votre logiciel immobilier",
+  subtitle: "Le leader des independants face a la suite multi-metiers de Septeo pour les reseaux de mandataires. Deux philosophies, deux publics.",
+  date: "2026-12-27",
+  readTime: "11 min de lecture",
+  sectorName: "Immobilier",
+  shortTitle: "Hektor vs Modelo",
+  verdict: {
+    toolA: { icon: "🏠", toolName: "Hektor", reasons: ["Vous etes une agence independante de 1 a 15 negociateurs", "Vous voulez un prix de depart affiche et un outil concentre sur la transaction", "Vous valorisez la stabilite et une large communaute d'utilisateurs", "La conformite reglementaire francaise est votre priorite"] },
+    toolB: { icon: "🔗", toolName: "Modelo", reasons: ["Vous gerez un reseau de mandataires ou une franchise", "Vous avez besoin de transaction + gestion locative + syndic dans un seul outil", "Vous gerez 50+ agents sur plusieurs sites", "L'evolutivite et la gestion de reseau sont vos priorites"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🏠 Hektor",
+    toolBHeader: "🔗 Modelo",
+    rows: [
+      { feature: "Prix de depart", toolA: "79 EUR HT/mois", toolB: "Sur devis uniquement", winner: "a" },
+      { feature: "Modele tarifaire", toolA: "Base publiee + devis extras", toolB: "Par utilisateur + par lot, 100% sur mesure" },
+      { feature: "Marche cible", toolA: "Agences independantes (1-15 agents)", toolB: "Reseaux, franchises, multi-agences" },
+      { feature: "Multi-activite", toolA: "Transaction uniquement", toolB: "Transaction + gestion locative + syndic", winner: "b" },
+      { feature: "Gestion de reseau", toolA: "Non prevu pour les reseaux", toolB: "Integree (commissions, reporting reseau)", winner: "b" },
+      { feature: "Essai gratuit", toolA: "Non (demo uniquement)", toolB: "Oui", winner: "b" },
+      { feature: "Avis utilisateurs", toolA: "Generalement positifs", toolB: "Mitiges (problemes email mi-2026)", winner: "a" },
+      { feature: "Editeur", toolA: "La Boite Immo (Hyeres)", toolB: "Septeo (Strasbourg)" },
+    ],
+  },
+  sections: [
+    { title: "Hektor : le choix simple pour l'agence independante", paragraphs: [
+      "Hektor, c'est le logiciel que la majorite des agences independantes francaises utilisent. Avec plus de 8 000 agences clientes, La Boite Immo a construit un outil concentre sur un seul metier : la transaction immobiliere. Prix de depart affiche a 79 EUR HT/mois, rapprochement automatique acquereurs-biens, diffusion portails (SeLoger, LeBonCoin, Bien'ici), gestion des mandats et conformite reglementaire (carte T, loi Alur, registre des mandats).",
+      "Ses forces : un produit stable et eprouve, une communaute large, un support reactif et une conformite reglementaire profonde. Ses limites : pas de gestion locative ni de syndic, pas de gestion de reseau type mandataire, pas d'essai gratuit, et des tarifs qui restent opaques au-dela du prix d'entree.",
+    ] },
+    { title: "Modelo : la suite multi-metiers pour les reseaux", paragraphs: [
+      "Modelo est la marque CRM immobilier de Septeo, nee de la fusion de Netty et Rodacom. Contrairement a Hektor qui se concentre sur la transaction, Modelo couvre trois metiers : la transaction, la gestion locative et le syndic. C'est le choix naturel des reseaux de mandataires comme Keller Williams France ou eXp France, qui ont besoin d'integrer des centaines d'agents independants dans une plateforme unique.",
+      "Ses forces : multi-activite complete, gestion de reseau integree (commissions, reporting, suivi des agents), tarification evolutive par utilisateur et par lot, et un essai gratuit disponible. Ses limites : aucun tarif publie (tout est sur devis), des problemes de fiabilite email rapportes par des utilisateurs mi-2026, une complexite superieure pour les agences simples, et une transition Netty-Modelo qui a seme la confusion dans le marche.",
+    ] },
+    { title: "Le point cle : votre modele d'activite decide tout", paragraphs: [
+      "Le choix entre Hektor et Modelo ne se fait pas sur les fonctionnalites mais sur votre modele d'activite. Si vous etes une agence independante de 1 a 15 negociateurs concentree sur la transaction, Hektor est le choix eprouve. Si vous gerez un reseau de mandataires, une franchise ou une structure multi-activite (transaction + gestion locative + syndic), Modelo est l'outil concu pour ca.",
+      "Un point de vigilance sur Modelo : les avis utilisateurs de mi-2026 font etat de pannes email de plusieurs semaines, un probleme critique pour un logiciel de gestion immobiliere. Renseignez-vous sur l'etat actuel de leur infrastructure avant de vous engager.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏠", title: "Choisissez Hektor si :", items: ["Vous etes une agence independante de 1 a 15 negociateurs", "Vous voulez un outil concentre sur la transaction avec un prix de depart affiche", "Vous valorisez la stabilite et une communaute large", "La conformite reglementaire francaise (carte T, loi Alur) est prioritaire"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🔗", title: "Choisissez Modelo si :", items: ["Vous gerez un reseau de mandataires ou une franchise", "Vous avez besoin de transaction + gestion locative + syndic", "Vous gerez 50+ agents sur plusieurs sites", "L'evolutivite et le reporting reseau sont vos priorites"], colorClass: "bg-purple-50 border-purple-200" },
+  },
+  finalVerdict: {
+    text: "Pour l'agence independante standard, Hektor est le choix eprouve et fiable. Pour les reseaux de mandataires et les structures multi-activite, Modelo est l'outil specialise, malgre des preoccupations recentes sur la fiabilite qu'il convient de surveiller.",
+    recommendation: "Demandez une demo aux deux editeurs. Si vous etes un reseau, demandez aussi des references clients recentes a Septeo.",
+  },
+  promos: [
+    { type: "book", title: "Allez plus loin : maitrisez l'IA pour votre activite immobiliere", description: "IA Express — Agents Immobiliers fournit 50 prompts prets a l'emploi, 5 workflows complets et des etudes de cas pour transformer votre agence avec l'intelligence artificielle.", links: [{ label: "Edition Kindle", url: "https://www.amazon.fr/dp/B0HJDN4Y2Q?tag=mypagematch-21", primary: true }, { label: "Edition Brochee", url: "https://www.amazon.fr/dp/B0HJFD4569?tag=mypagematch-21" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
+  faq: [
+    { question: "Qu'est devenu Netty ?", answer: "Netty a ete rachete par Septeo et fusionne avec Rodacom pour former Modelo. Le produit s'appelle desormais Modelo Office." },
+    { question: "Hektor peut-il gerer un reseau de mandataires ?", answer: "Non. Hektor n'est pas concu pour la gestion de reseau. Il manque les outils de suivi multi-niveaux, de commissions et de reporting reseau necessaires aux mandataires." },
+    { question: "Modelo est-il plus cher que Hektor ?", answer: "Ca depend de votre configuration. Modelo facture par utilisateur et par lot. Hektor demarre a 79 EUR HT/mois. Sans devis Modelo, la comparaison directe est impossible." },
+    { question: "Les problemes email de Modelo sont-ils resolus ?", answer: "Plusieurs avis utilisateurs de juin 2026 rapportent des pannes email de plusieurs semaines. Contactez Septeo directement pour connaitre l'etat actuel de leur infrastructure." },
+  ],
+});
+
+// ============================================================
+// real-estate/sellsy-vs-pipedrive-immobilier
+// ============================================================
+registerArticleContent({
+  locale: "fr",
+  sectorSlug: "real-estate",
+  articleSlug: "sellsy-vs-pipedrive-immobilier",
+  title: "Sellsy vs Pipedrive Immobilier (2027) : CRM francais vs specialiste du pipeline",
+  description: "Sellsy vs Pipedrive pour agents immobiliers : tarifs, facturation, pipeline et quel CRM generaliste choisir.",
+  h1: "Sellsy vs Pipedrive pour l'Immobilier (2027)",
+  subtitle: "Le CRM francais tout-en-un avec facturation integree face au specialiste international du pipeline de vente. Lequel pour votre agence ?",
+  date: "2026-12-27",
+  readTime: "11 min de lecture",
+  sectorName: "Immobilier",
+  shortTitle: "Sellsy vs Pipedrive",
+  verdict: {
+    toolA: { icon: "🇫🇷", toolName: "Sellsy", reasons: ["Vous avez besoin de CRM + facturation dans un seul outil", "La conformite e-facturation (facturation electronique) vous concerne", "Vous voulez vos donnees hebergees en France", "Vous facturez des prestations de conseil ou de gestion"] },
+    toolB: { icon: "🔧", toolName: "Pipedrive", reasons: ["Le suivi des deals et le pipeline sont votre priorite", "Vous cherchez le CRM le plus abordable", "Vous avez besoin de 350+ integrations", "Vous avez deja un outil de facturation separe"] },
+  },
+  comparisonTable: {
+    toolAHeader: "🇫🇷 Sellsy",
+    toolBHeader: "🔧 Pipedrive",
+    rows: [
+      { feature: "Prix de depart", toolA: "25 EUR/utilisateur/mois (Essentials)", toolB: "14 EUR/utilisateur/mois (Lite)", winner: "b" },
+      { feature: "Milieu de gamme", toolA: "50 EUR/utilisateur/mois (Advanced)", toolB: "39 EUR/utilisateur/mois (Growth)" },
+      { feature: "Facturation integree", toolA: "Oui (native, e-facturation)", toolB: "Non", winner: "a" },
+      { feature: "E-facturation 2026", toolA: "Plateforme agreee DGFiP", toolB: "Non applicable", winner: "a" },
+      { feature: "Pipeline", toolA: "Bon", toolB: "Excellent (force principale)", winner: "b" },
+      { feature: "Integrations", toolA: "Stripe, PayPal, Mailchimp, Slack", toolB: "350+ (Zapier, Make, etc.)", winner: "b" },
+      { feature: "Hebergement donnees", toolA: "France", toolB: "US/UE (variable)", winner: "a" },
+      { feature: "Fonctions immobilieres", toolA: "Aucune (generaliste)", toolB: "Aucune (generaliste)" },
+      { feature: "Ideal pour", toolA: "Agents qui facturent leurs clients", toolB: "Agents focuses sur le suivi des deals" },
+    ],
+  },
+  sections: [
+    { title: "Sellsy : le tout-en-un francais", paragraphs: [
+      "Sellsy combine CRM, facturation et tresorerie dans un seul outil, avec la conformite e-facturation (plateforme agreee DGFiP). Donnees hebergees en France, support francais. A partir de 25 EUR/utilisateur/mois. Ideal pour les agents qui facturent des prestations de conseil, de gestion ou des commissions.",
+      "Ses limites : plus cher que Pipedrive a l'entree (25 vs 14 EUR), pas de fonctionnalites immobilieres (ni diffusion portails, ni gestion des mandats), engagement annuel obligatoire, et courbe d'apprentissage liee a la richesse fonctionnelle.",
+    ] },
+    { title: "Pipedrive : le specialiste du pipeline", paragraphs: [
+      "Pipedrive est un CRM de vente pur, utilise par plus de 100 000 entreprises. Son pipeline visuel est le meilleur du marche. A 14 EUR/utilisateur/mois (Lite), c'est le CRM generaliste le plus abordable. 350+ integrations, app mobile excellente, support chat 24/7.",
+      "Ses limites : pas de facturation (il faut un outil separe pour la conformite e-facturation), pas de plan gratuit, pas de fonctionnalites immobilieres, et des add-ons payants (LeadBooster, Campaigns : 13 a 41 EUR/mois chacun).",
+    ] },
+    { title: "Le verdict par usage", paragraphs: [
+      "Si vous facturez vos clients (conseil, gestion, commissions) : Sellsy vous fait economiser un abonnement supplementaire. Si vous ne facturez pas directement et cherchez un pur CRM de vente : Pipedrive est moins cher et son pipeline est superieur.",
+      "IMPORTANT : ni Sellsy ni Pipedrive ne sont des logiciels immobiliers. Ils ne gerent pas la diffusion portails, les mandats ni le rapprochement acquereurs. Pour ces fonctions, combinez-les avec un outil metier comme Hektor ou Apimo.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🇫🇷", title: "Choisissez Sellsy si :", items: ["Vous facturez vos clients directement", "La conformite e-facturation est importante", "Vous voulez vos donnees en France", "Vous preferez un seul outil CRM + facturation"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🔧", title: "Choisissez Pipedrive si :", items: ["Le pipeline de vente est votre priorite", "Vous cherchez le CRM le moins cher", "Vous avez deja un outil de facturation", "Vous avez besoin de nombreuses integrations"], colorClass: "bg-orange-50 border-orange-200" },
+  },
+  finalVerdict: {
+    text: "Sellsy est le meilleur choix pour les agents qui facturent leurs clients et veulent CRM + facturation en un seul outil francais conforme. Pipedrive est le choix optimal pour un CRM de vente pur, abordable et puissant.",
+    recommendation: "Les deux proposent des essais gratuits : testez celui qui correspond a votre besoin principal.",
+  },
+  promos: [
+    { type: "book", title: "Allez plus loin : maitrisez l'IA pour votre activite", description: "IA Express — Agents Immobiliers : 50 prompts, 5 workflows et des etudes de cas pour transformer votre agence avec l'IA.", links: [{ label: "Edition Kindle", url: "https://www.amazon.fr/dp/B0HJDN4Y2Q?tag=mypagematch-21", primary: true }, { label: "Edition Brochee", url: "https://www.amazon.fr/dp/B0HJFD4569?tag=mypagematch-21" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
+  faq: [
+    { question: "Sellsy peut-il remplacer un logiciel immobilier ?", answer: "Non completement. Sellsy gere les contacts, deals et la facturation mais n'a pas de diffusion portails ni de gestion des mandats. Il fonctionne mieux en complement d'un outil metier." },
+    { question: "Pipedrive est-il conforme a la facturation electronique ?", answer: "Non. Pipedrive est un CRM, pas un outil de facturation. Pour la conformite e-facturation, vous avez besoin d'une plateforme agreee comme Sellsy, Pennylane ou Tiime." },
+    { question: "Lequel est le mieux pour un agent seul ?", answer: "Pipedrive a 14 EUR/mois est le plus economique pour un agent qui a deja un outil de facturation. Si vous avez aussi besoin de facturer, Sellsy a 25 EUR/mois combine les deux." },
+  ],
+});
+
+// ============================================================
+// real-estate/monday-crm-vs-hubspot-immobilier
+// ============================================================
+registerArticleContent({
+  locale: "fr",
+  sectorSlug: "real-estate",
+  articleSlug: "monday-crm-vs-hubspot-immobilier",
+  title: "Monday CRM vs HubSpot Immobilier (2027) : Flexibilite vs puissance marketing",
+  description: "Monday CRM vs HubSpot pour agents immobiliers : tarifs, marketing, workflows et quel CRM choisir.",
+  h1: "Monday CRM vs HubSpot pour l'Immobilier (2027)",
+  subtitle: "Une plateforme de workflows personnalisables face au geant du marketing automation. Lequel pour votre agence moderne ?",
+  date: "2026-12-27",
+  readTime: "11 min de lecture",
+  sectorName: "Immobilier",
+  shortTitle: "Monday CRM vs HubSpot",
+  verdict: {
+    toolA: { icon: "📋", toolName: "Monday CRM", reasons: ["Vous voulez construire des workflows sur mesure", "Vous avez aussi besoin de gestion de projets", "Vous avez 3 a 10 collaborateurs et cherchez un tarif abordable par utilisateur", "Vous preferez les tableaux visuels aux interfaces CRM classiques"] },
+    toolB: { icon: "📈", toolName: "HubSpot", reasons: ["La generation de leads et le marketing inbound sont vos priorites", "Vous voulez un CRM gratuit pour demarrer", "Vous avez besoin de landing pages, SEO et email marketing integres", "Vous prevoyez de scaler vers une grande equipe"] },
+  },
+  comparisonTable: {
+    toolAHeader: "📋 Monday CRM",
+    toolBHeader: "📈 HubSpot",
+    rows: [
+      { feature: "Prix de depart", toolA: "12 EUR/utilisateur/mois", toolB: "Gratuit (2 utilisateurs)" },
+      { feature: "Plan Pro", toolA: "28 EUR/utilisateur/mois", toolB: "90 EUR/mois (Starter)" },
+      { feature: "Plan gratuit", toolA: "Non (essai 14 jours)", toolB: "Oui (genereux)", winner: "b" },
+      { feature: "Marketing automation", toolA: "Basique (via integrations)", toolB: "Avance (natif)", winner: "b" },
+      { feature: "Landing pages", toolA: "Non", toolB: "Oui (integre)", winner: "b" },
+      { feature: "Personnalisation workflows", toolA: "Extreme (tableaux visuels)", toolB: "Bonne (dans le cadre)", winner: "a" },
+      { feature: "Gestion de projets", toolA: "Oui (integre)", toolB: "Basique", winner: "a" },
+      { feature: "Integrations", toolA: "200+", toolB: "1 000+", winner: "b" },
+      { feature: "Fonctions immobilieres", toolA: "Aucune", toolB: "Aucune" },
+    ],
+  },
+  sections: [
+    { title: "Monday CRM : construisez votre propre systeme", paragraphs: [
+      "Monday CRM n'est pas un CRM traditionnel mais une plateforme de gestion du travail avec des fonctionnalites CRM. Son systeme de tableaux visuels permet de construire exactement le workflow dont vous avez besoin : un tableau pour les leads, un pour les mandats, un pour les visites, un pour les signatures. A partir de 12 EUR/utilisateur/mois.",
+      "Ses forces : personnalisation extreme, gestion de projets integree, interface visuelle intuitive, automatisations no-code puissantes. Ses limites : pas de marketing automation natif, pas de lead scoring, configuration initiale necessaire, pas de fonctionnalites immobilieres.",
+    ] },
+    { title: "HubSpot : la machine a generer des leads", paragraphs: [
+      "HubSpot est la plateforme de marketing inbound la plus populaire au monde, avec un CRM gratuit veritablement utile (jusqu'a 2 utilisateurs, 1 000 contacts). Sa force : landing pages, outils SEO, sequences email, scoring de leads et gestion des reseaux sociaux integres.",
+      "Ses forces : plan gratuit genereux, marketing automation avance, 1 000+ integrations, scoring de leads natif. Ses limites : cher a partir du plan Starter (90 EUR/mois), les meilleures fonctionnalites marketing sont dans les plans payants, complexe pour les petites equipes, pas de facturation ni de fonctionnalites immobilieres.",
+    ] },
+    { title: "Le choix depend de votre strategie", paragraphs: [
+      "Si votre priorite est d'attirer des leads en ligne (SEO, landing pages, email marketing) : HubSpot est imbattable. Si votre priorite est d'organiser votre travail avec des workflows sur mesure : Monday CRM est plus flexible et plus abordable par utilisateur.",
+      "Rappel : ni Monday CRM ni HubSpot ne sont des logiciels immobiliers. Pour la diffusion portails, la gestion des mandats et la conformite reglementaire, vous avez toujours besoin d'un outil metier comme Hektor, Apimo ou Modelo.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "📋", title: "Choisissez Monday CRM si :", items: ["Vous voulez des workflows personnalises", "Vous gerez aussi des projets (renovations, campagnes)", "Equipe de 3-10 personnes, budget maitrise", "Interface visuelle preferee"], colorClass: "bg-violet-50 border-violet-200" },
+    toolB: { icon: "📈", title: "Choisissez HubSpot si :", items: ["La generation de leads est prioritaire", "Vous voulez demarrer gratuitement", "Vous avez besoin de landing pages et SEO integres", "Vous prevoyez de scaler significativement"], colorClass: "bg-orange-50 border-orange-200" },
+  },
+  finalVerdict: {
+    text: "Monday CRM pour les agences qui veulent construire leurs propres workflows avec un budget maitrise. HubSpot pour celles qui misent sur la generation de leads et le marketing inbound.",
+    recommendation: "HubSpot est gratuit pour commencer. Monday propose un essai de 14 jours. Testez les deux.",
+  },
+  promos: [
+    { type: "book", title: "Maitrisez l'IA pour votre agence immobiliere", description: "IA Express — Agents Immobiliers : prompts, workflows et etudes de cas pour integrer l'IA dans votre quotidien.", links: [{ label: "Edition Kindle", url: "https://www.amazon.fr/dp/B0HJDN4Y2Q?tag=mypagematch-21", primary: true }, { label: "Edition Brochee", url: "https://www.amazon.fr/dp/B0HJFD4569?tag=mypagematch-21" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
+  faq: [
+    { question: "Monday CRM peut-il remplacer un logiciel immobilier ?", answer: "Non completement. Monday excelle en gestion de workflows mais n'a pas de diffusion portails ni de gestion des mandats." },
+    { question: "Le CRM gratuit de HubSpot est-il vraiment gratuit ?", answer: "Oui. Le plan gratuit inclut gestion des contacts (1 000), suivi des deals, tracking email et formulaires pour 2 utilisateurs, sans limite de temps." },
+    { question: "Lequel est le mieux pour une equipe de 5 agents ?", answer: "Monday CRM a environ 60-140 EUR/mois pour 5 utilisateurs est plus abordable que les plans payants de HubSpot. Si le marketing automation n'est pas necessaire, Monday offre un meilleur rapport qualite-prix." },
+  ],
+});
+
+// ============================================================
+// real-estate/meilleurs-logiciels-immobiliers-france-2027
+// ============================================================
+registerArticleContent({
+  locale: "fr",
+  sectorSlug: "real-estate",
+  articleSlug: "meilleurs-logiciels-immobiliers-france-2027",
+  title: "Top 10 Meilleurs Logiciels Immobiliers en France 2027",
+  description: "Classement des 10 meilleurs logiciels pour agents immobiliers en France : Hektor, Apimo, Modelo, Sellsy, Pipedrive et plus.",
+  h1: "Les 10 Meilleurs Logiciels pour Agents Immobiliers en France (2027)",
+  subtitle: "Des logiciels metier dedies aux CRM generalistes adaptes. Tout classe avec les tarifs actuels, les forces et le profil ideal pour chaque outil.",
+  date: "2026-12-27",
+  readTime: "15 min de lecture",
+  sectorName: "Immobilier",
+  shortTitle: "Top 10 Logiciels Immobiliers",
+  verdict: {
+    toolA: { icon: "🏠", toolName: "Logiciel metier", reasons: ["Diffusion portails", "Gestion des mandats", "Conformite reglementaire", "Rapprochement acquereurs"] },
+    toolB: { icon: "🔧", toolName: "CRM generaliste", reasons: ["Marketing automation", "Pipeline de vente", "Facturation integree", "Integrations tierces"] },
+  },
+  comparisonTable: {
+    toolAHeader: "Outil",
+    toolBHeader: "Details",
+    rows: [
+      { feature: "1. Hektor", toolA: "Logiciel metier", toolB: "79 EUR HT/mois — Agences independantes" },
+      { feature: "2. Apimo", toolA: "Logiciel metier", toolB: "59 EUR/mois (Starter) — International/luxe" },
+      { feature: "3. Modelo", toolA: "Logiciel metier", toolB: "Sur devis — Reseaux mandataires" },
+      { feature: "4. Adapt Immo", toolA: "Logiciel metier", toolB: "Sur devis — Multi-activite" },
+      { feature: "5. Realty", toolA: "Logiciel metier", toolB: "Sur devis — Promoteurs/VEFA" },
+      { feature: "6. Sellsy", toolA: "CRM generaliste", toolB: "25 EUR/utilisateur/mois — CRM + facturation" },
+      { feature: "7. Pipedrive", toolA: "CRM generaliste", toolB: "14 EUR/utilisateur/mois — Pipeline de vente" },
+      { feature: "8. Monday CRM", toolA: "CRM generaliste", toolB: "12 EUR/utilisateur/mois — Workflows sur mesure" },
+      { feature: "9. HubSpot", toolA: "CRM generaliste", toolB: "Gratuit (2 utilisateurs) — Marketing inbound" },
+      { feature: "10. Odoo", toolA: "ERP + CRM", toolB: "Gratuit (1 app) — ERP open-source complet" },
+    ],
+  },
+  sections: [
+    { title: "Les logiciels metier : le coeur de votre activite", paragraphs: [
+      "Hektor (La Boite Immo, Hyeres) est le leader inconteste des agences independantes francaises avec 8 000+ clients. A partir de 79 EUR HT/mois, il couvre la transaction, le rapprochement, la diffusion portails et la conformite reglementaire complete (carte T, loi Alur, registre des mandats). Apimo (Apiwork, Cannes) se distingue par ses tarifs publies (Starter 59 EUR, CRM AI 89 EUR, CRM AI+ 139 EUR/mois), son IA pour les annonces et ses 250+ portails internationaux.",
+      "Modelo (Septeo, ex-Netty) est le choix des reseaux de mandataires avec sa suite multi-metiers (transaction + gestion locative + syndic). Adapt Immo rivalise sur le segment multi-activite. Realty cible les promoteurs et la vente en VEFA.",
+    ] },
+    { title: "Les CRM generalistes : complementaires ou autonomes", paragraphs: [
+      "Sellsy (La Rochelle) est le seul a combiner CRM et facturation conforme (plateforme DGFiP agreee), ideal pour les agents qui facturent. Pipedrive offre le meilleur pipeline de vente du marche a 14 EUR/mois. Monday CRM permet de construire des workflows sur mesure a 12 EUR/mois. HubSpot propose un CRM gratuit puissant avec marketing automation integre.",
+      "IMPORTANT : aucun CRM generaliste ne remplace un logiciel immobilier metier. Ils ne gerent pas la diffusion sur SeLoger/LeBonCoin, les mandats ni la conformite carte T. Utilisez-les en complement d'un outil metier, ou seuls si votre activite est davantage orientee conseil et services.",
+    ] },
+    { title: "Quel outil pour quel profil ?", paragraphs: [
+      "Agent independant / micro-agence : Hektor ou Apimo Starter + HubSpot gratuit ou Pipedrive. Agence 3-15 negociateurs : Hektor (sur devis multi-utilisateurs) ou Apimo CRM AI. Reseau de mandataires / franchise : Modelo (Septeo). Promoteur / VEFA : Realty. Agent qui facture ses clients : Sellsy en complement d'un outil metier.",
+    ] },
+  ],
+  who: {
+    toolA: { icon: "🏠", title: "Logiciel metier si :", items: ["Transaction immobiliere", "Diffusion portails", "Mandats et carte T", "Rapprochement automatique"], colorClass: "bg-blue-50 border-blue-200" },
+    toolB: { icon: "🔧", title: "CRM generaliste si :", items: ["Marketing et leads", "Pipeline de vente", "Facturation", "Workflows personnalises"], colorClass: "bg-green-50 border-green-200" },
+  },
+  finalVerdict: {
+    text: "Le marche francais du logiciel immobilier offre des solutions pour chaque profil. L'erreur la plus courante est de choisir un CRM generaliste seul en pensant qu'il remplacera un logiciel metier. Commencez par un outil metier (Hektor, Apimo ou Modelo selon votre structure), puis ajoutez un CRM generaliste si vous avez besoin de marketing, facturation ou workflows avances.",
+    recommendation: "Demandez des demos a 2-3 editeurs de votre categorie avant de vous engager. Verifiez les tarifs reels : les prix affiches sont souvent des prix d'entree.",
+  },
+  promos: [
+    { type: "book", title: "Le guide complet pour integrer l'IA dans votre agence", description: "IA Express — Agents Immobiliers : 50 prompts, 5 workflows et des etudes de cas pour gagner 15 heures par semaine grace a l'intelligence artificielle.", links: [{ label: "Edition Kindle", url: "https://www.amazon.fr/dp/B0HJDN4Y2Q?tag=mypagematch-21", primary: true }, { label: "Edition Brochee", url: "https://www.amazon.fr/dp/B0HJFD4569?tag=mypagematch-21" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
+  faq: [
+    { question: "Faut-il un logiciel immobilier dedie ou un CRM generaliste suffit ?", answer: "Si votre activite repose sur la transaction avec diffusion portails, gestion des mandats et conformite reglementaire (carte T, loi Alur), vous avez besoin d'un outil metier. Un CRM generaliste fonctionne en complement pour le marketing, la facturation ou le pipeline." },
+    { question: "Quelle est l'option la moins chere pour un agent seul ?", answer: "Le CRM gratuit de HubSpot pour demarrer. Pour un outil metier, Apimo Starter a 59 EUR/mois est le plus abordable avec des tarifs publies. Hektor demarre a 79 EUR HT/mois." },
+    { question: "Qu'en est-il de la facturation electronique obligatoire ?", answer: "Depuis septembre 2026, toutes les entreprises assujetties a la TVA doivent pouvoir recevoir des factures electroniques. Les PME devront en emettre a partir de septembre 2027. Parmi les outils listes, seul Sellsy est une plateforme agreee DGFiP qui gere ca nativement." },
+  ],
+});

@@ -466,6 +466,126 @@ export const sectorArticles: SectorArticles = {
       },
     },
     {
+      slug: "sellsy-vs-pipedrive-immobilier",
+      title: "Sellsy vs Pipedrive for Real Estate (2027): French CRM vs Pipeline Specialist",
+      excerpt: "Sellsy vs Pipedrive for real estate: pricing, invoicing, and pipeline management compared for French agencies.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Sellsy vs Pipedrive Immobilier (2027) : CRM francais vs specialiste du pipeline",
+          excerpt: "Sellsy vs Pipedrive pour agents immobiliers : tarifs, facturation, pipeline et quel CRM generaliste choisir.",
+        },
+        es: {
+          title: "Sellsy vs Pipedrive Inmobiliario (2027): CRM frances vs especialista en pipeline",
+          excerpt: "Sellsy vs Pipedrive para inmobiliarias: precios, facturacion y gestion de pipeline comparados.",
+        },
+        pt: {
+          title: "Sellsy vs Pipedrive Imobiliario (2027): CRM frances vs especialista em pipeline",
+          excerpt: "Sellsy vs Pipedrive para imobiliarias: precos, faturacao e gestao de pipeline comparados.",
+        },
+        de: {
+          title: "Sellsy vs Pipedrive Immobilien (2027): Franzoesisches CRM vs Pipeline-Spezialist",
+          excerpt: "Sellsy vs Pipedrive fuer Immobilien: Preise, Rechnungsstellung und Pipeline-Management im Vergleich.",
+        },
+      },
+    },
+    {
+      slug: "monday-crm-vs-hubspot-immobilier",
+      title: "Monday CRM vs HubSpot for Real Estate (2027): Workflow Flexibility vs Marketing Power",
+      excerpt: "Monday CRM vs HubSpot for real estate: pricing, marketing automation, and pipeline management compared.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Monday CRM vs HubSpot Immobilier (2027) : Flexibilite vs puissance marketing",
+          excerpt: "Monday CRM vs HubSpot pour agents immobiliers : tarifs, marketing, workflows et quel CRM choisir.",
+        },
+        es: {
+          title: "Monday CRM vs HubSpot Inmobiliario (2027): Flexibilidad vs potencia de marketing",
+          excerpt: "Monday CRM vs HubSpot para inmobiliarias: precios, automatizacion de marketing y workflows comparados.",
+        },
+        pt: {
+          title: "Monday CRM vs HubSpot Imobiliario (2027): Flexibilidade vs poder de marketing",
+          excerpt: "Monday CRM vs HubSpot para imobiliarias: precos, automacao de marketing e workflows comparados.",
+        },
+        de: {
+          title: "Monday CRM vs HubSpot Immobilien (2027): Workflow-Flexibilitaet vs Marketing-Power",
+          excerpt: "Monday CRM vs HubSpot fuer Immobilien: Preise, Marketing-Automatisierung und Workflows im Vergleich.",
+        },
+      },
+    },
+    {
+      slug: "meilleurs-logiciels-immobiliers-france-2027",
+      title: "10 Best Real Estate Software in France 2027 (Ranked)",
+      excerpt: "Top 10 real estate software for French agents: Hektor, Apimo, Modelo, Sellsy, Pipedrive and more ranked.",
+      type: "best-of",
+      translations: {
+        fr: {
+          title: "Top 10 Meilleurs Logiciels Immobiliers en France 2027",
+          excerpt: "Classement des 10 meilleurs logiciels pour agents immobiliers en France : Hektor, Apimo, Modelo, Sellsy, Pipedrive et plus.",
+        },
+        es: {
+          title: "Top 10 Mejores Software Inmobiliarios en Francia 2027",
+          excerpt: "Ranking de los 10 mejores softwares para agentes inmobiliarios en Francia: Hektor, Apimo, Modelo y mas.",
+        },
+        pt: {
+          title: "Top 10 Melhores Softwares Imobiliarios na Franca 2027",
+          excerpt: "Ranking dos 10 melhores softwares para corretores de imoveis na Franca: Hektor, Apimo, Modelo e mais.",
+        },
+        de: {
+          title: "Top 10 Beste Immobiliensoftware in Frankreich 2027",
+          excerpt: "Ranking der 10 besten Immobiliensoftwares in Frankreich: Hektor, Apimo, Modelo, Sellsy und mehr.",
+        },
+      },
+    },
+    {
+      slug: "hektor-vs-modelo",
+      title: "Hektor vs Modelo (2027): Independent Agency vs Mandataire Network Software",
+      excerpt: "Hektor vs Modelo (ex-Netty) compared: pricing, network management, and which fits independent agencies vs mandataire networks.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Hektor vs Modelo (2027) : Agence independante vs reseau de mandataires",
+          excerpt: "Hektor vs Modelo (ex-Netty) : tarifs, gestion de reseau et quel logiciel choisir selon votre modele d'agence.",
+        },
+        es: {
+          title: "Hektor vs Modelo (2027): Agencia independiente vs red de mandatarios",
+          excerpt: "Hektor vs Modelo (ex-Netty): precios, gestion de red y cual elegir segun su modelo de agencia.",
+        },
+        pt: {
+          title: "Hektor vs Modelo (2027): Agencia independente vs rede de mandatarios",
+          excerpt: "Hektor vs Modelo (ex-Netty): precos, gestao de rede e qual escolher segundo o seu modelo de agencia.",
+        },
+        de: {
+          title: "Hektor vs Modelo (2027): Unabhaengige Agentur vs Makler-Netzwerk",
+          excerpt: "Hektor vs Modelo (ex-Netty): Preise, Netzwerkmanagement und welche Software zu Ihrem Geschaeftsmodell passt.",
+        },
+      },
+    },
+    {
+      slug: "hektor-vs-apimo",
+      title: "Hektor vs Apimo (2027): Best Real Estate Software for French Agencies",
+      excerpt: "France's two leading real estate CRMs compared on pricing, features, compliance, and international reach.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Hektor vs Apimo (2027) : Quel logiciel immobilier choisir ?",
+          excerpt: "Hektor ou Apimo : tarifs, fonctionnalites, diffusion portails et conformite compares pour les agents immobiliers francais.",
+        },
+        es: {
+          title: "Hektor vs Apimo (2027): Mejor software inmobiliario para agencias francesas",
+          excerpt: "Hektor vs Apimo comparados: precios, funcionalidades, portales y cumplimiento normativo para agencias inmobiliarias.",
+        },
+        pt: {
+          title: "Hektor vs Apimo (2027): Melhor software imobiliario para agencias francesas",
+          excerpt: "Hektor vs Apimo comparados: precos, funcionalidades, portais e conformidade para agencias imobiliarias.",
+        },
+        de: {
+          title: "Hektor vs Apimo (2027): Beste Immobiliensoftware fuer franzoesische Agenturen",
+          excerpt: "Hektor vs Apimo im Vergleich: Preise, Funktionen, Portalverteilung und Compliance fuer Immobilienagenturen.",
+        },
+      },
+    },
+    {
       slug: "best-real-estate-software-2027",
       title: "10 Best Real Estate Software Tools for 2027 (Ranked)",
       excerpt:

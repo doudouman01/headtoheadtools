@@ -11,6 +11,7 @@ export interface ResourceBook {
   title: Record<string, string>;
   asin: string;
   asinPaperback?: string;
+  asinByLocale?: Record<string, { kindle: string; paperback?: string }>;
   status: "active" | "coming-soon";
   coverImage?: string;
   format?: string;
@@ -22,7 +23,7 @@ export interface ResourceLeadMagnet {
   status: "active" | "coming-soon";
   availableLocales?: string[];
   brevoFormId?: string;
-  downloadUrl?: string;
+  downloadUrl?: string | Record<string, string>;
   guideName?: Record<string, string>;
 }
 
