@@ -29,6 +29,7 @@ const accounting: ResourceSector = {
       },
       asin: "B0HNNXQQ5Y",
       asinPaperback: "B0HNJ5SRJS",
+      coverImage: "/images/resources/financial-advisors-cover.png",
       status: "active",
       format: "Kindle + Paperback",
       availableLocales: ["en"],
