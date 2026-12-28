@@ -186,6 +186,47 @@ export const sectors: Sector[] = [
     },
   },
   {
+    slug: "financial-advisors",
+    name: "Financial Advisors",
+    tagline: "CRM, portfolio management & compliance tools",
+    description:
+      "Compare CRM platforms, financial planning software, and compliance tools built for financial advisors, RIAs, and wealth managers.",
+    icon: "📊",
+    color: "bg-sky-50 border-sky-200 text-sky-800",
+    tools: [
+      "Wealthbox",
+      "Redtail CRM",
+      "Salesforce FSC",
+      "Monday CRM",
+      "HubSpot",
+      "Zoho CRM",
+      "QuickBooks",
+      "FreshBooks",
+    ],
+    translations: {
+      es: {
+        name: "Asesores Financieros",
+        tagline: "CRM, gestion de carteras y herramientas de cumplimiento",
+        description: "Compara plataformas CRM, software de planificacion financiera y herramientas de cumplimiento para asesores financieros.",
+      },
+      fr: {
+        name: "Conseillers Financiers",
+        tagline: "CRM, gestion de portefeuille et outils de conformite",
+        description: "Comparez les plateformes CRM, logiciels de planification financiere et outils de conformite pour conseillers financiers.",
+      },
+      pt: {
+        name: "Consultores Financeiros",
+        tagline: "CRM, gestao de carteiras e ferramentas de conformidade",
+        description: "Compare plataformas CRM, software de planejamento financeiro e ferramentas de conformidade para consultores financeiros.",
+      },
+      de: {
+        name: "Finanzberater",
+        tagline: "CRM, Portfoliomanagement und Compliance-Tools",
+        description: "Vergleichen Sie CRM-Plattformen, Finanzplanungssoftware und Compliance-Tools fuer Finanzberater.",
+      },
+    },
+  },
+  {
     slug: "freelancers",
     name: "Freelancers",
     tagline: "Invoicing, accounting & business management",

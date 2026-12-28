@@ -9,10 +9,12 @@ import insurance from "./insurance";
 import sales from "./sales";
 import restaurants from "./restaurants";
 import ecommerce from "./ecommerce";
+import financialAdvisors from "./financial-advisors";
 
 export const resourceSectors: ResourceSector[] = [
   legal,
   realEstate,
+  financialAdvisors,
   hr,
   telehealth,
   accounting,
