@@ -38,7 +38,7 @@ export const sectorArticles: SectorArticles = {
       slug: "toast-vs-touchbistro",
       title: "Toast vs TouchBistro (2026): Restaurant POS Showdown",
       excerpt:
-        "Android vs iPad POS — compare pricing, hardware, features, online ordering, and AI tools to find the right fit for your restaurant.",
+        "Android vs iPad POS — comparé pricing, hardware, features, online ordering, and AI tools to find the right fit for your restaurant.",
       type: "comparison",
       translations: {
         fr: {
@@ -49,7 +49,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Toast vs TouchBistro (2026): Duelo de TPV para Restaurantes",
           excerpt:
-            "Android vs iPad — compara precios, hardware, funciones, pedidos en línea y herramientas IA para encontrar el TPV ideal.",
+            "Android vs iPad — compara precios, hardware, funciones, pedidos en línea y herramientas IA para encontrar el TPV idéal.",
         },
       },
     },
@@ -76,7 +76,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-restaurant-pos",
       title: "7 Best Restaurant POS Systems in 2026 (Tested & Ranked)",
       excerpt:
-        "Compare the best restaurant POS systems. Toast, Square, TouchBistro, Clover, Lightspeed, SpotOn, and Revel ranked on features and cost.",
+        "Comparé the best restaurant POS systems. Toast, Square, TouchBistro, Clover, Lightspeed, SpotOn, and Revel ranked on features and cost.",
       type: "best-of",
       translations: {
         fr: {
@@ -92,7 +92,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Sistemas PDV para Restaurantes (2026): Top 7 Classificados",
           excerpt:
-            "Compare os melhores sistemas PDV para restaurantes em 2026 — Toast, Square, TouchBistro e mais — classificados por funcionalidades e custos.",
+            "Comparé os melhores sistemas PDV para restaurantes em 2026 — Toast, Square, TouchBistro e mais — classificados por funcionalidades e custos.",
         },
         de: {
           title: "Beste Restaurant-Kassensysteme (2026): Top 7 im Vergleich",
@@ -127,13 +127,13 @@ export const sectorArticles: SectorArticles = {
       slug: "booksy-vs-vagaro",
       title: "Booksy vs Vagaro (2026): Which Salon Booking Platform Wins?",
       excerpt:
-        "Marketplace discovery vs all-in-one management — compare pricing, features, POS, and marketing tools for salons and spas.",
+        "Marketplace discovery vs all-in-one management — comparé pricing, features, POS, and marketing tools for salons and spas.",
       type: "comparison",
       translations: {
         fr: {
           title: "Booksy vs Vagaro (2026) : Quelle Plateforme de Réservation Gagne ?",
           excerpt:
-            "Marketplace vs gestion tout-en-un — comparez tarifs, fonctionnalités, TPV et outils marketing pour salons et spas.",
+            "Marketplace vs gestión tout-en-un — comparez tarifs, fonctionnalités, TPV et outils marketing pour salons et spas.",
         },
         es: {
           title: "Booksy vs Vagaro (2026): ¿Cuál Plataforma de Reservas Gana?",
@@ -152,12 +152,12 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "GlossGenius vs Fresha (2026) : Forfait Fixe vs Gratuit avec Commission",
           excerpt:
-            "Modèle forfaitaire design vs plateforme gratuite avec commission — quel outil de gestion de salon convient à votre activité ?",
+            "Modèle forfaitaire design vs plateforme gratuite avec commission — quel outil de gestión de salon convient à votre activité ?",
         },
         es: {
-          title: "GlossGenius vs Fresha (2026): Tarifa Fija vs Gratis con Comisión",
+          title: "GlossGenius vs Fresha (2026): Tarifa Fija vs Grátis con Comisión",
           excerpt:
-            "Modelo de tarifa fija con diseño vs plataforma gratuita con comisión — ¿cuál herramienta de gestión de salón es mejor para tu negocio?",
+            "Modelo de tarifa fija con diseño vs plataforma gratuita con comisión — ¿cuál herramienta de gestión de salón es mejor para tu negócio?",
         },
       },
     },
@@ -165,13 +165,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-salon-software",
       title: "7 Best Salon Software in 2026 (Tested & Ranked)",
       excerpt:
-        "Compare the best salon and spa software. Vagaro, Fresha, Booksy, GlossGenius, Boulevard, Mangomint, and Meevo ranked for booking and management.",
+        "Comparé the best salon and spa software. Vagaro, Fresha, Booksy, GlossGenius, Boulevard, Mangomint, and Meevo ranked for booking and management.",
       type: "best-of",
       translations: {
         fr: {
           title: "Meilleur Logiciel pour Salons (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les meilleurs logiciels pour salons et spas en 2026 — Vagaro, Fresha, Booksy et plus — classés par réservation et gestion.",
+            "Comparez les meilleurs logiciels pour salons et spas en 2026 — Vagaro, Fresha, Booksy et plus — classés par réservation et gestión.",
         },
         es: {
           title: "Mejor Software para Salones (2026): Top 7 Clasificados",
@@ -181,7 +181,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software para Salões (2026): Top 7 Classificados",
           excerpt:
-            "Compare os melhores softwares para salões e spas em 2026 — Vagaro, Fresha, Booksy e mais — classificados por agendamento e gestão.",
+            "Comparé os melhores softwares para salões e spas em 2026 — Vagaro, Fresha, Booksy e mais — classificados por agendamento e gestão.",
         },
         de: {
           title: "Beste Salon-Software (2026): Top 7 im Vergleich",
@@ -203,7 +203,7 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "HoneyBook vs Dubsado (2026) : Meilleur CRM pour Coachs et Thérapeutes",
           excerpt:
-            "Les deux plateformes de gestion client les plus populaires comparées sur les tarifs, facilité d'utilisation et automatisations.",
+            "Les deux plateformes de gestión client les plus populaires comparées sur les tarifs, facilité d'utilisation et automatisations.",
         },
         es: {
           title: "HoneyBook vs Dubsado (2026): Mejor CRM para Coaches y Terapeutas",
@@ -216,7 +216,7 @@ export const sectorArticles: SectorArticles = {
       slug: "simplepractice-vs-practice-better",
       title: "SimplePractice vs Practice Better (2026): Which EHR Platform Wins?",
       excerpt:
-        "Insurance-first EHR vs wellness practice platform — compare pricing, AI charting, telehealth, and group practice costs.",
+        "Insurance-first EHR vs wellness practice platform — comparé pricing, AI charting, telehealth, and group practice costs.",
       type: "comparison",
       translations: {
         fr: {
@@ -235,7 +235,7 @@ export const sectorArticles: SectorArticles = {
       slug: "paperbell-vs-coachaccountable",
       title: "Paperbell vs CoachAccountable (2026): Coaching Platforms Compared",
       excerpt:
-        "Package selling vs accountability tracking — compare pricing, features, and which coaching platform fits your practice.",
+        "Package selling vs accountability tracking — comparé pricing, features, and which coaching platform fits your practice.",
       type: "comparison",
       translations: {
         fr: {
@@ -254,7 +254,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-coaching-software",
       title: "Best Coaching Software (2026): Top 7 Platforms Ranked",
       excerpt:
-        "Compare the 7 best coaching software platforms in 2026 — HoneyBook, Practice Better, and more — for scheduling, billing, and clients.",
+        "Comparé the 7 best coaching software platforms in 2026 — HoneyBook, Practice Better, and more — for scheduling, billing, and clients.",
       type: "best-of",
       translations: {
         fr: {
@@ -270,7 +270,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Coaching (2026): Top 7 Classificados",
           excerpt:
-            "Compare as 7 melhores plataformas de coaching em 2026 — HoneyBook, Practice Better e mais — para agendamento, faturamento e clientes.",
+            "Comparé as 7 melhores plataformas de coaching em 2026 — HoneyBook, Practice Better e mais — para agendamento, faturamento e clientes.",
         },
         de: {
           title: "Beste Coaching-Software (2026): Top 7 im Vergleich",
@@ -289,12 +289,12 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Calendly vs Acuity Scheduling (2027) : Meilleure Planification pour Coachs",
           excerpt:
-            "Planification gratuite et simple vs reservation payante avec paiement integre. Quel outil convient a votre cabinet de coaching ?",
+            "Planification gratuite et simple vs réservation payante avec paiement intégré. Quel outil convient a votre cabinet de coaching ?",
         },
         es: {
           title: "Calendly vs Acuity Scheduling (2027): Mejor Agenda para Coaches",
           excerpt:
-            "Agenda gratuita y sencilla vs reservas de pago con cobro integrado. Cual herramienta se adapta a tu practica de coaching?",
+            "Agenda gratuita y sencilla vs reservas de pago con cobro integrado. Cual herramienta se adapta a tu práctica de coaching?",
         },
         pt: {
           title: "Calendly vs Acuity Scheduling (2027): Melhor Agenda para Coaches",
@@ -302,7 +302,7 @@ export const sectorArticles: SectorArticles = {
             "Agendamento gratuito e simples vs reservas pagas com cobranca integrada. Qual ferramenta se adapta ao seu consultorio de coaching?",
         },
         de: {
-          title: "Calendly vs Acuity Scheduling (2027): Beste Terminplanung fuer Coaches",
+          title: "Calendly vs Acuity Scheduling (2027): Beste Terminplanung für Coaches",
           excerpt:
             "Kostenlose einfache Terminplanung vs bezahlte Buchungen mit integrierter Zahlung. Welches Tool passt zu Ihrer Coaching-Praxis?",
         },
@@ -318,20 +318,20 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Teachable vs Thinkific (2027) : Meilleure Plateforme de Cours pour Coachs",
           excerpt:
-            "Vente de cours optimisee marketing vs apprentissage communautaire. Quelle plateforme convient a votre business de coaching ?",
+            "Vente de cours optimisée marketing vs apprentissage communautaire. Quelle plateforme convient a votre business de coaching ?",
         },
         es: {
           title: "Teachable vs Thinkific (2027): Mejor Plataforma de Cursos para Coaches",
           excerpt:
-            "Venta de cursos optimizada para marketing vs aprendizaje comunitario. Cual plataforma se adapta a tu negocio de coaching?",
+            "Venta de cursos optimizada para marketing vs aprendizaje comunitario. Cual plataforma se adapta a tu negócio de coaching?",
         },
         pt: {
           title: "Teachable vs Thinkific (2027): Melhor Plataforma de Cursos para Coaches",
           excerpt:
-            "Venda de cursos otimizada para marketing vs aprendizado comunitario. Qual plataforma se adapta ao seu negocio de coaching?",
+            "Venda de cursos otimizada para marketing vs aprendizado comunitario. Qual plataforma se adapta ao seu negócio de coaching?",
         },
         de: {
-          title: "Teachable vs Thinkific (2027): Beste Kursplattform fuer Coaches",
+          title: "Teachable vs Thinkific (2027): Beste Kursplattform für Coaches",
           excerpt:
             "Marketing-optimierter Kursverkauf vs Community-basiertes Lernen. Welche Plattform passt zu Ihrem Coaching-Business?",
         },
@@ -345,9 +345,9 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "Kajabi vs Teachable (2027) : Premium Tout-en-Un vs Specialiste Abordable",
+          title: "Kajabi vs Teachable (2027) : Premium Tout-en-Un vs Spécialiste Abordable",
           excerpt:
-            "Plateforme premium tout-en-un avec email et tunnels de vente vs specialiste cours abordable. Centraliser vaut-il 4x le prix ?",
+            "Plateforme premium tout-en-un avec email et tunnels de vente vs spécialiste cours abordable. Centraliser vaut-il 4x le prix ?",
         },
         es: {
           title: "Kajabi vs Teachable (2027): Premium Todo-en-Uno vs Especialista Accesible",
@@ -355,9 +355,9 @@ export const sectorArticles: SectorArticles = {
             "Plataforma premium todo-en-uno con email y embudos vs especialista de cursos accesible. Vale la pena centralizar a 4x el precio?",
         },
         pt: {
-          title: "Kajabi vs Teachable (2027): Premium Tudo-em-Um vs Especialista Acessivel",
+          title: "Kajabi vs Teachable (2027): Premium Tudo-em-Um vs Especialista Acessível",
           excerpt:
-            "Plataforma premium tudo-em-um com email e funis vs especialista em cursos acessivel. Vale a pena centralizar a 4x o preco?",
+            "Plataforma premium tudo-em-um com email e funis vs especialista em cursos acessível. Vale a pena centralizar a 4x o preço?",
         },
         de: {
           title: "Kajabi vs Teachable (2027): Premium All-in-One vs Erschwinglicher Spezialist",
@@ -376,20 +376,20 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "HoneyBook vs Dubsado (2027) : Meilleur CRM pour Coachs et Consultants",
           excerpt:
-            "UX moderne et mise en route rapide vs personnalisation avancee de la gestion client. Quel CRM pour votre cabinet de coaching ?",
+            "UX moderne et mise en route rapide vs personnalisation avancée de la gestión client. Quel CRM pour votre cabinet de coaching ?",
         },
         es: {
           title: "HoneyBook vs Dubsado (2027): Mejor CRM para Coaches y Consultores",
           excerpt:
-            "UX moderna con configuracion rapida vs personalizacion profunda de gestion de clientes. Cual CRM se adapta a tu practica?",
+            "UX moderna con configuración rápida vs personalización profunda de gestión de clientes. Cual CRM se adapta a tu práctica?",
         },
         pt: {
           title: "HoneyBook vs Dubsado (2027): Melhor CRM para Coaches e Consultores",
           excerpt:
-            "UX moderna com configuracao rapida vs personalizacao avancada na gestao de clientes. Qual CRM se adapta ao seu consultorio?",
+            "UX moderna com configuração rápida vs personalização avancada na gestão de clientes. Qual CRM se adapta ao seu consultorio?",
         },
         de: {
-          title: "HoneyBook vs Dubsado (2027): Bestes CRM fuer Coaches und Berater",
+          title: "HoneyBook vs Dubsado (2027): Bestes CRM für Coaches und Berater",
           excerpt:
             "Modernes UX mit schnellem Setup vs tiefgreifende Anpassung im Kundenmanagement. Welches CRM passt zu Ihrer Coaching-Praxis?",
         },
@@ -405,22 +405,22 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Top 10 Meilleurs Logiciels pour Coachs et Consultants 2027",
           excerpt:
-            "Planification, cours en ligne, CRM, email marketing, communaute et paiements. La pile essentielle pour chaque business de coaching.",
+            "Planification, cours en ligne, CRM, email marketing, communauté et paiements. La pile essentielle pour chaque business de coaching.",
         },
         es: {
           title: "Top 10 Mejores Software para Coaches y Consultores 2027",
           excerpt:
-            "Agenda, cursos online, CRM, email marketing, comunidad y pagos. La pila esencial para todo negocio de coaching.",
+            "Agenda, cursos online, CRM, email marketing, comunidad y pagos. La pila esencial para todo negócio de coaching.",
         },
         pt: {
           title: "Top 10 Melhores Softwares para Coaches e Consultores 2027",
           excerpt:
-            "Agendamento, cursos online, CRM, email marketing, comunidade e pagamentos. A pilha essencial para todo negocio de coaching.",
+            "Agendamento, cursos online, CRM, email marketing, comunidade e pagamentos. A pilha essencial para todo negócio de coaching.",
         },
         de: {
-          title: "Top 10 Beste Software fuer Coaches und Berater 2027",
+          title: "Top 10 Beste Software für Coaches und Berater 2027",
           excerpt:
-            "Terminplanung, Online-Kurse, CRM, E-Mail-Marketing, Community und Zahlungen. Der essentielle Stack fuer jedes Coaching-Business.",
+            "Terminplanung, Online-Kurse, CRM, E-Mail-Marketing, Community und Zahlungen. Der essentielle Stack für jedes Coaching-Business.",
         },
       },
     },
@@ -428,58 +428,58 @@ export const sectorArticles: SectorArticles = {
 
   entrepreneurs: [
     {
-      slug: "clickfunnels-vs-systeme-io",
-      title: "ClickFunnels vs Systeme.io (2027): Premium Funnels vs Free All-in-One",
+      slug: "clickfunnels-vs-système-io",
+      title: "ClickFunnels vs Système.io (2027): Premium Funnels vs Free All-in-One",
       excerpt:
         "US premium funnel builder at $97/month vs French free all-in-one platform — is ClickFunnels worth 4x the price?",
       type: "comparison",
       translations: {
         fr: {
-          title: "ClickFunnels vs Systeme.io (2027) : Funnels Premium vs Tout-en-Un Gratuit",
+          title: "ClickFunnels vs Système.io (2027) : Funnels Premium vs Tout-en-Un Gratuit",
           excerpt:
-            "Createur de tunnels US premium a 97$/mois vs plateforme tout-en-un francaise gratuite. ClickFunnels vaut-il 4x le prix ?",
+            "Createur de tunnels US premium a 97$/mois vs plateforme tout-en-un française gratuite. ClickFunnels vaut-il 4x le prix ?",
         },
         es: {
-          title: "ClickFunnels vs Systeme.io (2027): Embudos Premium vs Todo-en-Uno Gratis",
+          title: "ClickFunnels vs Système.io (2027): Embudos Premium vs Todo-en-Uno Grátis",
           excerpt:
             "Creador de embudos US premium a $97/mes vs plataforma todo-en-uno francesa gratuita. Vale la pena pagar 4x mas?",
         },
         pt: {
-          title: "ClickFunnels vs Systeme.io (2027): Funis Premium vs Tudo-em-Um Gratis",
+          title: "ClickFunnels vs Système.io (2027): Funis Premium vs Tudo-em-Um Grátis",
           excerpt:
             "Criador de funis US premium a $97/mes vs plataforma tudo-em-um francesa gratuita. Vale a pena pagar 4x mais?",
         },
         de: {
-          title: "ClickFunnels vs Systeme.io (2027): Premium-Funnels vs Kostenloses All-in-One",
+          title: "ClickFunnels vs Système.io (2027): Premium-Funnels vs Kostenloses All-in-One",
           excerpt:
-            "US-Premium-Funnel-Builder fuer $97/Monat vs kostenlose franzoesische All-in-One-Plattform. Lohnt sich der 4-fache Preis?",
+            "US-Premium-Funnel-Builder für $97/Monat vs kostenlose franzoesische All-in-One-Plattform. Lohnt sich der 4-fache Preis?",
         },
       },
     },
     {
-      slug: "systeme-io-vs-kajabi",
-      title: "Systeme.io vs Kajabi (2027): Free Entry vs Premium All-in-One",
+      slug: "système-io-vs-kajabi",
+      title: "Système.io vs Kajabi (2027): Free Entry vs Premium All-in-One",
       excerpt:
         "Free French platform vs premium US all-in-one with email, courses, and podcasts — best value for solopreneurs?",
       type: "comparison",
       translations: {
         fr: {
-          title: "Systeme.io vs Kajabi (2027) : Entree Gratuite vs Premium Tout-en-Un",
+          title: "Système.io vs Kajabi (2027) : Entrée Gratuite vs Premium Tout-en-Un",
           excerpt:
-            "Plateforme francaise gratuite vs tout-en-un US premium avec email, cours et podcasts. Meilleur rapport qualite-prix ?",
+            "Plateforme française gratuite vs tout-en-un US premium avec email, cours et podcasts. Meilleur rapport qualite-prix ?",
         },
         es: {
-          title: "Systeme.io vs Kajabi (2027): Entrada Gratis vs Premium Todo-en-Uno",
+          title: "Système.io vs Kajabi (2027): Entrada Grátis vs Premium Todo-en-Uno",
           excerpt:
             "Plataforma francesa gratuita vs todo-en-uno US premium con email, cursos y podcasts. Mejor valor para solopreneurs?",
         },
         pt: {
-          title: "Systeme.io vs Kajabi (2027): Entrada Gratis vs Premium Tudo-em-Um",
+          title: "Système.io vs Kajabi (2027): Entrada Grátis vs Premium Tudo-em-Um",
           excerpt:
             "Plataforma francesa gratuita vs tudo-em-um US premium com email, cursos e podcasts. Melhor valor para solopreneurs?",
         },
         de: {
-          title: "Systeme.io vs Kajabi (2027): Kostenloser Einstieg vs Premium All-in-One",
+          title: "Système.io vs Kajabi (2027): Kostenloser Einstieg vs Premium All-in-One",
           excerpt:
             "Kostenlose franzoesische Plattform vs US-Premium-All-in-One mit E-Mail, Kursen und Podcasts. Bestes Preis-Leistungs-Verhaeltnis?",
         },
@@ -493,24 +493,24 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "ClickFunnels vs WordPress (2027) : Cle en Main vs Liberte DIY",
+          title: "ClickFunnels vs WordPress (2027) : Clé en Main vs Liberte DIY",
           excerpt:
-            "Createur de tunnels cle en main a 97$/mois vs CMS gratuit avec personnalisation illimitee. Vitesse ou flexibilite ?",
+            "Createur de tunnels clé en main a 97$/mois vs CMS gratuit avec personnalisation illimitée. Vitesse ou flexibilité ?",
         },
         es: {
           title: "ClickFunnels vs WordPress (2027): Llave en Mano vs Libertad DIY",
           excerpt:
-            "Creador de embudos llave en mano a $97/mes vs CMS gratuito con personalizacion ilimitada. Velocidad o flexibilidad?",
+            "Creador de embudos llave en mano a $97/mes vs CMS gratuito con personalización ilimitada. Velocidad o flexibilidad?",
         },
         pt: {
           title: "ClickFunnels vs WordPress (2027): Chave na Mao vs Liberdade DIY",
           excerpt:
-            "Criador de funis chave na mao a $97/mes vs CMS gratuito com personalizacao ilimitada. Velocidade ou flexibilidade?",
+            "Criador de funis chave na mao a $97/mes vs CMS gratuito com personalização ilimitada. Velocidade ou flexibilidade?",
         },
         de: {
           title: "ClickFunnels vs WordPress (2027): Schluesselfertig vs DIY-Freiheit",
           excerpt:
-            "Schluesselfertiger Funnel-Builder fuer $97/Monat vs kostenloses CMS mit unbegrenzter Anpassung. Geschwindigkeit oder Flexibilitaet?",
+            "Schluesselfertiger Funnel-Builder für $97/Monat vs kostenloses CMS mit unbegrenzter Anpassung. Geschwindigkeit oder Flexibilitaet?",
         },
       },
     },
@@ -522,19 +522,19 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "Monday.com vs Notion (2027) : Gestion de Projet vs Espace de Travail Flexible",
+          title: "Monday.com vs Notion (2027) : Gestión de Projet vs Espace de Travail Flexible",
           excerpt:
-            "Gestion de projet visuelle avec automatisations vs espace de travail tout-en-un. Lequel organise mieux votre business solo ?",
+            "Gestión de projet visuelle avec automatisations vs espace de travail tout-en-un. Lequel organise mieux votre business solo ?",
         },
         es: {
           title: "Monday.com vs Notion (2027): PM Estructurado vs Espacio Flexible",
           excerpt:
-            "Gestion de proyectos visual con automatizaciones vs espacio de trabajo todo-en-uno. Cual organiza mejor tu negocio?",
+            "Gestión de proyectos visual con automatizaciones vs espacio de trabajo todo-en-uno. Cual organiza mejor tu negócio?",
         },
         pt: {
-          title: "Monday.com vs Notion (2027): PM Estruturado vs Espaco Flexivel",
+          title: "Monday.com vs Notion (2027): PM Estruturado vs Espaco Flexível",
           excerpt:
-            "Gestao de projetos visual com automacoes vs espaco de trabalho tudo-em-um. Qual organiza melhor seu negocio?",
+            "Gestão de projetos visual com automacoes vs espaco de trabalho tudo-em-um. Qual organiza melhor seu negócio?",
         },
         de: {
           title: "Monday.com vs Notion (2027): Strukturiertes PM vs Flexibler Workspace",
@@ -553,22 +553,22 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Top 10 Meilleurs Logiciels pour Entrepreneurs et Solopreneurs 2027",
           excerpt:
-            "Tunnels, cours, CRM, email, gestion de projet et automatisation — la pile essentielle pour chaque business en ligne.",
+            "Tunnels, cours, CRM, email, gestión de projet et automatisation — la pile essentielle pour chaque business en ligne.",
         },
         es: {
           title: "Top 10 Mejores Software para Emprendedores y Solopreneurs 2027",
           excerpt:
-            "Embudos, cursos, CRM, email, gestion de proyectos y automatizacion — la pila esencial para todo negocio online.",
+            "Embudos, cursos, CRM, email, gestión de proyectos y automatización — la pila esencial para todo negócio online.",
         },
         pt: {
           title: "Top 10 Melhores Softwares para Empreendedores e Solopreneurs 2027",
           excerpt:
-            "Funis, cursos, CRM, email, gestao de projetos e automacao — a pilha essencial para todo negocio online.",
+            "Funis, cursos, CRM, email, gestão de projetos e automação — a pilha essencial para todo negócio online.",
         },
         de: {
-          title: "Top 10 Beste Software fuer Unternehmer und Solopreneure 2027",
+          title: "Top 10 Beste Software für Unternehmer und Solopreneure 2027",
           excerpt:
-            "Funnels, Kurse, CRM, E-Mail, Projektmanagement und Automatisierung — der essentielle Stack fuer jedes Online-Business.",
+            "Funnels, Kurse, CRM, E-Mail, Projektmanagement und Automatisierung — der essentielle Stack für jedes Online-Business.",
         },
       },
     },
@@ -577,62 +577,62 @@ export const sectorArticles: SectorArticles = {
   healthcare: [
     {
       slug: "doctolib-vs-maiia",
-      title: "Doctolib vs Maiia (2027): Best Medical Scheduling in France",
-      excerpt: "Market leader at ~135 EUR/month vs Cegedim challenger — which platform fits your medical practice?",
+      title: "Doctolib vs Maiia (2027): Best Médical Scheduling in France",
+      excerpt: "Market leader at ~135 EUR/month vs Cegedim challenger — which platform fits your médical practice?",
       type: "comparison",
       translations: {
-        fr: { title: "Doctolib vs Maiia (2027) : Meilleure Plateforme de RDV Medical", excerpt: "Leader du marche a ~135 EUR/mois vs challenger Cegedim. Quelle plateforme pour votre cabinet ?" },
-        es: { title: "Doctolib vs Maiia (2027): Mejor Agenda Medica en Francia", excerpt: "Lider del mercado a ~135 EUR/mes vs retador Cegedim. Cual plataforma para tu consulta?" },
-        pt: { title: "Doctolib vs Maiia (2027): Melhor Agendamento Medico na Franca", excerpt: "Lider do mercado a ~135 EUR/mes vs desafiante Cegedim. Qual plataforma para seu consultorio?" },
-        de: { title: "Doctolib vs Maiia (2027): Beste Arztterminplanung in Frankreich", excerpt: "Marktfuehrer bei ~135 EUR/Monat vs Cegedim-Herausforderer. Welche Plattform fuer Ihre Praxis?" },
+        fr: { title: "Doctolib vs Maiia (2027) : Meilleure Plateforme de RDV Médical", excerpt: "Leader du marché a ~135 EUR/mois vs challenger Cegedim. Quelle plateforme pour votre cabinet ?" },
+        es: { title: "Doctolib vs Maiia (2027): Mejor Agenda Médica en Francia", excerpt: "Lider del mercado a ~135 EUR/mes vs retador Cegedim. Cual plataforma para tu consulta?" },
+        pt: { title: "Doctolib vs Maiia (2027): Melhor Agendamento Médico na Franca", excerpt: "Lider do mercado a ~135 EUR/mes vs desafiante Cegedim. Qual plataforma para seu consultorio?" },
+        de: { title: "Doctolib vs Maiia (2027): Beste Arztterminplanung in Frankreich", excerpt: "Marktfuehrer bei ~135 EUR/Monat vs Cegedim-Herausforderer. Welche Plattform für Ihre Praxis?" },
       },
     },
     {
-      slug: "dragon-medical-vs-nvoq",
-      title: "Dragon Medical One vs nVoq (2027): Best Medical Dictation",
-      excerpt: "Microsoft/Nuance industry standard at $79-99/month vs cloud-based alternative — accuracy and EHR integration compared.",
+      slug: "dragon-médical-vs-nvoq",
+      title: "Dragon Médical One vs nVoq (2027): Best Médical Dictation",
+      excerpt: "Microsoft/Nuance industry standard at $79-99/month vs cloud-based alternative — accuracy and EHR intégration compared.",
       type: "comparison",
       translations: {
-        fr: { title: "Dragon Medical One vs nVoq (2027) : Meilleure Dictee Medicale", excerpt: "Standard industriel Microsoft/Nuance a 79-99$/mois vs alternative cloud. Precision et integrations DPI comparees." },
-        es: { title: "Dragon Medical One vs nVoq (2027): Mejor Dictado Medico", excerpt: "Estandar industrial a $79-99/mes vs alternativa cloud. Precision e integraciones EHR comparadas." },
-        pt: { title: "Dragon Medical One vs nVoq (2027): Melhor Ditado Medico", excerpt: "Padrao industrial a $79-99/mes vs alternativa cloud. Precisao e integracoes PEP comparadas." },
-        de: { title: "Dragon Medical One vs nVoq (2027): Beste Medizinische Diktiersoftware", excerpt: "Industriestandard bei $79-99/Monat vs Cloud-Alternative. Genauigkeit und KIS-Integration verglichen." },
+        fr: { title: "Dragon Médical One vs nVoq (2027) : Meilleure Dictee Médicale", excerpt: "Standard industriel Microsoft/Nuance a 79-99$/mois vs alternative cloud. Precisión et intégrations DPI comparees." },
+        es: { title: "Dragon Médical One vs nVoq (2027): Mejor Dictado Médico", excerpt: "Estándar industrial a $79-99/mes vs alternativa cloud. Precisión e integraciones EHR comparadas." },
+        pt: { title: "Dragon Médical One vs nVoq (2027): Melhor Ditado Médico", excerpt: "Padrao industrial a $79-99/mes vs alternativa cloud. Precisão e integrações PEP comparadas." },
+        de: { title: "Dragon Médical One vs nVoq (2027): Beste Medizinische Diktiersoftware", excerpt: "Industriestandard bei $79-99/Monat vs Cloud-Alternative. Genauigkeit und KIS-Intégration verglichen." },
       },
     },
     {
       slug: "uptodate-vs-dynamed",
-      title: "UpToDate vs DynaMed (2027): Best Clinical Decision Support",
-      excerpt: "World #1 at $579/year vs EBSCO alternative with AI — evidence coverage, CME credits, and value compared.",
+      title: "UpToDate vs DynaMed (2027): Best Clinical Décision Support",
+      excerpt: "World #1 at $579/year vs EBSCO alternative with AI — évidence coverage, CME credits, and value compared.",
       type: "comparison",
       translations: {
-        fr: { title: "UpToDate vs DynaMed (2027) : Meilleure Aide a la Decision Clinique", excerpt: "Reference mondiale #1 a 579$/an vs alternative EBSCO avec IA. Couverture, credits DPC et valeur compares." },
-        es: { title: "UpToDate vs DynaMed (2027): Mejor Soporte de Decision Clinica", excerpt: "Referencia mundial #1 a $579/ano vs alternativa EBSCO con IA. Cobertura y valor comparados." },
-        pt: { title: "UpToDate vs DynaMed (2027): Melhor Suporte a Decisao Clinica", excerpt: "Referencia mundial #1 a $579/ano vs alternativa EBSCO com IA. Cobertura e valor comparados." },
+        fr: { title: "UpToDate vs DynaMed (2027) : Meilleure Aide a la Décision Clinique", excerpt: "Référence mondiale #1 a 579$/an vs alternative EBSCO avec IA. Couverture, credits DPC et valeur comparés." },
+        es: { title: "UpToDate vs DynaMed (2027): Mejor Soporte de Décision Clínica", excerpt: "Referencia mundial #1 a $579/año vs alternativa EBSCO con IA. Cobertura y valor comparados." },
+        pt: { title: "UpToDate vs DynaMed (2027): Melhor Suporte a Decisão Clínica", excerpt: "Referencia mundial #1 a $579/año vs alternativa EBSCO com IA. Cobertura e valor comparados." },
         de: { title: "UpToDate vs DynaMed (2027): Beste Klinische Entscheidungshilfe", excerpt: "Weltweite Referenz #1 bei $579/Jahr vs EBSCO-Alternative mit KI. Abdeckung und Wert verglichen." },
       },
     },
     {
       slug: "doctolib-vs-zocdoc",
-      title: "Doctolib vs Zocdoc (2027): EU vs US Medical Scheduling",
-      excerpt: "European leader (80M+ patients) vs American leader — two approaches to online medical booking compared.",
+      title: "Doctolib vs Zocdoc (2027): EU vs US Médical Scheduling",
+      excerpt: "European leader (80M+ patients) vs American leader — two approaches to online médical booking compared.",
       type: "comparison",
       translations: {
-        fr: { title: "Doctolib vs Zocdoc (2027) : Prise de RDV EU vs US", excerpt: "Leader europeen (80M+ patients) vs leader americain. Deux approches de la reservation medicale comparees." },
+        fr: { title: "Doctolib vs Zocdoc (2027) : Prise de RDV EU vs US", excerpt: "Leader europeen (80M+ patients) vs leader americain. Deux approches de la réservation médicale comparees." },
         es: { title: "Doctolib vs Zocdoc (2027): Citas Medicas UE vs EE.UU.", excerpt: "Lider europeo (80M+ pacientes) vs lider americano. Dos enfoques comparados." },
-        pt: { title: "Doctolib vs Zocdoc (2027): Agendamento Medico UE vs EUA", excerpt: "Lider europeu (80M+ pacientes) vs lider americano. Duas abordagens comparadas." },
+        pt: { title: "Doctolib vs Zocdoc (2027): Agendamento Médico UE vs EUA", excerpt: "Lider europeu (80M+ pacientes) vs lider americano. Duas abordagens comparadas." },
         de: { title: "Doctolib vs Zocdoc (2027): EU vs US Arztterminplanung", excerpt: "EU-Marktfuehrer (80M+ Patienten) vs US-Marktfuehrer. Zwei Ansaetze verglichen." },
       },
     },
     {
       slug: "best-healthcare-software-2027",
       title: "Top 10 Best Software for Healthcare Professionals 2027",
-      excerpt: "Scheduling, dictation, clinical decision support, practice management, and telemedicine — the essential stack.",
+      excerpt: "Scheduling, dictation, clinical décision support, practice management, and telemedicine — the essential stack.",
       type: "best-of",
       translations: {
-        fr: { title: "Top 10 Meilleurs Logiciels pour Professionnels de Sante 2027", excerpt: "Prise de RDV, dictee, aide a la decision clinique, gestion de cabinet et telemedecine." },
-        es: { title: "Top 10 Mejores Software para Profesionales de Salud 2027", excerpt: "Citas, dictado, soporte de decision clinica, gestion de consulta y telemedicina." },
-        pt: { title: "Top 10 Melhores Softwares para Profissionais de Saude 2027", excerpt: "Agendamento, ditado, suporte a decisao clinica, gestao e telemedicina." },
-        de: { title: "Top 10 Beste Software fuer Gesundheitsfachkraefte 2027", excerpt: "Terminplanung, Diktat, klinische Entscheidungshilfe, Praxismanagement und Telemedizin." },
+        fr: { title: "Top 10 Meilleurs Logiciels pour Professionnels de Santé 2027", excerpt: "Prise de RDV, dictee, aide a la décision clinique, gestión de cabinet et télémédecine." },
+        es: { title: "Top 10 Mejores Software para Profesionales de Salud 2027", excerpt: "Citas, dictado, soporte de décision clínica, gestión de consulta y telemedicina." },
+        pt: { title: "Top 10 Melhores Softwares para Profissionais de Saúde 2027", excerpt: "Agendamento, ditado, suporte a decisão clínica, gestão e telemedicina." },
+        de: { title: "Top 10 Beste Software für Gesundheitsfachkraefte 2027", excerpt: "Terminplanung, Diktat, klinische Entscheidungshilfe, Praxismanagement und Telemedizin." },
       },
     },
   ],
@@ -648,7 +648,7 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Follow Up Boss vs kvCORE (2026) : Meilleur CRM pour Agents Immobiliers",
           excerpt:
-            "Deux des CRM immobiliers les plus populaires comparés sur la gestion des leads, l'automatisation, les sites IDX et les tarifs.",
+            "Deux des CRM immobiliers les plus populaires comparés sur la gestión des leads, l'automatisation, les sites IDX et les tarifs.",
         },
         es: {
           title: "Follow Up Boss vs kvCORE (2026): Mejor CRM para Agentes Inmobiliarios",
@@ -661,7 +661,7 @@ export const sectorArticles: SectorArticles = {
       slug: "chime-vs-sierra-interactive",
       title: "Chime vs Sierra Interactive (2026): Premium Lead Gen Platforms",
       excerpt:
-        "AI-powered PPC vs best-in-class IDX and SEO — compare two premium real estate platforms for teams and brokerages.",
+        "AI-powered PPC vs best-in-class IDX and SEO — comparé two premium real estate platforms for teams and brokerages.",
       type: "comparison",
       translations: {
         fr: {
@@ -680,7 +680,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-real-estate-crm",
       title: "7 Best Real Estate CRM Software in 2026 (Ranked)",
       excerpt:
-        "Compare the best real estate CRMs for agents and teams. Follow Up Boss, kvCORE, LionDesk, and more ranked on leads, automation, and pricing.",
+        "Comparé the best real estate CRMs for agents and teams. Follow Up Boss, kvCORE, LionDesk, and more ranked on leads, automation, and pricing.",
       type: "best-of",
       translations: {
         fr: {
@@ -696,7 +696,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor CRM Imobiliário (2026): Top 7 Classificados",
           excerpt:
-            "Compare os melhores CRMs imobiliários em 2026 — Follow Up Boss, kvCORE, LionDesk e mais — classificados por leads, automação e preços.",
+            "Comparé os melhores CRMs imobiliários em 2026 — Follow Up Boss, kvCORE, LionDesk e mais — classificados por leads, automação e preços.",
         },
         de: {
           title: "Beste Immobilien-CRM-Software (2026): Top 7 im Vergleich",
@@ -709,28 +709,28 @@ export const sectorArticles: SectorArticles = {
       slug: "follow-up-boss-vs-wise-agent",
       title: "Follow Up Boss vs Wise Agent (2026): Premium vs Budget Real Estate CRM",
       excerpt:
-        "Follow Up Boss vs Wise Agent compared: pricing, lead management, automation, and integrations for real estate professionals.",
+        "Follow Up Boss vs Wise Agent compared: pricing, lead management, automation, and intégrations for real estate professionals.",
       type: "comparison",
       translations: {
         fr: {
-          title: "Follow Up Boss vs Wise Agent (2026) : CRM Premium vs Economique",
+          title: "Follow Up Boss vs Wise Agent (2026) : CRM Premium vs Économique",
           excerpt:
-            "Follow Up Boss vs Wise Agent compares : tarifs, gestion des leads, automatisation et integrations pour les professionnels de l'immobilier.",
+            "Follow Up Boss vs Wise Agent comparés : tarifs, gestión des leads, automatisation et intégrations pour les professionnels de l'immobilier.",
         },
         es: {
-          title: "Follow Up Boss vs Wise Agent (2026): CRM Premium vs Economico",
+          title: "Follow Up Boss vs Wise Agent (2026): CRM Premium vs Económico",
           excerpt:
-            "Follow Up Boss vs Wise Agent comparados: precios, gestion de leads, automatizacion e integraciones para profesionales inmobiliarios.",
+            "Follow Up Boss vs Wise Agent comparados: precios, gestión de leads, automatización e integraciones para profesionales inmobiliarios.",
         },
         pt: {
-          title: "Follow Up Boss vs Wise Agent (2026): CRM Premium vs Economico",
+          title: "Follow Up Boss vs Wise Agent (2026): CRM Premium vs Económico",
           excerpt:
-            "Follow Up Boss vs Wise Agent comparados: precos, gestao de leads, automacao e integracoes para profissionais imobiliarios.",
+            "Follow Up Boss vs Wise Agent comparados: preços, gestão de leads, automação e integrações para profissionais imobiliarios.",
         },
         de: {
           title: "Follow Up Boss vs Wise Agent (2026): Premium vs Guenstiges Immobilien-CRM",
           excerpt:
-            "Follow Up Boss vs Wise Agent verglichen: Preise, Lead-Management, Automatisierung und Integrationen fuer Immobilienprofis.",
+            "Follow Up Boss vs Wise Agent verglichen: Preise, Lead-Management, Automatisierung und Integrationen für Immobilienprofis.",
         },
       },
     },
@@ -742,19 +742,19 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "Buildium vs AppFolio (2026) : Logiciels de Gestion Immobiliere Compares",
+          title: "Buildium vs AppFolio (2026) : Logiciels de Gestión Immobiliere Comparés",
           excerpt:
-            "Buildium vs AppFolio compares : tarifs, gestion des locataires, comptabilite et lequel convient a votre portefeuille immobilier.",
+            "Buildium vs AppFolio comparés : tarifs, gestión des locataires, comptabilité et lequel convient a votre portefeuille immobilier.",
         },
         es: {
-          title: "Buildium vs AppFolio (2026): Software de Gestion de Propiedades Comparado",
+          title: "Buildium vs AppFolio (2026): Software de Gestión de Propiedades Comparado",
           excerpt:
-            "Buildium vs AppFolio comparados: precios, gestion de inquilinos, contabilidad y cual se adapta a tu cartera inmobiliaria.",
+            "Buildium vs AppFolio comparados: precios, gestión de inquilinos, contabilidad y cual se adapta a tu cartera inmobiliaria.",
         },
         pt: {
-          title: "Buildium vs AppFolio (2026): Software de Gestao Imobiliaria Comparado",
+          title: "Buildium vs AppFolio (2026): Software de Gestão Imobiliaria Comparado",
           excerpt:
-            "Buildium vs AppFolio comparados: precos, gestao de inquilinos, contabilidade e qual se adapta ao seu portfolio imobiliario.",
+            "Buildium vs AppFolio comparados: preços, gestão de inquilinos, contabilidade e qual se adapta ao seu portfolio imobiliario.",
         },
         de: {
           title: "Buildium vs AppFolio (2026): Hausverwaltungssoftware im Vergleich",
@@ -767,13 +767,13 @@ export const sectorArticles: SectorArticles = {
       slug: "carrot-vs-agentfire",
       title: "Carrot vs AgentFire (2026): Best Real Estate Website Builder",
       excerpt:
-        "Carrot vs AgentFire compared: pricing, SEO, lead generation, and IDX for real estate investors and agents.",
+        "Carrot vs AgentFire compared: pricing, SEO, lead génération, and IDX for real estate investors and agents.",
       type: "comparison",
       translations: {
         fr: {
           title: "Carrot vs AgentFire (2026) : Meilleur Createur de Sites Immobiliers",
           excerpt:
-            "Carrot vs AgentFire compares : tarifs, SEO, generation de leads et IDX pour investisseurs et agents immobiliers.",
+            "Carrot vs AgentFire comparés : tarifs, SEO, génération de leads et IDX pour investisseurs et agents immobiliers.",
         },
         es: {
           title: "Carrot vs AgentFire (2026): Mejor Creador de Sitios Web Inmobiliarios",
@@ -783,12 +783,12 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Carrot vs AgentFire (2026): Melhor Criador de Sites Imobiliarios",
           excerpt:
-            "Carrot vs AgentFire comparados: precos, SEO, geracao de leads e IDX para investidores e corretores de imoveis.",
+            "Carrot vs AgentFire comparados: preços, SEO, geracao de leads e IDX para investidores e corretores de imóveis.",
         },
         de: {
           title: "Carrot vs AgentFire (2026): Bester Immobilien-Website-Builder",
           excerpt:
-            "Carrot vs AgentFire verglichen: Preise, SEO, Lead-Generierung und IDX fuer Immobilieninvestoren und Makler.",
+            "Carrot vs AgentFire verglichen: Preise, SEO, Lead-Generierung und IDX für Immobilieninvestoren und Makler.",
         },
       },
     },
@@ -796,13 +796,13 @@ export const sectorArticles: SectorArticles = {
       slug: "placester-vs-real-geeks",
       title: "Placester vs Real Geeks (2026): DIY vs Full-Stack Real Estate Platform",
       excerpt:
-        "Placester vs Real Geeks compared: pricing, website builder, CRM, PPC, and lead generation for real estate agents.",
+        "Placester vs Real Geeks compared: pricing, website builder, CRM, PPC, and lead génération for real estate agents.",
       type: "comparison",
       translations: {
         fr: {
           title: "Placester vs Real Geeks (2026) : DIY vs Plateforme Immobiliere Complete",
           excerpt:
-            "Placester vs Real Geeks compares : tarifs, createur de site, CRM, PPC et generation de leads pour agents immobiliers.",
+            "Placester vs Real Geeks comparés : tarifs, createur de site, CRM, PPC et génération de leads pour agents immobiliers.",
         },
         es: {
           title: "Placester vs Real Geeks (2026): DIY vs Plataforma Inmobiliaria Completa",
@@ -812,12 +812,12 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Placester vs Real Geeks (2026): DIY vs Plataforma Imobiliaria Completa",
           excerpt:
-            "Placester vs Real Geeks comparados: precos, criador de sites, CRM, PPC e geracao de leads para corretores de imoveis.",
+            "Placester vs Real Geeks comparados: preços, criador de sites, CRM, PPC e geracao de leads para corretores de imóveis.",
         },
         de: {
           title: "Placester vs Real Geeks (2026): DIY vs Komplette Immobilienplattform",
           excerpt:
-            "Placester vs Real Geeks verglichen: Preise, Website-Builder, CRM, PPC und Lead-Generierung fuer Immobilienmakler.",
+            "Placester vs Real Geeks verglichen: Preise, Website-Builder, CRM, PPC und Lead-Generierung für Immobilienmakler.",
         },
       },
     },
@@ -828,20 +828,20 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "Sellsy vs Pipedrive Immobilier (2027) : CRM francais vs specialiste du pipeline",
+          title: "Sellsy vs Pipedrive Immobilier (2027) : CRM français vs spécialiste du pipeline",
           excerpt: "Sellsy vs Pipedrive pour agents immobiliers : tarifs, facturation, pipeline et quel CRM generaliste choisir.",
         },
         es: {
           title: "Sellsy vs Pipedrive Inmobiliario (2027): CRM frances vs especialista en pipeline",
-          excerpt: "Sellsy vs Pipedrive para inmobiliarias: precios, facturacion y gestion de pipeline comparados.",
+          excerpt: "Sellsy vs Pipedrive para inmobiliarias: precios, facturación y gestión de pipeline comparados.",
         },
         pt: {
           title: "Sellsy vs Pipedrive Imobiliario (2027): CRM frances vs especialista em pipeline",
-          excerpt: "Sellsy vs Pipedrive para imobiliarias: precos, faturacao e gestao de pipeline comparados.",
+          excerpt: "Sellsy vs Pipedrive para imobiliarias: preços, faturacao e gestão de pipeline comparados.",
         },
         de: {
           title: "Sellsy vs Pipedrive Immobilien (2027): Franzoesisches CRM vs Pipeline-Spezialist",
-          excerpt: "Sellsy vs Pipedrive fuer Immobilien: Preise, Rechnungsstellung und Pipeline-Management im Vergleich.",
+          excerpt: "Sellsy vs Pipedrive für Immobilien: Preise, Rechnungsstellung und Pipeline-Management im Vergleich.",
         },
       },
     },
@@ -852,20 +852,20 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "Monday CRM vs HubSpot Immobilier (2027) : Flexibilite vs puissance marketing",
+          title: "Monday CRM vs HubSpot Immobilier (2027) : Flexibilité vs puissance marketing",
           excerpt: "Monday CRM vs HubSpot pour agents immobiliers : tarifs, marketing, workflows et quel CRM choisir.",
         },
         es: {
           title: "Monday CRM vs HubSpot Inmobiliario (2027): Flexibilidad vs potencia de marketing",
-          excerpt: "Monday CRM vs HubSpot para inmobiliarias: precios, automatizacion de marketing y workflows comparados.",
+          excerpt: "Monday CRM vs HubSpot para inmobiliarias: precios, automatización de marketing y workflows comparados.",
         },
         pt: {
           title: "Monday CRM vs HubSpot Imobiliario (2027): Flexibilidade vs poder de marketing",
-          excerpt: "Monday CRM vs HubSpot para imobiliarias: precos, automacao de marketing e workflows comparados.",
+          excerpt: "Monday CRM vs HubSpot para imobiliarias: preços, automação de marketing e workflows comparados.",
         },
         de: {
           title: "Monday CRM vs HubSpot Immobilien (2027): Workflow-Flexibilitaet vs Marketing-Power",
-          excerpt: "Monday CRM vs HubSpot fuer Immobilien: Preise, Marketing-Automatisierung und Workflows im Vergleich.",
+          excerpt: "Monday CRM vs HubSpot für Immobilien: Preise, Marketing-Automatisierung und Workflows im Vergleich.",
         },
       },
     },
@@ -881,11 +881,11 @@ export const sectorArticles: SectorArticles = {
         },
         es: {
           title: "Top 10 Mejores Software Inmobiliarios en Francia 2027",
-          excerpt: "Ranking de los 10 mejores softwares para agentes inmobiliarios en Francia: Hektor, Apimo, Modelo y mas.",
+          excerpt: "Ranking de los 10 mejores softwares para agentes inmobiliarios en Francia: Hektor, Apimo, Modelo y más.",
         },
         pt: {
           title: "Top 10 Melhores Softwares Imobiliarios na Franca 2027",
-          excerpt: "Ranking dos 10 melhores softwares para corretores de imoveis na Franca: Hektor, Apimo, Modelo e mais.",
+          excerpt: "Ranking dos 10 melhores softwares para corretores de imóveis na Franca: Hektor, Apimo, Modelo e mais.",
         },
         de: {
           title: "Top 10 Beste Immobiliensoftware in Frankreich 2027",
@@ -900,16 +900,16 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "Hektor vs Modelo (2027) : Agence independante vs reseau de mandataires",
-          excerpt: "Hektor vs Modelo (ex-Netty) : tarifs, gestion de reseau et quel logiciel choisir selon votre modele d'agence.",
+          title: "Hektor vs Modelo (2027) : Agence independante vs réseau de mandataires",
+          excerpt: "Hektor vs Modelo (ex-Netty) : tarifs, gestión de réseau et quel logiciel choisir selon votre modèle d'agence.",
         },
         es: {
           title: "Hektor vs Modelo (2027): Agencia independiente vs red de mandatarios",
-          excerpt: "Hektor vs Modelo (ex-Netty): precios, gestion de red y cual elegir segun su modelo de agencia.",
+          excerpt: "Hektor vs Modelo (ex-Netty): precios, gestión de red y cual elegir según su modelo de agencia.",
         },
         pt: {
           title: "Hektor vs Modelo (2027): Agencia independente vs rede de mandatarios",
-          excerpt: "Hektor vs Modelo (ex-Netty): precos, gestao de rede e qual escolher segundo o seu modelo de agencia.",
+          excerpt: "Hektor vs Modelo (ex-Netty): preços, gestão de rede e qual escolher segundo o seu modelo de agencia.",
         },
         de: {
           title: "Hektor vs Modelo (2027): Unabhaengige Agentur vs Makler-Netzwerk",
@@ -925,7 +925,7 @@ export const sectorArticles: SectorArticles = {
       translations: {
         fr: {
           title: "Hektor vs Apimo (2027) : Quel logiciel immobilier choisir ?",
-          excerpt: "Hektor ou Apimo : tarifs, fonctionnalites, diffusion portails et conformite compares pour les agents immobiliers francais.",
+          excerpt: "Hektor ou Apimo : tarifs, fonctionnalités, diffusion portails et conformité comparés pour les agents immobiliers français.",
         },
         es: {
           title: "Hektor vs Apimo (2027): Mejor software inmobiliario para agencias francesas",
@@ -933,11 +933,11 @@ export const sectorArticles: SectorArticles = {
         },
         pt: {
           title: "Hektor vs Apimo (2027): Melhor software imobiliario para agencias francesas",
-          excerpt: "Hektor vs Apimo comparados: precos, funcionalidades, portais e conformidade para agencias imobiliarias.",
+          excerpt: "Hektor vs Apimo comparados: preços, funcionalidades, portais e conformidade para agencias imobiliarias.",
         },
         de: {
-          title: "Hektor vs Apimo (2027): Beste Immobiliensoftware fuer franzoesische Agenturen",
-          excerpt: "Hektor vs Apimo im Vergleich: Preise, Funktionen, Portalverteilung und Compliance fuer Immobilienagenturen.",
+          title: "Hektor vs Apimo (2027): Beste Immobiliensoftware für franzoesische Agenturen",
+          excerpt: "Hektor vs Apimo im Vergleich: Preise, Funktionen, Portalverteilung und Compliance für Immobilienagenturen.",
         },
       },
     },
@@ -945,28 +945,28 @@ export const sectorArticles: SectorArticles = {
       slug: "best-real-estate-software-2027",
       title: "10 Best Real Estate Software Tools for 2027 (Ranked)",
       excerpt:
-        "Compare the top real estate software for agents, teams, and investors. CRM, property management, websites, and deal analysis ranked.",
+        "Comparé the top real estate software for agents, teams, and investors. CRM, property management, websites, and deal analysis ranked.",
       type: "best-of",
       translations: {
         fr: {
           title: "Meilleur Logiciel Immobilier (2027) : Top 10 Classes",
           excerpt:
-            "Comparez les meilleurs logiciels immobiliers pour agents, equipes et investisseurs. CRM, gestion, sites web et analyse classes.",
+            "Comparez les meilleurs logiciels immobiliers pour agents, équipes et investisseurs. CRM, gestión, sites web et analyse classes.",
         },
         es: {
           title: "Mejor Software Inmobiliario (2027): Top 10 Clasificados",
           excerpt:
-            "Compara los mejores softwares inmobiliarios para agentes, equipos e inversores. CRM, gestion, webs y analisis clasificados.",
+            "Compara los mejores softwares inmobiliarios para agentes, equipos e inversores. CRM, gestión, webs y análisis clasificados.",
         },
         pt: {
           title: "Melhor Software Imobiliario (2027): Top 10 Classificados",
           excerpt:
-            "Compare os melhores softwares imobiliarios para corretores, equipes e investidores. CRM, gestao, sites e analise classificados.",
+            "Comparé os melhores softwares imobiliarios para corretores, équipes e investidores. CRM, gestão, sites e análise classificados.",
         },
         de: {
           title: "Beste Immobiliensoftware (2027): Top 10 im Vergleich",
           excerpt:
-            "Vergleichen Sie die beste Immobiliensoftware fuer Makler, Teams und Investoren. CRM, Verwaltung, Websites und Analyse.",
+            "Vergleichen Sie die beste Immobiliensoftware für Makler, Teams und Investoren. CRM, Verwaltung, Websites und Analyse.",
         },
       },
     },
@@ -976,13 +976,13 @@ export const sectorArticles: SectorArticles = {
     {
       slug: "wealthbox-vs-redtail",
       title: "Wealthbox vs Redtail CRM (2027): Best CRM for Financial Advisors",
-      excerpt: "Wealthbox vs Redtail CRM compared: pricing, features, integrations, and which fits your practice.",
+      excerpt: "Wealthbox vs Redtail CRM compared: pricing, features, intégrations, and which fits your practice.",
       type: "comparison",
       translations: {
-        fr: { title: "Wealthbox vs Redtail CRM (2027) : Meilleur CRM pour conseillers financiers", excerpt: "Wealthbox vs Redtail CRM compares : tarifs, fonctionnalites, integrations et quel CRM choisir." },
+        fr: { title: "Wealthbox vs Redtail CRM (2027) : Meilleur CRM pour conseillers financiers", excerpt: "Wealthbox vs Redtail CRM comparés : tarifs, fonctionnalités, intégrations et quel CRM choisir." },
         es: { title: "Wealthbox vs Redtail CRM (2027): Mejor CRM para asesores financieros", excerpt: "Wealthbox vs Redtail CRM comparados: precios, funcionalidades e integraciones." },
-        pt: { title: "Wealthbox vs Redtail CRM (2027): Melhor CRM para consultores financeiros", excerpt: "Wealthbox vs Redtail CRM comparados: precos, funcionalidades e integracoes." },
-        de: { title: "Wealthbox vs Redtail CRM (2027): Bestes CRM fuer Finanzberater", excerpt: "Wealthbox vs Redtail CRM im Vergleich: Preise, Funktionen und Integrationen." },
+        pt: { title: "Wealthbox vs Redtail CRM (2027): Melhor CRM para consultores financeiros", excerpt: "Wealthbox vs Redtail CRM comparados: preços, funcionalidades e integrações." },
+        de: { title: "Wealthbox vs Redtail CRM (2027): Bestes CRM für Finanzberater", excerpt: "Wealthbox vs Redtail CRM im Vergleich: Preise, Funktionen und Integrationen." },
       },
     },
     {
@@ -991,9 +991,9 @@ export const sectorArticles: SectorArticles = {
       excerpt: "Monday CRM vs Salesforce Financial Services Cloud: pricing, compliance, AUM tracking compared.",
       type: "comparison",
       translations: {
-        fr: { title: "Monday CRM vs Salesforce FSC (2027) : CRM abordable vs enterprise finance", excerpt: "Monday CRM vs Salesforce FSC compares : tarifs, conformite et suivi AUM." },
+        fr: { title: "Monday CRM vs Salesforce FSC (2027) : CRM abordable vs enterprise finance", excerpt: "Monday CRM vs Salesforce FSC comparés : tarifs, conformité et suivi AUM." },
         es: { title: "Monday CRM vs Salesforce FSC (2027): CRM asequible vs enterprise finanzas", excerpt: "Monday CRM vs Salesforce FSC comparados: precios, cumplimiento y seguimiento AUM." },
-        pt: { title: "Monday CRM vs Salesforce FSC (2027): CRM acessivel vs enterprise financas", excerpt: "Monday CRM vs Salesforce FSC comparados: precos, conformidade e acompanhamento AUM." },
+        pt: { title: "Monday CRM vs Salesforce FSC (2027): CRM acessível vs enterprise financas", excerpt: "Monday CRM vs Salesforce FSC comparados: preços, conformidade e acompanhamento AUM." },
         de: { title: "Monday CRM vs Salesforce FSC (2027): Erschwingliches CRM vs Enterprise-Finanz-CRM", excerpt: "Monday CRM vs Salesforce FSC im Vergleich: Preise, Compliance und AUM-Tracking." },
       },
     },
@@ -1003,10 +1003,10 @@ export const sectorArticles: SectorArticles = {
       excerpt: "HubSpot vs Zoho CRM for advisors: free tiers, marketing automation, AI features, and pricing compared.",
       type: "comparison",
       translations: {
-        fr: { title: "HubSpot vs Zoho CRM pour Conseillers Financiers (2027) : Marketing vs valeur", excerpt: "HubSpot vs Zoho CRM pour conseillers : plans gratuits, marketing automation et IA compares." },
-        es: { title: "HubSpot vs Zoho CRM para Asesores Financieros (2027): Marketing vs valor", excerpt: "HubSpot vs Zoho CRM para asesores: planes gratis, automatizacion y IA comparados." },
-        pt: { title: "HubSpot vs Zoho CRM para Consultores Financeiros (2027): Marketing vs valor", excerpt: "HubSpot vs Zoho CRM para consultores: planos gratis, automacao e IA comparados." },
-        de: { title: "HubSpot vs Zoho CRM fuer Finanzberater (2027): Marketing-Power vs Preis-Leistung", excerpt: "HubSpot vs Zoho CRM fuer Berater: kostenlose Plaene, Automatisierung und KI im Vergleich." },
+        fr: { title: "HubSpot vs Zoho CRM pour Conseillers Financiers (2027) : Marketing vs valeur", excerpt: "HubSpot vs Zoho CRM pour conseillers : plans gratuits, marketing automation et IA comparés." },
+        es: { title: "HubSpot vs Zoho CRM para Asesores Financieros (2027): Marketing vs valor", excerpt: "HubSpot vs Zoho CRM para asesores: planes grátis, automatización y IA comparados." },
+        pt: { title: "HubSpot vs Zoho CRM para Consultores Financeiros (2027): Marketing vs valor", excerpt: "HubSpot vs Zoho CRM para consultores: planos grátis, automação e IA comparados." },
+        de: { title: "HubSpot vs Zoho CRM für Finanzberater (2027): Marketing-Power vs Preis-Leistung", excerpt: "HubSpot vs Zoho CRM für Berater: kostenlose Plaene, Automatisierung und KI im Vergleich." },
       },
     },
     {
@@ -1015,10 +1015,10 @@ export const sectorArticles: SectorArticles = {
       excerpt: "QuickBooks vs FreshBooks for advisors: pricing, reporting, payroll, and invoicing compared.",
       type: "comparison",
       translations: {
-        fr: { title: "QuickBooks vs FreshBooks pour Conseillers Financiers (2027) : Comptabilite complete vs simplifiee", excerpt: "QuickBooks vs FreshBooks pour conseillers : tarifs, rapports, paie et facturation compares." },
-        es: { title: "QuickBooks vs FreshBooks para Asesores Financieros (2027): Contabilidad completa vs simplificada", excerpt: "QuickBooks vs FreshBooks para asesores: precios, informes, nomina y facturacion comparados." },
-        pt: { title: "QuickBooks vs FreshBooks para Consultores Financeiros (2027): Contabilidade completa vs simplificada", excerpt: "QuickBooks vs FreshBooks para consultores: precos, relatorios, folha de pagamento e faturacao comparados." },
-        de: { title: "QuickBooks vs FreshBooks fuer Finanzberater (2027): Komplette vs vereinfachte Buchhaltung", excerpt: "QuickBooks vs FreshBooks fuer Berater: Preise, Berichte, Lohnbuchhaltung und Rechnungsstellung im Vergleich." },
+        fr: { title: "QuickBooks vs FreshBooks pour Conseillers Financiers (2027) : Comptabilité complete vs simplifiee", excerpt: "QuickBooks vs FreshBooks pour conseillers : tarifs, rapports, paie et facturation comparés." },
+        es: { title: "QuickBooks vs FreshBooks para Asesores Financieros (2027): Contabilidad completa vs simplificada", excerpt: "QuickBooks vs FreshBooks para asesores: precios, informes, nomina y facturación comparados." },
+        pt: { title: "QuickBooks vs FreshBooks para Consultores Financeiros (2027): Contabilidade completa vs simplificada", excerpt: "QuickBooks vs FreshBooks para consultores: preços, relatórios, folha de pagamento e faturacao comparados." },
+        de: { title: "QuickBooks vs FreshBooks für Finanzberater (2027): Komplette vs vereinfachte Buchhaltung", excerpt: "QuickBooks vs FreshBooks für Berater: Preise, Berichte, Lohnbuchhaltung und Rechnungsstellung im Vergleich." },
       },
     },
     {
@@ -1027,10 +1027,10 @@ export const sectorArticles: SectorArticles = {
       excerpt: "Top 10 software for financial advisors: CRM, planning, portfolio management, and accounting ranked.",
       type: "best-of",
       translations: {
-        fr: { title: "Top 10 Meilleurs Logiciels pour Conseillers Financiers 2027", excerpt: "Classement des 10 meilleurs logiciels pour conseillers financiers : CRM, planification, portefeuille et comptabilite." },
-        es: { title: "Top 10 Mejores Software para Asesores Financieros 2027", excerpt: "Ranking de los 10 mejores softwares para asesores financieros: CRM, planificacion, cartera y contabilidad." },
+        fr: { title: "Top 10 Meilleurs Logiciels pour Conseillers Financiers 2027", excerpt: "Classement des 10 meilleurs logiciels pour conseillers financiers : CRM, planification, portefeuille et comptabilité." },
+        es: { title: "Top 10 Mejores Software para Asesores Financieros 2027", excerpt: "Ranking de los 10 mejores softwares para asesores financieros: CRM, planificación, cartera y contabilidad." },
         pt: { title: "Top 10 Melhores Softwares para Consultores Financeiros 2027", excerpt: "Ranking dos 10 melhores softwares para consultores financeiros: CRM, planejamento, carteira e contabilidade." },
-        de: { title: "Top 10 Beste Software fuer Finanzberater 2027", excerpt: "Ranking der 10 besten Softwares fuer Finanzberater: CRM, Planung, Portfolio und Buchhaltung." },
+        de: { title: "Top 10 Beste Software für Finanzberater 2027", excerpt: "Ranking der 10 besten Softwares für Finanzberater: CRM, Planung, Portfolio und Buchhaltung." },
       },
     },
   ],
@@ -1059,16 +1059,16 @@ export const sectorArticles: SectorArticles = {
       slug: "bonsai-vs-honeybook",
       title: "Bonsai vs HoneyBook (2026): Best Business Management for Freelancers",
       excerpt:
-        "Solo freelancer tools vs creative business clientflow — compare contracts, invoicing, proposals, and automation features.",
+        "Solo freelancer tools vs creative business clientflow — comparé contracts, invoicing, proposals, and automation features.",
       type: "comparison",
       translations: {
         fr: {
-          title: "Bonsai vs HoneyBook (2026) : Meilleur Outil de Gestion pour Freelances",
+          title: "Bonsai vs HoneyBook (2026) : Meilleur Outil de Gestión pour Freelances",
           excerpt:
-            "Outils pour freelances solo vs gestion clientèle créative — comparez contrats, facturation, devis et automatisation.",
+            "Outils pour freelances solo vs gestión clientèle créative — comparez contrats, facturation, devis et automatisation.",
         },
         es: {
-          title: "Bonsai vs HoneyBook (2026): Mejor Gestión de Negocios para Freelancers",
+          title: "Bonsai vs HoneyBook (2026): Mejor Gestión de Negócios para Freelancers",
           excerpt:
             "Herramientas para freelancers vs flujo de clientes creativos — compara contratos, facturación, propuestas y automatización.",
         },
@@ -1089,7 +1089,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "QuickBooks vs Xero (2026): Duelo de Software Contable",
           excerpt:
-            "El líder fiscal en Norteamérica vs valor global con usuarios ilimitados — ¿cuál plataforma es mejor para tu negocio freelance?",
+            "El líder fiscal en Norteamérica vs valor global con usuarios ilimitados — ¿cuál plataforma es mejor para tu negócio freelance?",
         },
       },
     },
@@ -1097,7 +1097,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-freelancer-tools",
       title: "7 Best Freelancer Tools (2026): Invoicing, Accounting & More",
       excerpt:
-        "Compare the top tools for freelancers. We ranked FreshBooks, Wave, Bonsai, HoneyBook, QuickBooks Self-Employed, AND CO and Xero for 2026.",
+        "Comparé the top tools for freelancers. We ranked FreshBooks, Wave, Bonsai, HoneyBook, QuickBooks Self-Employed, AND CO and Xero for 2026.",
       type: "best-of",
       translations: {
         fr: {
@@ -1113,7 +1113,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Ferramentas para Freelancers (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores ferramentas para freelancers em 2026 — FreshBooks, Wave, Bonsai, HoneyBook e mais — classificadas por faturamento e contabilidade.",
+            "Comparé as melhores ferramentas para freelancers em 2026 — FreshBooks, Wave, Bonsai, HoneyBook e mais — classificadas por faturamento e contabilidade.",
         },
         de: {
           title: "Beste Freelancer-Tools (2026): Top 7 im Vergleich",
@@ -1133,7 +1133,7 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "Dentrix vs Open Dental (2026) : Meilleur Logiciel de Gestion pour Dentistes",
+          title: "Dentrix vs Open Dental (2026) : Meilleur Logiciel de Gestión pour Dentistes",
           excerpt:
             "Les deux logiciels dentaires les plus utilisés comparés sur les fonctionnalités, tarifs, cloud vs serveur et le meilleur choix pour votre cabinet.",
         },
@@ -1186,13 +1186,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-dental-software",
       title: "Best Dental Software (2026): Top 7 Practice Management Tools Ranked",
       excerpt:
-        "Compare the 7 best dental practice management software in 2026 — Dentrix, Open Dental, and more — ranked on features, pricing, and ease.",
+        "Comparé the 7 best dental practice management software in 2026 — Dentrix, Open Dental, and more — ranked on features, pricing, and ease.",
       type: "best-of",
       translations: {
         fr: {
           title: "Meilleur Logiciel Dentaire (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les 7 meilleurs logiciels de gestion de cabinet dentaire en 2026 — Dentrix, Open Dental et plus — classés par fonctionnalités et tarifs.",
+            "Comparez les 7 meilleurs logiciels de gestión de cabinet dentaire en 2026 — Dentrix, Open Dental et plus — classés par fonctionnalités et tarifs.",
         },
         es: {
           title: "Mejor Software Dental (2026): Top 7 Clasificados",
@@ -1202,7 +1202,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software Dental (2026): Top 7 Classificados",
           excerpt:
-            "Compare os 7 melhores softwares de gestão de consultório dental em 2026 — Dentrix, Open Dental e mais — classificados por funcionalidades e preços.",
+            "Comparé os 7 melhores softwares de gestão de consultório dental em 2026 — Dentrix, Open Dental e mais — classificados por funcionalidades e preços.",
         },
         de: {
           title: "Beste Zahnarzt-Software (2026): Top 7 im Vergleich",
@@ -1218,7 +1218,7 @@ export const sectorArticles: SectorArticles = {
       slug: "pic-time-vs-shootproof",
       title: "Pic-Time vs ShootProof (2026): Best Gallery Platform for Photographers",
       excerpt:
-        "Two leading photo gallery platforms compared on client experience, print sales, pricing, and which fits your photography business.",
+        "Two leading photo gallery platforms compared on client expérience, print sales, pricing, and which fits your photography business.",
       type: "comparison",
       translations: {
         fr: {
@@ -1305,7 +1305,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "SmugMug vs ShootProof (2026): Mejor Plataforma Foto para Ventas y Almacenamiento",
           excerpt:
-            "Almacenamiento ilimitado con sitio portfolio vs proofing enfocado con herramientas de negocio — ¿cuál te genera más ingresos?",
+            "Almacenamiento ilimitado con sitio portfolio vs proofing enfocado con herramientas de negócio — ¿cuál te genera más ingresos?",
         },
       },
     },
@@ -1338,7 +1338,7 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "CloudSpot vs Pic-Time (2026) : Meilleure Galerie pour Photographes",
           excerpt:
-            "Galerie CRM tout-en-un vs galerie axée design — gestion client, présentation et laquelle simplifie votre quotidien.",
+            "Galerie CRM tout-en-un vs galerie axée design — gestión client, présentation et laquelle simplifie votre quotidien.",
         },
         es: {
           title: "CloudSpot vs Pic-Time (2026): Mejor Plataforma de Galería para Fotógrafos",
@@ -1362,7 +1362,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Dubsado vs HoneyBook (2026): Mejor CRM para Fotógrafos",
           excerpt:
-            "Personalización profunda vs simplicidad elegante — contratos, flujos, precios y cuál se adapta a tu estilo de reservas.",
+            "Personalización profunda vs simplicidad élégante — contratos, flujos, precios y cuál se adapta a tu estilo de reservas.",
         },
       },
     },
@@ -1400,7 +1400,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Sprout Studio vs HoneyBook (2026): Mejor Todo-en-Uno para Fotógrafos",
           excerpt:
-            "El todo-en-uno nativo para foto vs el motor de negocio creativo — ¿cuál plataforma reemplaza realmente todas tus herramientas?",
+            "El todo-en-uno nativo para foto vs el motor de negócio creativo — ¿cuál plataforma reemplaza realmente todas tus herramientas?",
         },
       },
     },
@@ -1408,7 +1408,7 @@ export const sectorArticles: SectorArticles = {
       slug: "pixellu-vs-pic-time",
       title: "Pixellu vs Pic-Time (2026): Best Gallery & Album Design for Photographers",
       excerpt:
-        "Album design powerhouse vs gallery delivery specialist — design tools, client experience, and upsell revenue potential.",
+        "Album design powerhouse vs gallery delivery specialist — design tools, client expérience, and upsell revenue potential.",
       type: "comparison",
       translations: {
         fr: {
@@ -1427,13 +1427,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-photography-software",
       title: "7 Best Photography Software in 2026 (Tested & Ranked)",
       excerpt:
-        "Compare the best photography software for galleries, editing, and client management. Pic-Time, Lightroom, Capture One and more ranked.",
+        "Comparé the best photography software for galleries, editing, and client management. Pic-Time, Lightroom, Capture One and more ranked.",
       type: "best-of",
       translations: {
         fr: {
           title: "Meilleur Logiciel de Photographie (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les meilleurs logiciels photo en 2026 — galeries, retouche et gestion clients — Pic-Time, Lightroom, Capture One et plus classés.",
+            "Comparez les meilleurs logiciels photo en 2026 — galeries, retouche et gestión clients — Pic-Time, Lightroom, Capture One et plus classés.",
         },
         es: {
           title: "Mejor Software de Fotografía (2026): Top 7 Clasificados",
@@ -1443,7 +1443,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Fotografia (2026): Top 7 Classificados",
           excerpt:
-            "Compare os melhores softwares de fotografia em 2026 — galerias, edição e gestão de clientes — Pic-Time, Lightroom, Capture One e mais classificados.",
+            "Comparé os melhores softwares de fotografia em 2026 — galerias, edição e gestão de clientes — Pic-Time, Lightroom, Capture One e mais classificados.",
         },
         de: {
           title: "Beste Fotografie-Software (2026): Top 7 im Vergleich",
@@ -1465,7 +1465,7 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Mindbody vs Gymdesk (2026) : Meilleur Logiciel pour Salles de Sport et Studios Fitness",
           excerpt:
-            "Deux plateformes de gestion de salle comparées sur les outils d'abonnement, réservation de cours, tarifs et le meilleur choix.",
+            "Deux plateformes de gestión de salle comparées sur les outils d'abonnement, réservation de cours, tarifs et le meilleur choix.",
         },
         es: {
           title: "Mindbody vs Gymdesk (2026): Mejor Software para Gimnasios y Estudios Fitness",
@@ -1478,7 +1478,7 @@ export const sectorArticles: SectorArticles = {
       slug: "mindbody-vs-wellnessliving",
       title: "Mindbody vs WellnessLiving (2026): Gym & Studio Software Compared",
       excerpt:
-        "The industry giant vs the value challenger — compare pricing, features, app marketplace, and customer reviews for fitness businesses.",
+        "The industry giant vs the value challenger — comparé pricing, features, app marketplace, and customer reviews for fitness businesses.",
       type: "comparison",
       translations: {
         fr: {
@@ -1501,9 +1501,9 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "Zen Planner vs Glofox (2026) : Duel des Logiciels de Gestion de Salle",
+          title: "Zen Planner vs Glofox (2026) : Duel des Logiciels de Gestión de Salle",
           excerpt:
-            "Deux plateformes fitness comparées sur la gestion des abonnements, planification des cours, applis mobiles et tarifs.",
+            "Deux plateformes fitness comparées sur la gestión des abonnements, planification des cours, applis mobiles et tarifs.",
         },
         es: {
           title: "Zen Planner vs Glofox (2026): Duelo de Software de Gestión de Gimnasios",
@@ -1516,13 +1516,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-fitness-software",
       title: "7 Best Fitness & Gym Software (2026): Manage Members & Classes",
       excerpt:
-        "Compare the top gym management platforms. We ranked Mindbody, Gymdesk, WellnessLiving, Zen Planner, Glofox, Vagaro and PushPress for 2026.",
+        "Comparé the top gym management platforms. We ranked Mindbody, Gymdesk, WellnessLiving, Zen Planner, Glofox, Vagaro and PushPress for 2026.",
       type: "best-of",
       translations: {
         fr: {
           title: "Meilleur Logiciel Fitness et Gym (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les meilleures plateformes de gestion de salle en 2026 — Mindbody, Gymdesk, WellnessLiving et plus — classées par fonctionnalités et tarifs.",
+            "Comparez les meilleures plateformes de gestión de salle en 2026 — Mindbody, Gymdesk, WellnessLiving et plus — classées par fonctionnalités et tarifs.",
         },
         es: {
           title: "Mejor Software de Fitness y Gimnasio (2026): Top 7 Clasificados",
@@ -1532,7 +1532,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Fitness e Academia (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores plataformas de gestão de academia em 2026 — Mindbody, Gymdesk, WellnessLiving e mais — classificadas por funcionalidades e preços.",
+            "Comparé as melhores plataformas de gestão de academia em 2026 — Mindbody, Gymdesk, WellnessLiving e mais — classificadas por funcionalidades e preços.",
         },
         de: {
           title: "Beste Fitness- & Gym-Software (2026): Top 7 im Vergleich",
@@ -1548,7 +1548,7 @@ export const sectorArticles: SectorArticles = {
       slug: "klaviyo-vs-omnisend",
       title: "Klaviyo vs Omnisend (2026): Best Email Marketing for E-commerce",
       excerpt:
-        "Two top e-commerce email platforms compared on automation, pricing, Shopify integration, and which fits your store size.",
+        "Two top e-commerce email platforms compared on automation, pricing, Shopify intégration, and which fits your store size.",
       type: "comparison",
       translations: {
         fr: {
@@ -1567,7 +1567,7 @@ export const sectorArticles: SectorArticles = {
       slug: "klaviyo-vs-mailchimp",
       title: "Klaviyo vs Mailchimp (2026): E-commerce Email Marketing Compared",
       excerpt:
-        "E-commerce specialist vs all-purpose email giant — compare pricing, automation, segmentation, and Shopify integration.",
+        "E-commerce specialist vs all-purpose email giant — comparé pricing, automation, segmentation, and Shopify intégration.",
       type: "comparison",
       translations: {
         fr: {
@@ -1586,7 +1586,7 @@ export const sectorArticles: SectorArticles = {
       slug: "yotpo-vs-judgeme",
       title: "Yotpo vs Judge.me (2026): Product Review Platforms Compared",
       excerpt:
-        "Enterprise review suite vs affordable Shopify-native reviews — compare pricing, features, SEO benefits, and UGC tools.",
+        "Enterprise review suite vs affordable Shopify-native reviews — comparé pricing, features, SEO benefits, and UGC tools.",
       type: "comparison",
       translations: {
         fr: {
@@ -1605,7 +1605,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-ecommerce-tools",
       title: "Best Ecommerce Marketing Tools (2026): Top 7 Platforms Ranked",
       excerpt:
-        "Compare the 7 best ecommerce marketing tools in 2026 — Klaviyo, Omnisend, Yotpo, and more — ranked on email, reviews, and ROI.",
+        "Comparé the 7 best ecommerce marketing tools in 2026 — Klaviyo, Omnisend, Yotpo, and more — ranked on email, reviews, and ROI.",
       type: "best-of",
       translations: {
         fr: {
@@ -1621,7 +1621,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Ferramentas de Marketing Ecommerce (2026): Top 7 Classificados",
           excerpt:
-            "Compare as 7 melhores ferramentas de marketing ecommerce em 2026 — Klaviyo, Omnisend, Yotpo e mais — classificadas por email, avaliações e ROI.",
+            "Comparé as 7 melhores ferramentas de marketing ecommerce em 2026 — Klaviyo, Omnisend, Yotpo e mais — classificadas por email, avaliações e ROI.",
         },
         de: {
           title: "Beste E-Commerce-Marketing-Tools (2026): Top 7 im Vergleich",
@@ -1637,7 +1637,7 @@ export const sectorArticles: SectorArticles = {
       slug: "activecampaign-vs-mailchimp",
       title: "ActiveCampaign vs Mailchimp (2026): Which Email Tool Wins?",
       excerpt:
-        "Compare automation depth, pricing, CRM features, and deliverability to find the right email marketing platform for your business.",
+        "Comparé automation depth, pricing, CRM features, and deliverability to find the right email marketing platform for your business.",
       type: "comparison",
       translations: {
         fr: {
@@ -1648,7 +1648,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "ActiveCampaign vs Mailchimp (2026): ¿Cuál Herramienta de Email Gana?",
           excerpt:
-            "Compara la profundidad de automatización, precios, CRM y entregabilidad para encontrar la plataforma de email ideal.",
+            "Compara la profundidad de automatización, precios, CRM y entregabilidad para encontrar la plataforma de email idéal.",
         },
       },
     },
@@ -1820,7 +1820,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-email-marketing",
       title: "Best Email Marketing Software (2026): Top 7 Platforms Ranked",
       excerpt:
-        "Compare the 7 best email marketing platforms in 2026 — Mailchimp, ActiveCampaign, ConvertKit, and more — ranked on automation and value.",
+        "Comparé the 7 best email marketing platforms in 2026 — Mailchimp, ActiveCampaign, ConvertKit, and more — ranked on automation and value.",
       type: "best-of",
       translations: {
         fr: {
@@ -1836,7 +1836,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Email Marketing (2026): Top 7 Classificados",
           excerpt:
-            "Compare as 7 melhores plataformas de email marketing em 2026 — Mailchimp, ActiveCampaign, ConvertKit e mais — classificadas por automação e valor.",
+            "Comparé as 7 melhores plataformas de email marketing em 2026 — Mailchimp, ActiveCampaign, ConvertKit e mais — classificadas por automação e valor.",
         },
         de: {
           title: "Beste E-Mail-Marketing-Software (2026): Top 7 im Vergleich",
@@ -1881,18 +1881,18 @@ export const sectorArticles: SectorArticles = {
       slug: "asana-vs-monday",
       title: "Asana vs Monday.com (2026): Project Management Showdown",
       excerpt:
-        "Compare task management, pricing, views, and automations to find the right project management tool for your team.",
+        "Comparé task management, pricing, views, and automations to find the right project management tool for your team.",
       type: "comparison",
       translations: {
         fr: {
-          title: "Asana vs Monday.com (2026) : Duel de la Gestion de Projets",
+          title: "Asana vs Monday.com (2026) : Duel de la Gestión de Projets",
           excerpt:
-            "Comparez gestion des tâches, tarifs, vues et automatisations pour trouver le bon outil de gestion de projets pour votre équipe.",
+            "Comparez gestión des tâches, tarifs, vues et automatisations pour trouver le bon outil de gestión de projets pour votre équipe.",
         },
         es: {
           title: "Asana vs Monday.com (2026): Duelo de Gestión de Proyectos",
           excerpt:
-            "Compara gestión de tareas, precios, vistas y automatizaciones para encontrar la herramienta ideal para tu equipo.",
+            "Compara gestión de tareas, precios, vistas y automatizaciones para encontrar la herramienta idéal para tu equipo.",
         },
       },
     },
@@ -1948,13 +1948,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-project-management",
       title: "7 Best Project Management Tools in 2026 (Tested & Ranked)",
       excerpt:
-        "Compare the best project management software. Asana, Monday.com, ClickUp, Trello, Notion, Basecamp, and Wrike ranked by features and pricing.",
+        "Comparé the best project management software. Asana, Monday.com, ClickUp, Trello, Notion, Basecamp, and Wrike ranked by features and pricing.",
       type: "best-of",
       translations: {
         fr: {
-          title: "Meilleurs Outils de Gestion de Projets (2026) : Top 7 Classés",
+          title: "Meilleurs Outils de Gestión de Projets (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les meilleurs logiciels de gestion de projets en 2026 — Asana, Monday.com, ClickUp, Trello et plus — classés par fonctionnalités et tarifs.",
+            "Comparez les meilleurs logiciels de gestión de projets en 2026 — Asana, Monday.com, ClickUp, Trello et plus — classés par fonctionnalités et tarifs.",
         },
         es: {
           title: "Mejores Herramientas de Gestión de Proyectos (2026): Top 7 Clasificados",
@@ -1964,7 +1964,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Ferramentas de Gestão de Projetos (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores ferramentas de gestão de projetos em 2026 — Asana, Monday.com, ClickUp, Trello e mais — classificadas por funcionalidades e preços.",
+            "Comparé as melhores ferramentas de gestão de projetos em 2026 — Asana, Monday.com, ClickUp, Trello e mais — classificadas por funcionalidades e preços.",
         },
         de: {
           title: "Beste Projektmanagement-Tools (2026): Top 7 im Vergleich",
@@ -1981,9 +1981,9 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "Monday.com vs Asana (2026) : Quel Outil de Gestion de Projet Choisir ?",
+          title: "Monday.com vs Asana (2026) : Quel Outil de Gestión de Projet Choisir ?",
           excerpt:
-            "Monday.com vs Asana comparés sur les fonctionnalités, tarifs, automatisations et adaptabilité. Trouvez le bon outil de gestion de projet.",
+            "Monday.com vs Asana comparés sur les fonctionnalités, tarifs, automatisations et adaptabilité. Trouvez le bon outil de gestión de projet.",
         },
         es: {
           title: "Monday.com vs Asana (2026): ¿Cuál Herramienta de Gestión de Proyectos Gana?",
@@ -1993,7 +1993,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Monday.com vs Asana (2026): Qual Ferramenta de Gestão de Projetos Vence?",
           excerpt:
-            "Monday.com vs Asana comparados em funcionalidades, preços, automações e adaptabilidade. Encontre a ferramenta de gestão ideal.",
+            "Monday.com vs Asana comparados em funcionalidades, preços, automações e adaptabilidade. Encontre a ferramenta de gestão idéal.",
         },
         de: {
           title: "Monday.com vs Asana (2026): Welches Projektmanagement-Tool Gewinnt?",
@@ -2011,9 +2011,9 @@ export const sectorArticles: SectorArticles = {
       excerpt: "The #1 accounting platform vs the freelancer favorite — pricing, invoicing, payroll, and reporting compared.",
       type: "comparison",
       translations: {
-        fr: { title: "QuickBooks vs FreshBooks (2027) : Meilleurs logiciels comptables compares", excerpt: "Le leader comptable vs le favori des freelances — prix, facturation, paie et rapports compares." },
-        es: { title: "QuickBooks vs FreshBooks (2027): Mejor software contable comparado", excerpt: "El lider contable vs el favorito de freelancers — precios, facturacion, nomina y reportes." },
-        pt: { title: "QuickBooks vs FreshBooks (2027): Melhor software contabil comparado", excerpt: "O lider contabil vs o favorito dos freelancers — precos, faturacao, folha e relatorios." },
+        fr: { title: "QuickBooks vs FreshBooks (2027) : Meilleurs logiciels comptables comparés", excerpt: "Le leader comptable vs le favori des freelances — prix, facturation, paie et rapports comparés." },
+        es: { title: "QuickBooks vs FreshBooks (2027): Mejor software contable comparado", excerpt: "El lider contable vs el favorito de freelancers — precios, facturación, nomina y reportes." },
+        pt: { title: "QuickBooks vs FreshBooks (2027): Melhor software contábil comparado", excerpt: "O lider contábil vs o favorito dos freelancers — preços, faturacao, folha e relatórios." },
         de: { title: "QuickBooks vs FreshBooks (2027): Beste Buchhaltungssoftware im Vergleich", excerpt: "Der Buchhaltungsstandard vs der Freelancer-Favorit — Preise, Rechnungen und Berichte." },
       },
     },
@@ -2035,9 +2035,9 @@ export const sectorArticles: SectorArticles = {
       excerpt: "International cloud accounting vs 100% free bookkeeping — when to stay free and when to upgrade.",
       type: "comparison",
       translations: {
-        fr: { title: "Xero vs Wave (2027) : Cloud premium vs comptabilite gratuite", excerpt: "Comptabilite cloud internationale vs tenue de livres 100% gratuite — quand rester gratuit et quand upgrader." },
-        es: { title: "Xero vs Wave (2027): Cloud premium vs contabilidad gratis", excerpt: "Contabilidad cloud internacional vs teneuria gratis — cuando quedarse gratis y cuando upgradar." },
-        pt: { title: "Xero vs Wave (2027): Cloud premium vs contabilidade gratis", excerpt: "Contabilidade cloud internacional vs escrituracao gratis — quando ficar gratis e quando atualizar." },
+        fr: { title: "Xero vs Wave (2027) : Cloud premium vs comptabilité gratuite", excerpt: "Comptabilité cloud internationale vs tenue de livres 100% gratuite — quand rester gratuit et quand upgrader." },
+        es: { title: "Xero vs Wave (2027): Cloud premium vs contabilidad grátis", excerpt: "Contabilidad cloud internacional vs teneuria grátis — cuando quedarse grátis y cuando upgradar." },
+        pt: { title: "Xero vs Wave (2027): Cloud premium vs contabilidade grátis", excerpt: "Contabilidade cloud internacional vs escrituracao grátis — quando ficar grátis e quando atualizar." },
         de: { title: "Xero vs Wave (2027): Premium Cloud vs kostenlose Buchhaltung", excerpt: "Internationale Cloud-Buchhaltung vs kostenlose Buchfuehrung — wann kostenlos bleiben, wann upgraden." },
       },
     },
@@ -2047,9 +2047,9 @@ export const sectorArticles: SectorArticles = {
       excerpt: "Free Zoho ecosystem vs premium invoicing UX — automation, pricing, and time tracking compared.",
       type: "comparison",
       translations: {
-        fr: { title: "Zoho Books vs FreshBooks (2027) : Ecosysteme vs specialiste facturation", excerpt: "Ecosysteme Zoho gratuit vs UX facturation premium — automatisation, prix et suivi du temps." },
-        es: { title: "Zoho Books vs FreshBooks (2027): Ecosistema vs especialista facturacion", excerpt: "Ecosistema Zoho gratis vs UX facturacion premium — automatizacion, precios y seguimiento tiempo." },
-        pt: { title: "Zoho Books vs FreshBooks (2027): Ecossistema vs especialista faturacao", excerpt: "Ecossistema Zoho gratis vs UX faturacao premium — automacao, precos e controle de tempo." },
+        fr: { title: "Zoho Books vs FreshBooks (2027) : Écosystème vs spécialiste facturation", excerpt: "Écosystème Zoho gratuit vs UX facturation premium — automatisation, prix et suivi du temps." },
+        es: { title: "Zoho Books vs FreshBooks (2027): Ecosistema vs especialista facturación", excerpt: "Ecosistema Zoho grátis vs UX facturación premium — automatización, precios y seguimiento tiempo." },
+        pt: { title: "Zoho Books vs FreshBooks (2027): Ecossistema vs especialista faturacao", excerpt: "Ecossistema Zoho grátis vs UX faturacao premium — automação, preços e contrôlé de tempo." },
         de: { title: "Zoho Books vs FreshBooks (2027): Oekosystem vs Rechnungsspezialist", excerpt: "Kostenloses Zoho-Oekosystem vs Premium-Rechnungs-UX — Automatisierung, Preise und Zeiterfassung." },
       },
     },
@@ -2060,8 +2060,8 @@ export const sectorArticles: SectorArticles = {
       type: "best-of",
       translations: {
         fr: { title: "Top 10 Meilleurs Logiciels Comptables 2027 : Guide complet", excerpt: "QuickBooks, Xero, FreshBooks, Wave, Zoho, Sage, Pennylane — classes par categorie et taille d'entreprise." },
-        es: { title: "Top 10 Mejores Software Contable 2027: Guia completa", excerpt: "QuickBooks, Xero, FreshBooks, Wave, Zoho, Sage, Pennylane — clasificados por categoria y tamano." },
-        pt: { title: "Top 10 Melhores Softwares Contabeis 2027: Guia completo", excerpt: "QuickBooks, Xero, FreshBooks, Wave, Zoho, Sage, Pennylane — classificados por categoria e tamanho." },
+        es: { title: "Top 10 Mejores Software Contable 2027: Guía completa", excerpt: "QuickBooks, Xero, FreshBooks, Wave, Zoho, Sage, Pennylane — clasificados por categoria y tamaño." },
+        pt: { title: "Top 10 Melhores Softwares Contabeis 2027: Guía completo", excerpt: "QuickBooks, Xero, FreshBooks, Wave, Zoho, Sage, Pennylane — classificados por categoria e tamanho." },
         de: { title: "Top 10 Beste Buchhaltungssoftware 2027: Kompletter Leitfaden", excerpt: "QuickBooks, Xero, FreshBooks, Wave, Zoho, Sage, Pennylane — nach Kategorie und Unternehmensgroesse." },
       },
     },
@@ -2069,7 +2069,7 @@ export const sectorArticles: SectorArticles = {
       slug: "quickbooks-vs-xero",
       title: "QuickBooks vs Xero (2026): Which Accounting Software Is Better?",
       excerpt:
-        "Compare pricing, invoicing, payroll, bank reconciliation, and reporting to pick the best accounting platform for your business.",
+        "Comparé pricing, invoicing, payroll, bank reconciliation, and reporting to pick the best accounting platform for your business.",
       type: "comparison",
       translations: {
         fr: {
@@ -2121,7 +2121,7 @@ export const sectorArticles: SectorArticles = {
             "La plateforme gratuite Wave vs la puissance abordable de Zoho Books — facturation, automatisation et reporting comparés.",
         },
         es: {
-          title: "Wave vs Zoho Books (2026): Gratis vs Asequible en Contabilidad",
+          title: "Wave vs Zoho Books (2026): Grátis vs Asequible en Contabilidad",
           excerpt:
             "La plataforma gratuita de Wave vs el poder asequible de Zoho Books — facturación, automatización e informes comparados.",
         },
@@ -2136,7 +2136,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-accounting-software",
       title: "Best Accounting Software (2026): Top 7 Tools Ranked",
       excerpt:
-        "Compare the 7 best accounting software platforms for small businesses in 2026, ranked by pricing, features, ease of use, and value.",
+        "Comparé the 7 best accounting software platforms for small businesses in 2026, ranked by pricing, features, ease of use, and value.",
       type: "best-of",
       translations: {
         fr: {
@@ -2152,7 +2152,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Contabilidade (2026): Top 7 Classificados",
           excerpt:
-            "Compare os 7 melhores softwares de contabilidade para pequenas empresas em 2026, classificados por preços, funcionalidades e facilidade.",
+            "Comparé os 7 melhores softwares de contabilidade para pequeñas empresas em 2026, classificados por preços, funcionalidades e facilidade.",
         },
         de: {
           title: "Beste Buchhaltungs-Software (2026): Top 7 im Vergleich",
@@ -2168,7 +2168,7 @@ export const sectorArticles: SectorArticles = {
       slug: "teachable-vs-thinkific",
       title: "Teachable vs Thinkific (2026): Best Online Course Platform?",
       excerpt:
-        "Compare course builders, pricing, payment processing, and community features to choose the right platform for your online courses.",
+        "Comparé course builders, pricing, payment processing, and community features to choose the right platform for your online courses.",
       type: "comparison",
       translations: {
         fr: {
@@ -2235,7 +2235,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-online-course-platforms",
       title: "7 Best Online Course Platforms (2026): Create & Sell Courses",
       excerpt:
-        "Compare the top platforms to create and sell online courses. We ranked Teachable, Thinkific, Kajabi, Podia, LearnWorlds, Mighty Networks and Kartra.",
+        "Comparé the top platforms to create and sell online courses. We ranked Teachable, Thinkific, Kajabi, Podia, LearnWorlds, Mighty Networks and Kartra.",
       type: "best-of",
       translations: {
         fr: {
@@ -2251,7 +2251,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Plataformas de Cursos Online (2026): Top 7 Classificadas",
           excerpt:
-            "Compare as melhores plataformas de cursos online em 2026 — Teachable, Thinkific, Kajabi e mais — classificadas por funcionalidades e preços.",
+            "Comparé as melhores plataformas de cursos online em 2026 — Teachable, Thinkific, Kajabi e mais — classificadas por funcionalidades e preços.",
         },
         de: {
           title: "Beste Online-Kursplattformen (2026): Top 7 im Vergleich",
@@ -2267,18 +2267,18 @@ export const sectorArticles: SectorArticles = {
       slug: "hubspot-vs-pipedrive",
       title: "HubSpot vs Pipedrive (2026): CRM Comparison for Sales Teams",
       excerpt:
-        "Compare free CRM, pipeline management, automation, and marketing tools to find the right CRM for your sales team.",
+        "Comparé free CRM, pipeline management, automation, and marketing tools to find the right CRM for your sales team.",
       type: "comparison",
       translations: {
         fr: {
           title: "HubSpot vs Pipedrive (2026) : Comparatif CRM pour Équipes Commerciales",
           excerpt:
-            "Comparez CRM gratuit, gestion de pipeline, automatisation et outils marketing pour trouver le bon CRM pour votre équipe.",
+            "Comparez CRM gratuit, gestión de pipeline, automatisation et outils marketing pour trouver le bon CRM pour votre équipe.",
         },
         es: {
           title: "HubSpot vs Pipedrive (2026): Comparativa CRM para Equipos de Ventas",
           excerpt:
-            "Compara CRM gratuito, gestión de pipeline, automatización y herramientas de marketing para encontrar el CRM ideal.",
+            "Compara CRM gratuito, gestión de pipeline, automatización y herramientas de marketing para encontrar el CRM idéal.",
         },
       },
     },
@@ -2324,7 +2324,7 @@ export const sectorArticles: SectorArticles = {
             "El ecosistema todo-en-uno de Zoho vs el enfoque en ventas de Pipedrive — precios, funciones y facilidad comparados para PyMEs.",
         },
         pt: {
-          title: "Zoho CRM vs Pipedrive (2026): Melhor CRM para Pequenas Empresas?",
+          title: "Zoho CRM vs Pipedrive (2026): Melhor CRM para Pequeñas Empresas?",
           excerpt:
             "O ecossistema completo do Zoho vs o foco em vendas do Pipedrive — preços, funcionalidades e facilidade comparados para PMEs.",
         },
@@ -2340,7 +2340,7 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Pipedrive vs Close (2026) : Pipeline Visuel vs CRM de Prospection",
           excerpt:
-            "Pipedrive vs Close comparés sur les tarifs, les appels intégrés, l'automatisation et la gestion de pipeline.",
+            "Pipedrive vs Close comparés sur les tarifs, les appels intégrés, l'automatisation et la gestión de pipeline.",
         },
         es: {
           title: "Pipedrive vs Close (2026): Pipeline Visual vs CRM de Ventas Outbound",
@@ -2392,7 +2392,7 @@ export const sectorArticles: SectorArticles = {
       slug: "freshsales-vs-copper",
       title: "Freshsales vs Copper (2026): AI-Powered CRM vs Google Workspace Native",
       excerpt:
-        "Freshsales vs Copper CRM compared on pricing, AI features, Google integration, and ease of use. Find the right CRM for your team.",
+        "Freshsales vs Copper CRM compared on pricing, AI features, Google intégration, and ease of use. Find the right CRM for your team.",
       type: "comparison",
       translations: {
         fr: {
@@ -2413,7 +2413,7 @@ export const sectorArticles: SectorArticles = {
         de: {
           title: "Freshsales vs Copper (2026): KI-CRM vs Google Workspace-natives CRM",
           excerpt:
-            "Freshsales vs Copper verglichen: Preise, KI-Funktionen, Google-Integration und Benutzerfreundlichkeit.",
+            "Freshsales vs Copper verglichen: Preise, KI-Funktionen, Google-Intégration und Benutzerfreundlichkeit.",
         },
       },
     },
@@ -2421,7 +2421,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-crm-software",
       title: "Best CRM Software (2026): Top 7 Platforms Ranked",
       excerpt:
-        "Compare the 7 best CRM platforms in 2026 — HubSpot, Salesforce, Pipedrive, and more — ranked on features, pricing, and ease of use.",
+        "Comparé the 7 best CRM platforms in 2026 — HubSpot, Salesforce, Pipedrive, and more — ranked on features, pricing, and ease of use.",
       type: "best-of",
       translations: {
         fr: {
@@ -2437,7 +2437,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software CRM (2026): Top 7 Classificados",
           excerpt:
-            "Compare as 7 melhores plataformas CRM em 2026 — HubSpot, Salesforce, Pipedrive e mais — classificadas por funcionalidades, preços e facilidade.",
+            "Comparé as 7 melhores plataformas CRM em 2026 — HubSpot, Salesforce, Pipedrive e mais — classificadas por funcionalidades, preços e facilidade.",
         },
         de: {
           title: "Beste CRM-Software (2026): Top 7 im Vergleich",
@@ -2464,9 +2464,9 @@ export const sectorArticles: SectorArticles = {
             "HubSpot vs Salesforce CRM comparados en precios, funciones, facilidad de uso y escalabilidad. Encuentra el CRM adecuado.",
         },
         pt: {
-          title: "HubSpot vs Salesforce (2026): Duelo CRM para Equipes em Crescimento",
+          title: "HubSpot vs Salesforce (2026): Duelo CRM para Équipes em Crescimento",
           excerpt:
-            "HubSpot vs Salesforce CRM comparados em preços, funcionalidades, facilidade de uso e escalabilidade. Encontre o CRM ideal.",
+            "HubSpot vs Salesforce CRM comparados em preços, funcionalidades, facilidade de uso e escalabilidade. Encontre o CRM idéal.",
         },
         de: {
           title: "HubSpot vs Salesforce (2026): CRM-Duell für Wachsende Teams",
@@ -2482,13 +2482,13 @@ export const sectorArticles: SectorArticles = {
       slug: "clio-vs-practicepanther",
       title: "Clio vs PracticePanther (2026): Legal Software Compared",
       excerpt:
-        "Compare case management, billing, integrations, and client portals to find the best practice management software for your law firm.",
+        "Comparé case management, billing, intégrations, and client portals to find the best practice management software for your law firm.",
       type: "comparison",
       translations: {
         fr: {
           title: "Clio vs PracticePanther (2026) : Logiciels Juridiques Comparés",
           excerpt:
-            "Comparez gestion de dossiers, facturation, intégrations et portails clients pour trouver le meilleur logiciel pour votre cabinet.",
+            "Comparez gestión de dossiers, facturation, intégrations et portails clients pour trouver le meilleur logiciel pour votre cabinet.",
         },
         es: {
           title: "Clio vs PracticePanther (2026): Software Legal Comparado",
@@ -2501,13 +2501,13 @@ export const sectorArticles: SectorArticles = {
       slug: "mycase-vs-clio",
       title: "MyCase vs Clio (2026): Legal Practice Management Compared",
       excerpt:
-        "MyCase's built-in payments vs Clio's integration ecosystem — case management, billing, and client communication compared.",
+        "MyCase's built-in payments vs Clio's intégration ecosystem — case management, billing, and client communication compared.",
       type: "comparison",
       translations: {
         fr: {
-          title: "MyCase vs Clio (2026) : Gestion de Cabinet Juridique Comparée",
+          title: "MyCase vs Clio (2026) : Gestión de Cabinet Juridique Comparée",
           excerpt:
-            "Les paiements intégrés de MyCase vs l'écosystème d'intégrations de Clio — gestion de dossiers, facturation et communication comparés.",
+            "Les paiements intégrés de MyCase vs l'écosystème d'intégrations de Clio — gestión de dossiers, facturation et communication comparés.",
         },
         es: {
           title: "MyCase vs Clio (2026): Gestión de Despacho Legal Comparada",
@@ -2531,7 +2531,7 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Smokeball vs PracticePanther (2026) : Meilleur pour Petits Cabinets ?",
           excerpt:
-            "Le suivi automatique du temps de Smokeball vs la flexibilité de PracticePanther — facturation, gestion documentaire et tarifs comparés.",
+            "Le suivi automatique du temps de Smokeball vs la flexibilité de PracticePanther — facturation, gestión documentaire et tarifs comparés.",
         },
         es: {
           title: "Smokeball vs PracticePanther (2026): ¿Mejor para Despachos Pequeños?",
@@ -2539,7 +2539,7 @@ export const sectorArticles: SectorArticles = {
             "El seguimiento automático de tiempo de Smokeball vs la flexibilidad de PracticePanther — facturación, gestión documental y precios comparados.",
         },
         pt: {
-          title: "Smokeball vs PracticePanther (2026): Melhor para Escritórios Pequenos?",
+          title: "Smokeball vs PracticePanther (2026): Melhor para Escritórios Pequeños?",
           excerpt:
             "O rastreamento automático de tempo do Smokeball vs a flexibilidade do PracticePanther — faturamento, gestão documental e preços comparados.",
         },
@@ -2549,13 +2549,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-legal-software",
       title: "7 Best Legal Software (2026): Practice Management & Billing",
       excerpt:
-        "Compare the top legal practice management tools. We ranked Clio, PracticePanther, MyCase, Smokeball, CosmoLex, Rocket Matter and more for 2026.",
+        "Comparé the top legal practice management tools. We ranked Clio, PracticePanther, MyCase, Smokeball, CosmoLex, Rocket Matter and more for 2026.",
       type: "best-of",
       translations: {
         fr: {
           title: "Meilleur Logiciel Juridique (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les meilleurs outils de gestion de cabinet juridique en 2026 — Clio, PracticePanther, MyCase et plus — classés par fonctionnalités et tarifs.",
+            "Comparez les meilleurs outils de gestión de cabinet juridique en 2026 — Clio, PracticePanther, MyCase et plus — classés par fonctionnalités et tarifs.",
         },
         es: {
           title: "Mejor Software Legal (2026): Top 7 Clasificados",
@@ -2565,7 +2565,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software Jurídico (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores ferramentas de gestão jurídica em 2026 — Clio, PracticePanther, MyCase e mais — classificadas por funcionalidades e preços.",
+            "Comparé as melhores ferramentas de gestão jurídica em 2026 — Clio, PracticePanther, MyCase e mais — classificadas por funcionalidades e preços.",
         },
         de: {
           title: "Beste Kanzlei-Software (2026): Top 7 im Vergleich",
@@ -2582,24 +2582,24 @@ export const sectorArticles: SectorArticles = {
       type: "comparison",
       translations: {
         fr: {
-          title: "LawPay vs Zola Suite (2026) : Paiements Juridiques vs Gestion de Cabinet Tout-en-Un",
+          title: "LawPay vs Zola Suite (2026) : Paiements Juridiques vs Gestión de Cabinet Tout-en-Un",
           excerpt:
-            "LawPay vs Zola Suite (CARET Legal) compares : traitement des paiements, facturation, gestion de cabinet et tarifs pour les cabinets d'avocats.",
+            "LawPay vs Zola Suite (CARET Legal) comparés : traitement des paiements, facturation, gestión de cabinet et tarifs pour les cabinets d'avocats.",
         },
         es: {
-          title: "LawPay vs Zola Suite (2026): Pagos Legales vs Gestion de Despacho Todo-en-Uno",
+          title: "LawPay vs Zola Suite (2026): Pagos Legales vs Gestión de Despacho Todo-en-Uno",
           excerpt:
-            "LawPay vs Zola Suite (CARET Legal) comparados: procesamiento de pagos, facturacion, gestion de despacho y precios para bufetes.",
+            "LawPay vs Zola Suite (CARET Legal) comparados: procesamiento de pagos, facturación, gestión de despacho y precios para bufetes.",
         },
         pt: {
-          title: "LawPay vs Zola Suite (2026): Pagamentos Juridicos vs Gestao de Escritorio Tudo-em-Um",
+          title: "LawPay vs Zola Suite (2026): Pagamentos Juridicos vs Gestão de Escritório Tudo-em-Um",
           excerpt:
-            "LawPay vs Zola Suite (CARET Legal) comparados: processamento de pagamentos, faturamento, gestao de escritorio e precos para escritorios.",
+            "LawPay vs Zola Suite (CARET Legal) comparados: processamento de pagamentos, faturamento, gestão de escritório e preços para escritórios.",
         },
         de: {
           title: "LawPay vs Zola Suite (2026): Rechtszahlungen vs All-in-One Kanzleimanagement",
           excerpt:
-            "LawPay vs Zola Suite (CARET Legal) verglichen: Zahlungsabwicklung, Abrechnung, Kanzleimanagement und Preise fuer Kanzleien.",
+            "LawPay vs Zola Suite (CARET Legal) verglichen: Zahlungsabwicklung, Abrechnung, Kanzleimanagement und Preise für Kanzleien.",
         },
       },
     },
@@ -2613,22 +2613,22 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "CASEpeer vs Filevine (2026) : Logiciel PI vs Plateforme Juridique Entreprise",
           excerpt:
-            "CASEpeer vs Filevine compares : tarifs, gestion de dossiers PI, automatisation et evolutivite pour votre cabinet.",
+            "CASEpeer vs Filevine comparés : tarifs, gestión de dossiers PI, automatisation et évolutivité pour votre cabinet.",
         },
         es: {
           title: "CASEpeer vs Filevine (2026): Software PI vs Plataforma Legal Empresarial",
           excerpt:
-            "CASEpeer vs Filevine comparados: precios, gestion de casos PI, automatizacion y escalabilidad para tu despacho.",
+            "CASEpeer vs Filevine comparados: precios, gestión de casos PI, automatización y escalabilidad para tu despacho.",
         },
         pt: {
-          title: "CASEpeer vs Filevine (2026): Software PI vs Plataforma Juridica Empresarial",
+          title: "CASEpeer vs Filevine (2026): Software PI vs Plataforma Jurídica Empresarial",
           excerpt:
-            "CASEpeer vs Filevine comparados: precos, gestao de casos PI, automacao e escalabilidade para seu escritorio.",
+            "CASEpeer vs Filevine comparados: preços, gestão de casos PI, automação e escalabilidade para seu escritório.",
         },
         de: {
           title: "CASEpeer vs Filevine (2026): PI-Software vs Enterprise-Rechtsplattform",
           excerpt:
-            "CASEpeer vs Filevine verglichen: Preise, PI-Fallmanagement, Automatisierung und Skalierbarkeit fuer Ihre Kanzlei.",
+            "CASEpeer vs Filevine verglichen: Preise, PI-Fallmanagement, Automatisierung und Skalierbarkeit für Ihre Kanzlei.",
         },
       },
     },
@@ -2642,22 +2642,22 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Rocket Matter vs CosmoLex (2026) : Facturation vs Logiciel Juridique Tout-en-Un",
           excerpt:
-            "Rocket Matter vs CosmoLex compares : tarifs, facturation, comptabilite juridique et fonctionnalites de gestion pour votre cabinet.",
+            "Rocket Matter vs CosmoLex comparés : tarifs, facturation, comptabilité juridique et fonctionnalités de gestión pour votre cabinet.",
         },
         es: {
-          title: "Rocket Matter vs CosmoLex (2026): Facturacion vs Software Legal Todo-en-Uno",
+          title: "Rocket Matter vs CosmoLex (2026): Facturación vs Software Legal Todo-en-Uno",
           excerpt:
-            "Rocket Matter vs CosmoLex comparados: precios, facturacion, contabilidad legal y gestion de despacho para tu bufete.",
+            "Rocket Matter vs CosmoLex comparados: precios, facturación, contabilidad legal y gestión de despacho para tu bufete.",
         },
         pt: {
-          title: "Rocket Matter vs CosmoLex (2026): Faturamento vs Software Juridico Tudo-em-Um",
+          title: "Rocket Matter vs CosmoLex (2026): Faturamento vs Software Jurídico Tudo-em-Um",
           excerpt:
-            "Rocket Matter vs CosmoLex comparados: precos, faturamento, contabilidade juridica e gestao de escritorio para seu escritorio.",
+            "Rocket Matter vs CosmoLex comparados: preços, faturamento, contabilidade jurídica e gestão de escritório para seu escritório.",
         },
         de: {
           title: "Rocket Matter vs CosmoLex (2026): Abrechnung vs All-in-One Kanzleisoftware",
           excerpt:
-            "Rocket Matter vs CosmoLex verglichen: Preise, Abrechnung, Buchhaltung und Kanzleimanagement fuer Ihre Kanzlei.",
+            "Rocket Matter vs CosmoLex verglichen: Preise, Abrechnung, Buchhaltung und Kanzleimanagement für Ihre Kanzlei.",
         },
       },
     },
@@ -2668,7 +2668,7 @@ export const sectorArticles: SectorArticles = {
       slug: "housecall-pro-vs-jobber",
       title: "Housecall Pro vs Jobber (2026): Best Field Service Software?",
       excerpt:
-        "Compare scheduling, dispatching, invoicing, and mobile apps to find the right field service platform for your trade business.",
+        "Comparé scheduling, dispatching, invoicing, and mobile apps to find the right field service platform for your trade business.",
       type: "comparison",
       translations: {
         fr: {
@@ -2679,7 +2679,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Housecall Pro vs Jobber (2026): ¿Mejor Software de Servicios de Campo?",
           excerpt:
-            "Compara programación, despacho, facturación y apps móviles para encontrar la plataforma ideal para tu negocio.",
+            "Compara programación, despacho, facturación y apps móviles para encontrar la plataforma idéal para tu negócio.",
         },
       },
     },
@@ -2711,7 +2711,7 @@ export const sectorArticles: SectorArticles = {
       slug: "fieldedge-vs-jobber",
       title: "FieldEdge vs Jobber (2026): Best Software for Contractors?",
       excerpt:
-        "FieldEdge's QuickBooks integration vs Jobber's ease of use — scheduling, invoicing, and pricing compared for contractors.",
+        "FieldEdge's QuickBooks intégration vs Jobber's ease of use — scheduling, invoicing, and pricing compared for contractors.",
       type: "comparison",
       translations: {
         fr: {
@@ -2735,13 +2735,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-field-service-software",
       title: "7 Best Field Service Software (2026): Scheduling & Dispatch Tools",
       excerpt:
-        "Compare the top field service management tools. We ranked Jobber, Housecall Pro, ServiceTitan, FieldEdge, ServiceM8, Kickserv and mHelpDesk for 2026.",
+        "Comparé the top field service management tools. We ranked Jobber, Housecall Pro, ServiceTitan, FieldEdge, ServiceM8, Kickserv and mHelpDesk for 2026.",
       type: "best-of",
       translations: {
         fr: {
           title: "Meilleur Logiciel de Services Terrain (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les meilleurs outils de gestion de services terrain en 2026 — Jobber, Housecall Pro, ServiceTitan et plus — classés par fonctionnalités et tarifs.",
+            "Comparez les meilleurs outils de gestión de services terrain en 2026 — Jobber, Housecall Pro, ServiceTitan et plus — classés par fonctionnalités et tarifs.",
         },
         es: {
           title: "Mejor Software de Servicios de Campo (2026): Top 7 Clasificados",
@@ -2751,7 +2751,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Serviços de Campo (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores ferramentas de serviços de campo em 2026 — Jobber, Housecall Pro, ServiceTitan e mais — classificadas por funcionalidades e preços.",
+            "Comparé as melhores ferramentas de serviços de campo em 2026 — Jobber, Housecall Pro, ServiceTitan e mais — classificadas por funcionalidades e preços.",
         },
         de: {
           title: "Beste Außendienst-Software (2026): Top 7 im Vergleich",
@@ -2767,11 +2767,11 @@ export const sectorArticles: SectorArticles = {
       slug: "buildium-vs-appfolio",
       title: "Buildium vs AppFolio (2026): Property Management Software Compared",
       excerpt:
-        "Compare pricing, tenant screening, rent collection, and accounting features for landlords and property managers.",
+        "Comparé pricing, tenant screening, rent collection, and accounting features for landlords and property managers.",
       type: "comparison",
       translations: {
         fr: {
-          title: "Buildium vs AppFolio (2026) : Logiciels de Gestion Immobilière Comparés",
+          title: "Buildium vs AppFolio (2026) : Logiciels de Gestión Immobilière Comparés",
           excerpt:
             "Comparez tarifs, vérification des locataires, encaissement des loyers et fonctionnalités comptables pour propriétaires et gestionnaires.",
         },
@@ -2816,7 +2816,7 @@ export const sectorArticles: SectorArticles = {
         fr: {
           title: "Propertyware vs AppFolio (2026) : Meilleur pour Locations Unifamiliales ?",
           excerpt:
-            "Le focus maisons individuelles de Propertyware vs la polyvalence d'AppFolio — tarifs, portails et outils de gestion comparés.",
+            "Le focus maisons individuelles de Propertyware vs la polyvalence d'AppFolio — tarifs, portails et outils de gestión comparés.",
         },
         es: {
           title: "Propertyware vs AppFolio (2026): ¿Mejor para Alquileres Unifamiliares?",
@@ -2834,13 +2834,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-property-management",
       title: "7 Best Property Management Software in 2026 (Ranked)",
       excerpt:
-        "Compare top property management software for landlords and managers. Buildium, AppFolio, Rent Manager and 4 more ranked on features and price.",
+        "Comparé top property management software for landlords and managers. Buildium, AppFolio, Rent Manager and 4 more ranked on features and price.",
       type: "best-of",
       translations: {
         fr: {
-          title: "Meilleur Logiciel de Gestion Immobilière (2026) : Top 7 Classés",
+          title: "Meilleur Logiciel de Gestión Immobilière (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les meilleurs logiciels de gestion immobilière en 2026 — Buildium, AppFolio, Rent Manager et plus — classés par fonctionnalités et tarifs.",
+            "Comparez les meilleurs logiciels de gestión immobilière en 2026 — Buildium, AppFolio, Rent Manager et plus — classés par fonctionnalités et tarifs.",
         },
         es: {
           title: "Mejor Software de Administración de Propiedades (2026): Top 7 Clasificados",
@@ -2850,7 +2850,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Gestão Imobiliária (2026): Top 7 Classificados",
           excerpt:
-            "Compare os melhores softwares de gestão imobiliária em 2026 — Buildium, AppFolio, Rent Manager e mais — classificados por funcionalidades e preços.",
+            "Comparé os melhores softwares de gestão imobiliária em 2026 — Buildium, AppFolio, Rent Manager e mais — classificados por funcionalidades e preços.",
         },
         de: {
           title: "Beste Hausverwaltungs-Software (2026): Top 7 im Vergleich",
@@ -2866,7 +2866,7 @@ export const sectorArticles: SectorArticles = {
       slug: "webflow-vs-squarespace",
       title: "Webflow vs Squarespace (2026): Website Builder Showdown",
       excerpt:
-        "Compare design flexibility, pricing, CMS, e-commerce, and ease of use to find the right website builder for your project.",
+        "Comparé design flexibility, pricing, CMS, e-commerce, and ease of use to find the right website builder for your project.",
       type: "comparison",
       translations: {
         fr: {
@@ -2877,7 +2877,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Webflow vs Squarespace (2026): Duelo de Creadores de Sitios Web",
           excerpt:
-            "Compara flexibilidad de diseño, precios, CMS, e-commerce y facilidad de uso para encontrar el creador de sitios ideal.",
+            "Compara flexibilidad de diseño, precios, CMS, e-commerce y facilidad de uso para encontrar el creador de sitios idéal.",
         },
       },
     },
@@ -2896,12 +2896,12 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Wix vs Squarespace (2026): ¿Cuál Creador de Sitios Es Mejor?",
           excerpt:
-            "La libertad drag-and-drop de Wix vs las plantillas elegantes de Squarespace — precios, SEO, e-commerce y diseño comparados.",
+            "La libertad drag-and-drop de Wix vs las plantillas élégantes de Squarespace — precios, SEO, e-commerce y diseño comparados.",
         },
         pt: {
           title: "Wix vs Squarespace (2026): Qual Criador de Sites É Melhor?",
           excerpt:
-            "A liberdade arrastar-e-soltar do Wix vs os templates elegantes do Squarespace — preços, SEO, e-commerce e design comparados.",
+            "A liberdade arrastar-e-soltar do Wix vs os templates élégantes do Squarespace — preços, SEO, e-commerce e design comparados.",
         },
       },
     },
@@ -2933,7 +2933,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-website-builders",
       title: "7 Best Website Builders in 2026 (Tested & Ranked)",
       excerpt:
-        "Compare the best website builders. Squarespace, Webflow, Wix, WordPress, Framer, Carrd, and Ghost ranked on design, ease of use, and pricing.",
+        "Comparé the best website builders. Squarespace, Webflow, Wix, WordPress, Framer, Carrd, and Ghost ranked on design, ease of use, and pricing.",
       type: "best-of",
       translations: {
         fr: {
@@ -2949,7 +2949,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Criadores de Sites (2026): Top 7 Classificados",
           excerpt:
-            "Compare os melhores criadores de sites em 2026 — Squarespace, Webflow, Wix, WordPress e mais — classificados por design, facilidade e preços.",
+            "Comparé os melhores criadores de sites em 2026 — Squarespace, Webflow, Wix, WordPress e mais — classificados por design, facilidade e preços.",
         },
         de: {
           title: "Beste Website-Baukästen (2026): Top 7 im Vergleich",
@@ -2973,12 +2973,12 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Shopify vs WooCommerce (2026): Mejores Plataformas E-Commerce Comparadas",
           excerpt:
-            "Shopify vs WooCommerce comparados en facilidad de uso, precios, escalabilidad y flexibilidad. Crea la tienda online ideal.",
+            "Shopify vs WooCommerce comparados en facilidad de uso, precios, escalabilidad y flexibilidad. Crea la tienda online idéal.",
         },
         pt: {
           title: "Shopify vs WooCommerce (2026): Melhores Plataformas E-Commerce Comparadas",
           excerpt:
-            "Shopify vs WooCommerce comparados em facilidade de uso, preços, escalabilidade e flexibilidade. Crie a loja online ideal.",
+            "Shopify vs WooCommerce comparados em facilidade de uso, preços, escalabilidade e flexibilidade. Crie a loja online idéal.",
         },
         de: {
           title: "Shopify vs WooCommerce (2026): Beste E-Commerce-Plattformen im Vergleich",
@@ -2994,7 +2994,7 @@ export const sectorArticles: SectorArticles = {
       slug: "zendesk-vs-freshdesk",
       title: "Zendesk vs Freshdesk (2026): Help Desk Software Compared",
       excerpt:
-        "Compare ticketing, omnichannel support, AI features, and pricing to find the right helpdesk for your support team.",
+        "Comparé ticketing, omnichannel support, AI features, and pricing to find the right helpdesk for your support team.",
       type: "comparison",
       translations: {
         fr: {
@@ -3005,7 +3005,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Zendesk vs Freshdesk (2026): Software de Mesa de Ayuda Comparado",
           excerpt:
-            "Compara tickets, soporte omnicanal, funciones IA y precios para encontrar la mesa de ayuda ideal para tu equipo.",
+            "Compara tickets, soporte omnicanal, funciones IA y precios para encontrar la mesa de ayuda idéal para tu equipo.",
         },
       },
     },
@@ -3051,9 +3051,9 @@ export const sectorArticles: SectorArticles = {
             "La simplicidad de Help Scout vs la profundidad de Freshdesk — bandeja compartida, automatización y precios comparados para equipos en crecimiento.",
         },
         pt: {
-          title: "Help Scout vs Freshdesk (2026): Melhor Help Desk para Equipes Pequenas?",
+          title: "Help Scout vs Freshdesk (2026): Melhor Help Desk para Équipes Pequeñas?",
           excerpt:
-            "A simplicidade do Help Scout vs a profundidade do Freshdesk — caixa compartilhada, automação e preços comparados para equipes em crescimento.",
+            "A simplicidade do Help Scout vs a profundidade do Freshdesk — caixa compartilhada, automação e preços comparados para équipes em crescimento.",
         },
       },
     },
@@ -3061,7 +3061,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-helpdesk-software",
       title: "7 Best Helpdesk Software (2026): Customer Support Platforms",
       excerpt:
-        "Compare the top helpdesk tools. We ranked Zendesk, Freshdesk, Intercom, Help Scout, Zoho Desk, HappyFox and Kayako on features and pricing.",
+        "Comparé the top helpdesk tools. We ranked Zendesk, Freshdesk, Intercom, Help Scout, Zoho Desk, HappyFox and Kayako on features and pricing.",
       type: "best-of",
       translations: {
         fr: {
@@ -3077,7 +3077,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Helpdesk (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores ferramentas de helpdesk em 2026 — Zendesk, Freshdesk, Intercom, Help Scout e mais — classificadas por funcionalidades e preços.",
+            "Comparé as melhores ferramentas de helpdesk em 2026 — Zendesk, Freshdesk, Intercom, Help Scout e mais — classificadas por funcionalidades e preços.",
         },
         de: {
           title: "Beste Helpdesk-Software (2026): Top 7 im Vergleich",
@@ -3095,10 +3095,10 @@ export const sectorArticles: SectorArticles = {
       excerpt: "BambooHR's people management vs Gusto's payroll-first approach — pricing, HR features, and onboarding compared.",
       type: "comparison",
       translations: {
-        fr: { title: "BambooHR vs Gusto (2027) : Meilleur logiciel RH pour PME", excerpt: "Gestion des talents BambooHR vs paie Gusto — prix, fonctionnalites RH et onboarding compares." },
-        es: { title: "BambooHR vs Gusto (2027): Mejor software RRHH para pymes", excerpt: "Gestion de personas BambooHR vs nomina Gusto — precios, funcionalidades RRHH y onboarding comparados." },
-        pt: { title: "BambooHR vs Gusto (2027): Melhor software RH para PMEs", excerpt: "Gestao de pessoas BambooHR vs folha Gusto — precos, funcionalidades RH e onboarding comparados." },
-        de: { title: "BambooHR vs Gusto (2027): Beste HR-Software fuer KMU", excerpt: "BambooHR People Management vs Gusto Payroll — Preise, HR-Funktionen und Onboarding im Vergleich." },
+        fr: { title: "BambooHR vs Gusto (2027) : Meilleur logiciel RH pour PME", excerpt: "Gestión des talents BambooHR vs paie Gusto — prix, fonctionnalités RH et onboarding comparés." },
+        es: { title: "BambooHR vs Gusto (2027): Mejor software RRHH para pymes", excerpt: "Gestión de personas BambooHR vs nomina Gusto — precios, funcionalidades RRHH y onboarding comparados." },
+        pt: { title: "BambooHR vs Gusto (2027): Melhor software RH para PMEs", excerpt: "Gestão de pessoas BambooHR vs folha Gusto — preços, funcionalidades RH e onboarding comparados." },
+        de: { title: "BambooHR vs Gusto (2027): Beste HR-Software für KMU", excerpt: "BambooHR People Management vs Gusto Payroll — Preise, HR-Funktionen und Onboarding im Vergleich." },
       },
     },
     {
@@ -3107,10 +3107,10 @@ export const sectorArticles: SectorArticles = {
       excerpt: "Enterprise AI sourcing vs accessible drag-and-drop recruiting — pricing, pipelines, and hiring workflows compared.",
       type: "comparison",
       translations: {
-        fr: { title: "Workable vs Breezy HR (2027) : Meilleur ATS recrutement", excerpt: "Sourcing IA enterprise vs recrutement accessible — prix, pipelines et workflows compares." },
+        fr: { title: "Workable vs Breezy HR (2027) : Meilleur ATS recrutement", excerpt: "Sourcing IA enterprise vs recrutement accessible — prix, pipelines et workflows comparés." },
         es: { title: "Workable vs Breezy HR (2027): Mejor ATS de reclutamiento", excerpt: "Sourcing IA enterprise vs reclutamiento accesible — precios, pipelines y workflows comparados." },
-        pt: { title: "Workable vs Breezy HR (2027): Melhor ATS de recrutamento", excerpt: "Sourcing IA enterprise vs recrutamento acessivel — precos, pipelines e workflows comparados." },
-        de: { title: "Workable vs Breezy HR (2027): Bestes ATS fuer Recruiting", excerpt: "Enterprise KI-Sourcing vs zugaengliches Recruiting — Preise, Pipelines und Workflows im Vergleich." },
+        pt: { title: "Workable vs Breezy HR (2027): Melhor ATS de recrutamento", excerpt: "Sourcing IA enterprise vs recrutamento acessível — preços, pipelines e workflows comparados." },
+        de: { title: "Workable vs Breezy HR (2027): Bestes ATS für Recruiting", excerpt: "Enterprise KI-Sourcing vs zugaengliches Recruiting — Preise, Pipelines und Workflows im Vergleich." },
       },
     },
     {
@@ -3119,9 +3119,9 @@ export const sectorArticles: SectorArticles = {
       excerpt: "Custom flexibility at $12/user vs purpose-built HR at $10/employee — workflows, features, and value compared.",
       type: "comparison",
       translations: {
-        fr: { title: "Monday.com vs BambooHR (2027) : Plateforme flexible vs RH dedie", excerpt: "Flexibilite a 12$/utilisateur vs RH dedie a 10$/employe — workflows, fonctionnalites et rapport qualite-prix." },
+        fr: { title: "Monday.com vs BambooHR (2027) : Plateforme flexible vs RH dédié", excerpt: "Flexibilité a 12$/utilisateur vs RH dédié a 10$/employé — workflows, fonctionnalités et rapport qualite-prix." },
         es: { title: "Monday.com vs BambooHR (2027): Plataforma flexible vs RRHH dedicado", excerpt: "Flexibilidad a $12/usuario vs RRHH dedicado a $10/empleado — workflows, funcionalidades y valor comparados." },
-        pt: { title: "Monday.com vs BambooHR (2027): Plataforma flexivel vs RH dedicado", excerpt: "Flexibilidade a $12/utilizador vs RH dedicado a $10/funcionario — workflows, funcionalidades e valor comparados." },
+        pt: { title: "Monday.com vs BambooHR (2027): Plataforma flexível vs RH dedicado", excerpt: "Flexibilidade a $12/utilizador vs RH dedicado a $10/funcionario — workflows, funcionalidades e valor comparados." },
         de: { title: "Monday.com vs BambooHR (2027): Flexible Plattform vs dediziertes HR", excerpt: "Flexibilitaet ab $12/Nutzer vs dediziertes HR ab $10/Mitarbeiter — Workflows, Funktionen und Preis-Leistung." },
       },
     },
@@ -3131,10 +3131,10 @@ export const sectorArticles: SectorArticles = {
       excerpt: "Transparent owned-entity EOR vs all-in-one global HR platform — pricing, country coverage, and compliance compared.",
       type: "comparison",
       translations: {
-        fr: { title: "Remote vs Deel (2027) : Meilleur EOR pour embauche internationale", excerpt: "EOR transparent vs plateforme RH globale — prix, couverture pays et conformite compares." },
+        fr: { title: "Remote vs Deel (2027) : Meilleur EOR pour embauche internationale", excerpt: "EOR transparent vs plateforme RH globale — prix, couverture pays et conformité comparés." },
         es: { title: "Remote vs Deel (2027): Mejor EOR para contratacion global", excerpt: "EOR transparente vs plataforma RRHH global — precios, cobertura y cumplimiento comparados." },
-        pt: { title: "Remote vs Deel (2027): Melhor EOR para contratacao global", excerpt: "EOR transparente vs plataforma RH global — precos, cobertura e conformidade comparados." },
-        de: { title: "Remote vs Deel (2027): Bester EOR fuer globale Einstellung", excerpt: "Transparenter EOR vs globale HR-Plattform — Preise, Laenderabdeckung und Compliance im Vergleich." },
+        pt: { title: "Remote vs Deel (2027): Melhor EOR para contratacao global", excerpt: "EOR transparente vs plataforma RH global — preços, cobertura e conformidade comparados." },
+        de: { title: "Remote vs Deel (2027): Bester EOR für globale Einstellung", excerpt: "Transparenter EOR vs globale HR-Plattform — Preise, Laenderabdeckung und Compliance im Vergleich." },
       },
     },
     {
@@ -3143,9 +3143,9 @@ export const sectorArticles: SectorArticles = {
       excerpt: "BambooHR, Gusto, Workable, Deel, Remote, Monday.com, and more — ranked by category with stacks by team size.",
       type: "best-of",
       translations: {
-        fr: { title: "Top 10 Meilleurs Logiciels RH 2027 : Guide complet", excerpt: "BambooHR, Gusto, Workable, Deel, Remote, Monday.com — classes par categorie avec stacks par taille d'equipe." },
-        es: { title: "Top 10 Mejores Software RRHH 2027: Guia completa", excerpt: "BambooHR, Gusto, Workable, Deel, Remote, Monday.com — clasificados por categoria con stacks por tamano de equipo." },
-        pt: { title: "Top 10 Melhores Softwares RH 2027: Guia completo", excerpt: "BambooHR, Gusto, Workable, Deel, Remote, Monday.com — classificados por categoria com stacks por tamanho de equipa." },
+        fr: { title: "Top 10 Meilleurs Logiciels RH 2027 : Guide complet", excerpt: "BambooHR, Gusto, Workable, Deel, Remote, Monday.com — classes par categorie avec stacks par taille d'équipe." },
+        es: { title: "Top 10 Mejores Software RRHH 2027: Guía completa", excerpt: "BambooHR, Gusto, Workable, Deel, Remote, Monday.com — clasificados por categoria con stacks por tamaño de equipo." },
+        pt: { title: "Top 10 Melhores Softwares RH 2027: Guía completo", excerpt: "BambooHR, Gusto, Workable, Deel, Remote, Monday.com — classificados por categoria com stacks por tamanho de equipa." },
         de: { title: "Top 10 Beste HR-Software 2027: Kompletter Leitfaden", excerpt: "BambooHR, Gusto, Workable, Deel, Remote, Monday.com — nach Kategorie mit Stacks nach Teamgroesse." },
       },
     },
@@ -3153,7 +3153,7 @@ export const sectorArticles: SectorArticles = {
       slug: "gusto-vs-adp",
       title: "Gusto vs ADP (2026): Payroll & HR Software Compared",
       excerpt:
-        "Compare payroll processing, benefits, onboarding, and compliance features to find the right HR platform for your company.",
+        "Comparé payroll processing, benefits, onboarding, and compliance features to find the right HR platform for your company.",
       type: "comparison",
       translations: {
         fr: {
@@ -3164,7 +3164,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Gusto vs ADP (2026): Software de Nómina y RR.HH. Comparado",
           excerpt:
-            "Compara procesamiento de nómina, beneficios, onboarding y cumplimiento para encontrar la plataforma ideal para tu empresa.",
+            "Compara procesamiento de nómina, beneficios, onboarding y cumplimiento para encontrar la plataforma idéal para tu empresa.",
         },
       },
     },
@@ -3220,7 +3220,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-hr-payroll-software",
       title: "7 Best HR & Payroll Software (2026): Manage People & Pay",
       excerpt:
-        "Compare the top HR and payroll platforms. We ranked Gusto, ADP, Rippling, Paychex, BambooHR, Paylocity and Deel on features, pricing and ease of use.",
+        "Comparé the top HR and payroll platforms. We ranked Gusto, ADP, Rippling, Paychex, BambooHR, Paylocity and Deel on features, pricing and ease of use.",
       type: "best-of",
       translations: {
         fr: {
@@ -3236,7 +3236,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de RH e Folha (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores plataformas de RH e folha em 2026 — Gusto, ADP, Rippling, Paychex e mais — classificadas por funcionalidades e preços.",
+            "Comparé as melhores plataformas de RH e folha em 2026 — Gusto, ADP, Rippling, Paychex e mais — classificadas por funcionalidades e preços.",
         },
         de: {
           title: "Beste HR- & Lohn-Software (2026): Top 7 im Vergleich",
@@ -3252,7 +3252,7 @@ export const sectorArticles: SectorArticles = {
       slug: "semrush-vs-ahrefs",
       title: "Semrush vs Ahrefs (2026): Which SEO Tool Is Worth It?",
       excerpt:
-        "Compare keyword research, backlink analysis, site audits, and pricing to find the best SEO tool for your digital marketing needs.",
+        "Comparé keyword research, backlink analysis, site audits, and pricing to find the best SEO tool for your digital marketing needs.",
       type: "comparison",
       translations: {
         fr: {
@@ -3319,7 +3319,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-seo-tools",
       title: "Best SEO Tools (2026): Top 7 Platforms Ranked",
       excerpt:
-        "Compare the 7 best SEO tools in 2026 — from Semrush to Ubersuggest — ranked on keyword research, backlink analysis, and value.",
+        "Comparé the 7 best SEO tools in 2026 — from Semrush to Ubersuggest — ranked on keyword research, backlink analysis, and value.",
       type: "best-of",
       translations: {
         fr: {
@@ -3335,7 +3335,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Ferramentas SEO (2026): Top 7 Classificados",
           excerpt:
-            "Compare as 7 melhores ferramentas SEO em 2026 — de Semrush a Ubersuggest — classificadas por pesquisa de palavras-chave e valor.",
+            "Comparé as 7 melhores ferramentas SEO em 2026 — de Semrush a Ubersuggest — classificadas por pesquisa de palavras-chave e valor.",
         },
         de: {
           title: "Beste SEO-Tools (2026): Top 7 im Vergleich",
@@ -3380,13 +3380,13 @@ export const sectorArticles: SectorArticles = {
       slug: "buffer-vs-hootsuite",
       title: "Buffer vs Hootsuite (2026): Which Social Media Tool Wins?",
       excerpt:
-        "Compare scheduling, analytics, pricing, and team features to find the best social media management platform.",
+        "Comparé scheduling, analytics, pricing, and team features to find the best social media management platform.",
       type: "comparison",
       translations: {
         fr: {
           title: "Buffer vs Hootsuite (2026) : Quel Outil Social Media Gagne ?",
           excerpt:
-            "Comparez planification, analytics, tarifs et fonctionnalités d'équipe pour trouver la meilleure plateforme de gestion des réseaux sociaux.",
+            "Comparez planification, analytics, tarifs et fonctionnalités d'équipe pour trouver la meilleure plateforme de gestión des réseaux sociaux.",
         },
         es: {
           title: "Buffer vs Hootsuite (2026): ¿Cuál Herramienta de Redes Sociales Gana?",
@@ -3399,7 +3399,7 @@ export const sectorArticles: SectorArticles = {
       slug: "sprout-social-vs-hootsuite",
       title: "Sprout Social vs Hootsuite (2026): Enterprise Social Media Compared",
       excerpt:
-        "Sprout Social's analytics depth vs Hootsuite's integration breadth — publishing, reporting, and pricing compared.",
+        "Sprout Social's analytics depth vs Hootsuite's intégration breadth — publishing, reporting, and pricing compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -3447,13 +3447,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-social-media-tools",
       title: "7 Best Social Media Management Tools in 2026 (Ranked)",
       excerpt:
-        "Compare top social media management tools. Hootsuite, Buffer, Sprout Social, Later, SocialBee, Loomly, and Publer ranked for scheduling.",
+        "Comparé top social media management tools. Hootsuite, Buffer, Sprout Social, Later, SocialBee, Loomly, and Publer ranked for scheduling.",
       type: "best-of",
       translations: {
         fr: {
-          title: "Meilleurs Outils de Gestion des Réseaux Sociaux (2026) : Top 7 Classés",
+          title: "Meilleurs Outils de Gestión des Réseaux Sociaux (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les meilleurs outils de gestion des réseaux sociaux en 2026 — Hootsuite, Buffer, Sprout Social et plus — classés par planification et tarifs.",
+            "Comparez les meilleurs outils de gestión des réseaux sociaux en 2026 — Hootsuite, Buffer, Sprout Social et plus — classés par planification et tarifs.",
         },
         es: {
           title: "Mejores Herramientas de Gestión de Redes Sociales (2026): Top 7 Clasificados",
@@ -3463,7 +3463,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Ferramentas de Gestão de Redes Sociais (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores ferramentas de gestão de redes sociais em 2026 — Hootsuite, Buffer, Sprout Social e mais — classificadas por agendamento e preços.",
+            "Comparé as melhores ferramentas de gestão de redes sociais em 2026 — Hootsuite, Buffer, Sprout Social e mais — classificadas por agendamento e preços.",
         },
         de: {
           title: "Beste Social-Media-Management-Tools (2026): Top 7 im Vergleich",
@@ -3479,7 +3479,7 @@ export const sectorArticles: SectorArticles = {
       slug: "calendly-vs-acuity",
       title: "Calendly vs Acuity Scheduling (2026): Best Booking Tool?",
       excerpt:
-        "Compare booking flows, payments, integrations, and pricing to find the right scheduling tool for your business.",
+        "Comparé booking flows, payments, intégrations, and pricing to find the right scheduling tool for your business.",
       type: "comparison",
       translations: {
         fr: {
@@ -3490,7 +3490,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Calendly vs Acuity Scheduling (2026): ¿Mejor Herramienta de Reservas?",
           excerpt:
-            "Compara flujos de reserva, pagos, integraciones y precios para encontrar la herramienta de agenda ideal para tu negocio.",
+            "Compara flujos de reserva, pagos, integraciones y precios para encontrar la herramienta de agenda idéal para tu negócio.",
         },
       },
     },
@@ -3498,7 +3498,7 @@ export const sectorArticles: SectorArticles = {
       slug: "cal-com-vs-calendly",
       title: "Cal.com vs Calendly (2026): Open-Source vs Market Leader",
       excerpt:
-        "Cal.com's open-source flexibility vs Calendly's polished experience — self-hosting, pricing, and integrations compared.",
+        "Cal.com's open-source flexibility vs Calendly's polished expérience — self-hosting, pricing, and intégrations compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -3520,9 +3520,9 @@ export const sectorArticles: SectorArticles = {
     },
     {
       slug: "savvycal-vs-calendly",
-      title: "SavvyCal vs Calendly (2026): Best Scheduling Experience?",
+      title: "SavvyCal vs Calendly (2026): Best Scheduling Expérience?",
       excerpt:
-        "SavvyCal's personalized booking vs Calendly's simplicity — overlay calendars, pricing, and user experience compared.",
+        "SavvyCal's personalized booking vs Calendly's simplicity — overlay calendars, pricing, and user expérience compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -3546,7 +3546,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-scheduling-software",
       title: "7 Best Scheduling Software in 2026 (Tested & Ranked)",
       excerpt:
-        "Compare the best scheduling software for businesses. Calendly, Acuity, Cal.com, SavvyCal, Doodle, and more ranked on features and pricing.",
+        "Comparé the best scheduling software for businesses. Calendly, Acuity, Cal.com, SavvyCal, Doodle, and more ranked on features and pricing.",
       type: "best-of",
       translations: {
         fr: {
@@ -3562,7 +3562,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Agendamento (2026): Top 7 Classificados",
           excerpt:
-            "Compare os melhores softwares de agendamento em 2026 — Calendly, Acuity, Cal.com e mais — classificados por funcionalidades e preços.",
+            "Comparé os melhores softwares de agendamento em 2026 — Calendly, Acuity, Cal.com e mais — classificados por funcionalidades e preços.",
         },
         de: {
           title: "Beste Terminplanungs-Software (2026): Top 7 im Vergleich",
@@ -3607,7 +3607,7 @@ export const sectorArticles: SectorArticles = {
       slug: "descript-vs-riverside",
       title: "Descript vs Riverside (2026): Best Tool for Podcasters?",
       excerpt:
-        "Compare recording quality, text-based editing, AI features, and pricing for podcasters and video creators.",
+        "Comparé recording quality, text-based editing, AI features, and pricing for podcasters and video creators.",
       type: "comparison",
       translations: {
         fr: {
@@ -3650,7 +3650,7 @@ export const sectorArticles: SectorArticles = {
       slug: "squadcast-vs-riverside",
       title: "SquadCast vs Riverside (2026): Remote Recording Compared",
       excerpt:
-        "SquadCast's Descript integration vs Riverside's all-in-one studio — audio quality, pricing, and editing tools compared.",
+        "SquadCast's Descript intégration vs Riverside's all-in-one studio — audio quality, pricing, and editing tools compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -3674,7 +3674,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-podcast-tools",
       title: "7 Best Podcast Tools in 2026 (Tested & Ranked)",
       excerpt:
-        "Compare the best podcast recording and editing tools. Riverside, Descript, StreamYard, SquadCast, Zencastr, Alitu, and Podcastle ranked.",
+        "Comparé the best podcast recording and editing tools. Riverside, Descript, StreamYard, SquadCast, Zencastr, Alitu, and Podcastle ranked.",
       type: "best-of",
       translations: {
         fr: {
@@ -3690,7 +3690,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Ferramentas de Podcast (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores ferramentas de gravação e edição de podcast em 2026 — Riverside, Descript, StreamYard e mais — classificadas e testadas.",
+            "Comparé as melhores ferramentas de gravação e edição de podcast em 2026 — Riverside, Descript, StreamYard e mais — classificadas e testadas.",
         },
         de: {
           title: "Beste Podcast-Tools (2026): Top 7 im Vergleich",
@@ -3706,7 +3706,7 @@ export const sectorArticles: SectorArticles = {
       slug: "nordvpn-vs-surfshark",
       title: "NordVPN vs Surfshark (2026): Which VPN Is Better?",
       excerpt:
-        "Compare speed, security, pricing, and features to find the best VPN for privacy and streaming.",
+        "Comparé speed, security, pricing, and features to find the best VPN for privacy and streaming.",
       type: "comparison",
       translations: {
         fr: {
@@ -3773,7 +3773,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-vpn-services",
       title: "Best VPN Services (2026): Top 7 Providers Ranked",
       excerpt:
-        "Compare the 7 best VPN services in 2026 — NordVPN, ExpressVPN, Surfshark, and more — ranked on speed, privacy, security, and value.",
+        "Comparé the 7 best VPN services in 2026 — NordVPN, ExpressVPN, Surfshark, and more — ranked on speed, privacy, security, and value.",
       type: "best-of",
       translations: {
         fr: {
@@ -3789,7 +3789,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Serviços VPN (2026): Top 7 Classificados",
           excerpt:
-            "Compare os 7 melhores serviços VPN em 2026 — NordVPN, ExpressVPN, Surfshark e mais — classificados por velocidade, privacidade e preços.",
+            "Comparé os 7 melhores serviços VPN em 2026 — NordVPN, ExpressVPN, Surfshark e mais — classificados por velocidade, privacidade e preços.",
         },
         de: {
           title: "Beste VPN-Dienste (2026): Top 7 im Vergleich",
@@ -3834,7 +3834,7 @@ export const sectorArticles: SectorArticles = {
       slug: "zapier-vs-make",
       title: "Zapier vs Make (2026): Best Workflow Automation Tool?",
       excerpt:
-        "Compare integrations, pricing, complexity, and automation power to find the right tool for your workflows.",
+        "Comparé intégrations, pricing, complexity, and automation power to find the right tool for your workflows.",
       type: "comparison",
       translations: {
         fr: {
@@ -3845,7 +3845,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Zapier vs Make (2026): ¿Mejor Herramienta de Automatización de Flujos?",
           excerpt:
-            "Compara integraciones, precios, complejidad y potencia de automatización para encontrar la herramienta ideal.",
+            "Compara integraciones, precios, complejidad y potencia de automatización para encontrar la herramienta idéal.",
         },
       },
     },
@@ -3853,7 +3853,7 @@ export const sectorArticles: SectorArticles = {
       slug: "n8n-vs-zapier",
       title: "n8n vs Zapier (2026): Open-Source vs No-Code Automation",
       excerpt:
-        "n8n's self-hosted flexibility vs Zapier's ease of use — integrations, pricing, and workflow complexity compared.",
+        "n8n's self-hosted flexibility vs Zapier's ease of use — intégrations, pricing, and workflow complexity compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -3877,7 +3877,7 @@ export const sectorArticles: SectorArticles = {
       slug: "power-automate-vs-zapier",
       title: "Power Automate vs Zapier (2026): Enterprise vs Simplicity",
       excerpt:
-        "Microsoft's enterprise automation vs Zapier's universal connector — pricing, integrations, and ease of use compared.",
+        "Microsoft's enterprise automation vs Zapier's universal connector — pricing, intégrations, and ease of use compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -3901,7 +3901,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-automation-tools",
       title: "Best Automation Tools (2026): Top 7 Platforms Ranked",
       excerpt:
-        "Compare the 7 best workflow automation tools in 2026 — Zapier, Make, n8n, and more — ranked on integrations, pricing, and ease of use.",
+        "Comparé the 7 best workflow automation tools in 2026 — Zapier, Make, n8n, and more — ranked on intégrations, pricing, and ease of use.",
       type: "best-of",
       translations: {
         fr: {
@@ -3917,7 +3917,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Ferramentas de Automação (2026): Top 7 Classificados",
           excerpt:
-            "Compare as 7 melhores ferramentas de automação em 2026 — Zapier, Make, n8n e mais — classificadas por integrações e preços.",
+            "Comparé as 7 melhores ferramentas de automação em 2026 — Zapier, Make, n8n e mais — classificadas por integrações e preços.",
         },
         de: {
           title: "Beste Automatisierungs-Tools (2026): Top 7 im Vergleich",
@@ -3930,7 +3930,7 @@ export const sectorArticles: SectorArticles = {
       slug: "ifttt-vs-zapier",
       title: "IFTTT vs Zapier (2026): Best Automation Platform for Your Workflows",
       excerpt:
-        "IFTTT vs Zapier compared on integrations, pricing, complexity, and use cases. Choose the right automation tool for your needs.",
+        "IFTTT vs Zapier compared on intégrations, pricing, complexity, and use cases. Choose the right automation tool for your needs.",
       type: "comparison",
       translations: {
         fr: {
@@ -3941,12 +3941,12 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "IFTTT vs Zapier (2026): ¿Mejor Plataforma de Automatización?",
           excerpt:
-            "IFTTT vs Zapier comparados en integraciones, precios, complejidad y casos de uso. La herramienta de automatización ideal.",
+            "IFTTT vs Zapier comparados en integraciones, precios, complejidad y casos de uso. La herramienta de automatización idéal.",
         },
         pt: {
           title: "IFTTT vs Zapier (2026): Melhor Plataforma de Automação para Seus Fluxos",
           excerpt:
-            "IFTTT vs Zapier comparados em integrações, preços, complexidade e casos de uso. A ferramenta de automação ideal.",
+            "IFTTT vs Zapier comparados em integrações, preços, complexidade e casos de uso. A ferramenta de automação idéal.",
         },
         de: {
           title: "IFTTT vs Zapier (2026): Beste Automatisierungsplattform für Ihre Workflows",
@@ -3962,13 +3962,13 @@ export const sectorArticles: SectorArticles = {
       slug: "cin7-vs-zoho-inventory",
       title: "Cin7 vs Zoho Inventory (2026): Inventory Software Compared",
       excerpt:
-        "Compare multichannel selling, pricing, warehouse management, and scalability for small business inventory.",
+        "Comparé multichannel selling, pricing, warehouse management, and scalability for small business inventory.",
       type: "comparison",
       translations: {
         fr: {
-          title: "Cin7 vs Zoho Inventory (2026) : Logiciels de Gestion des Stocks Comparés",
+          title: "Cin7 vs Zoho Inventory (2026) : Logiciels de Gestión des Stocks Comparés",
           excerpt:
-            "Comparez vente multicanale, tarifs, gestion d'entrepôt et évolutivité pour la gestion des stocks des petites entreprises.",
+            "Comparez vente multicanale, tarifs, gestión d'entrepôt et évolutivité pour la gestión des stocks des petites entreprises.",
         },
         es: {
           title: "Cin7 vs Zoho Inventory (2026): Software de Inventario Comparado",
@@ -3981,13 +3981,13 @@ export const sectorArticles: SectorArticles = {
       slug: "fishbowl-vs-cin7",
       title: "Fishbowl vs Cin7 (2026): Inventory Management Compared",
       excerpt:
-        "Fishbowl's QuickBooks integration vs Cin7's multichannel power — warehouse management, pricing, and scalability compared.",
+        "Fishbowl's QuickBooks intégration vs Cin7's multichannel power — warehouse management, pricing, and scalability compared.",
       type: "comparison",
       translations: {
         fr: {
-          title: "Fishbowl vs Cin7 (2026) : Gestion des Stocks Comparée",
+          title: "Fishbowl vs Cin7 (2026) : Gestión des Stocks Comparée",
           excerpt:
-            "L'intégration QuickBooks de Fishbowl vs la puissance multicanale de Cin7 — gestion d'entrepôt, tarifs et évolutivité comparés.",
+            "L'intégration QuickBooks de Fishbowl vs la puissance multicanale de Cin7 — gestión d'entrepôt, tarifs et évolutivité comparés.",
         },
         es: {
           title: "Fishbowl vs Cin7 (2026): Gestión de Inventario Comparada",
@@ -4005,21 +4005,21 @@ export const sectorArticles: SectorArticles = {
       slug: "inflow-vs-zoho-inventory",
       title: "inFlow vs Zoho Inventory (2026): Best for Small Business?",
       excerpt:
-        "inFlow's desktop simplicity vs Zoho's cloud ecosystem — order management, pricing, and integrations compared.",
+        "inFlow's desktop simplicity vs Zoho's cloud ecosystem — order management, pricing, and intégrations compared.",
       type: "comparison",
       translations: {
         fr: {
           title: "inFlow vs Zoho Inventory (2026) : Meilleur pour les PME ?",
           excerpt:
-            "La simplicité desktop d'inFlow vs l'écosystème cloud de Zoho — gestion des commandes, tarifs et intégrations comparés.",
+            "La simplicité desktop d'inFlow vs l'écosystème cloud de Zoho — gestión des commandes, tarifs et intégrations comparés.",
         },
         es: {
           title: "inFlow vs Zoho Inventory (2026): ¿Mejor para Pequeñas Empresas?",
           excerpt:
-            "La simplicidad de escritorio de inFlow vs el ecosistema cloud de Zoho — gestión de pedidos, precios e integraciones comparados.",
+            "La simplicidad de escritório de inFlow vs el ecosistema cloud de Zoho — gestión de pedidos, precios e integraciones comparados.",
         },
         pt: {
-          title: "inFlow vs Zoho Inventory (2026): Melhor para Pequenas Empresas?",
+          title: "inFlow vs Zoho Inventory (2026): Melhor para Pequeñas Empresas?",
           excerpt:
             "A simplicidade desktop do inFlow vs o ecossistema cloud do Zoho — gestão de pedidos, preços e integrações comparados.",
         },
@@ -4029,13 +4029,13 @@ export const sectorArticles: SectorArticles = {
       slug: "best-inventory-software",
       title: "7 Best Inventory Management Software (2026): Track Stock Smarter",
       excerpt:
-        "Compare the top inventory tools. We ranked Cin7, Zoho Inventory, Fishbowl, inFlow, Sortly, Katana and DEAR Systems on features and pricing.",
+        "Comparé the top inventory tools. We ranked Cin7, Zoho Inventory, Fishbowl, inFlow, Sortly, Katana and DEAR Systems on features and pricing.",
       type: "best-of",
       translations: {
         fr: {
-          title: "Meilleur Logiciel de Gestion des Stocks (2026) : Top 7 Classés",
+          title: "Meilleur Logiciel de Gestión des Stocks (2026) : Top 7 Classés",
           excerpt:
-            "Comparez les meilleurs outils de gestion des stocks en 2026 — Cin7, Zoho Inventory, Fishbowl et plus — classés par fonctionnalités et tarifs.",
+            "Comparez les meilleurs outils de gestión des stocks en 2026 — Cin7, Zoho Inventory, Fishbowl et plus — classés par fonctionnalités et tarifs.",
         },
         es: {
           title: "Mejor Software de Inventario (2026): Top 7 Clasificados",
@@ -4045,7 +4045,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Inventário (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores ferramentas de inventário em 2026 — Cin7, Zoho Inventory, Fishbowl e mais — classificadas por funcionalidades e preços.",
+            "Comparé as melhores ferramentas de inventário em 2026 — Cin7, Zoho Inventory, Fishbowl e mais — classificadas por funcionalidades e preços.",
         },
         de: {
           title: "Beste Lagerverwaltungs-Software (2026): Top 7 im Vergleich",
@@ -4061,7 +4061,7 @@ export const sectorArticles: SectorArticles = {
       slug: "canva-vs-figma",
       title: "Canva vs Figma (2026): Which Design Tool Should You Use?",
       excerpt:
-        "Compare templates, collaboration, pricing, and flexibility to find the right design tool for your creative needs.",
+        "Comparé templates, collaboration, pricing, and flexibility to find the right design tool for your creative needs.",
       type: "comparison",
       translations: {
         fr: {
@@ -4072,7 +4072,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "Canva vs Figma (2026): ¿Cuál Herramienta de Diseño Usar?",
           excerpt:
-            "Compara plantillas, colaboración, precios y flexibilidad para encontrar la herramienta de diseño ideal para tus necesidades.",
+            "Compara plantillas, colaboración, precios y flexibilidad para encontrar la herramienta de diseño idéal para tus necesidades.",
         },
       },
     },
@@ -4080,7 +4080,7 @@ export const sectorArticles: SectorArticles = {
       slug: "adobe-xd-vs-figma",
       title: "Adobe XD vs Figma (2026): Best UI/UX Design Tool?",
       excerpt:
-        "Adobe XD's Creative Cloud integration vs Figma's browser-based collaboration — prototyping, pricing, and features compared.",
+        "Adobe XD's Creative Cloud intégration vs Figma's browser-based collaboration — prototyping, pricing, and features compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -4104,7 +4104,7 @@ export const sectorArticles: SectorArticles = {
       slug: "sketch-vs-figma",
       title: "Sketch vs Figma (2026): Mac Design Tool Showdown",
       excerpt:
-        "Sketch's native Mac experience vs Figma's cross-platform collaboration — plugins, pricing, and design systems compared.",
+        "Sketch's native Mac expérience vs Figma's cross-platform collaboration — plugins, pricing, and design systems compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -4128,7 +4128,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-design-tools",
       title: "Best Design Tools (2026): Top 7 Platforms Ranked",
       excerpt:
-        "Compare the 7 best design tools in 2026 — Figma, Canva, Adobe XD, and more — ranked on UI/UX capabilities, collaboration, and pricing.",
+        "Comparé the 7 best design tools in 2026 — Figma, Canva, Adobe XD, and more — ranked on UI/UX capabilities, collaboration, and pricing.",
       type: "best-of",
       translations: {
         fr: {
@@ -4144,7 +4144,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Ferramentas de Design (2026): Top 7 Classificados",
           excerpt:
-            "Compare as 7 melhores ferramentas de design em 2026 — Figma, Canva, Adobe XD e mais — classificadas por UI/UX, colaboração e preços.",
+            "Comparé as 7 melhores ferramentas de design em 2026 — Figma, Canva, Adobe XD e mais — classificadas por UI/UX, colaboração e preços.",
         },
         de: {
           title: "Beste Design-Tools (2026): Top 7 im Vergleich",
@@ -4189,7 +4189,7 @@ export const sectorArticles: SectorArticles = {
       slug: "docusign-vs-pandadoc",
       title: "DocuSign vs PandaDoc (2026): E-Signature Software Compared",
       excerpt:
-        "Compare e-signatures, proposals, document workflows, and pricing to find the best tool for your business.",
+        "Comparé e-signatures, proposals, document workflows, and pricing to find the best tool for your business.",
       type: "comparison",
       translations: {
         fr: {
@@ -4200,7 +4200,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "DocuSign vs PandaDoc (2026): Software de Firma Electrónica Comparado",
           excerpt:
-            "Compara firmas electrónicas, propuestas, flujos de documentos y precios para encontrar la mejor herramienta para tu negocio.",
+            "Compara firmas electrónicas, propuestas, flujos de documentos y precios para encontrar la mejor herramienta para tu negócio.",
         },
       },
     },
@@ -4208,7 +4208,7 @@ export const sectorArticles: SectorArticles = {
       slug: "adobe-sign-vs-docusign",
       title: "Adobe Sign vs DocuSign (2026): E-Signature Platforms Compared",
       excerpt:
-        "Adobe's Creative Cloud integration vs DocuSign's market leadership — features, pricing, and compliance compared.",
+        "Adobe's Creative Cloud intégration vs DocuSign's market leadership — features, pricing, and compliance compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -4256,7 +4256,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-esignature-software",
       title: "7 Best E-Signature Software (2026): Contracts Signed Faster",
       excerpt:
-        "Compare the top e-signature tools for 2026. We ranked DocuSign, PandaDoc, Adobe Sign, HelloSign, SignNow, Jotform Sign and airSlate on ease of use and pricing.",
+        "Comparé the top e-signature tools for 2026. We ranked DocuSign, PandaDoc, Adobe Sign, HelloSign, SignNow, Jotform Sign and airSlate on ease of use and...",
       type: "best-of",
       translations: {
         fr: {
@@ -4272,7 +4272,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Assinatura Eletrônica (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores ferramentas de assinatura eletrônica em 2026 — DocuSign, PandaDoc, Adobe Sign e mais — classificadas por facilidade e preços.",
+            "Comparé as melhores ferramentas de assinatura eletrônica em 2026 — DocuSign, PandaDoc, Adobe Sign e mais — classificadas por facilidade e preços.",
         },
         de: {
           title: "Beste E-Signatur-Software (2026): Top 7 im Vergleich",
@@ -4288,7 +4288,7 @@ export const sectorArticles: SectorArticles = {
       slug: "talentlms-vs-docebo",
       title: "TalentLMS vs Docebo (2026): Best Corporate LMS Compared",
       excerpt:
-        "Compare pricing, ease of use, AI features, and scalability to find the right LMS for corporate training.",
+        "Comparé pricing, ease of use, AI features, and scalability to find the right LMS for corporate training.",
       type: "comparison",
       translations: {
         fr: {
@@ -4299,7 +4299,7 @@ export const sectorArticles: SectorArticles = {
         es: {
           title: "TalentLMS vs Docebo (2026): Mejor LMS Corporativo Comparado",
           excerpt:
-            "Compara precios, facilidad de uso, funciones IA y escalabilidad para encontrar el LMS ideal para capacitación.",
+            "Compara precios, facilidad de uso, funciones IA y escalabilidad para encontrar el LMS idéal para capacitación.",
         },
       },
     },
@@ -4307,7 +4307,7 @@ export const sectorArticles: SectorArticles = {
       slug: "absorb-vs-talentlms",
       title: "Absorb LMS vs TalentLMS (2026): Corporate Training Compared",
       excerpt:
-        "Absorb's enterprise AI vs TalentLMS's simplicity — content creation, compliance tracking, and pricing compared.",
+        "Absorb's enterprise AI vs TalentLMS's simplicity — content création, compliance tracking, and pricing compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -4331,7 +4331,7 @@ export const sectorArticles: SectorArticles = {
       slug: "litmos-vs-docebo",
       title: "Litmos vs Docebo (2026): Enterprise LMS Showdown",
       excerpt:
-        "Litmos's rapid deployment vs Docebo's AI-powered learning — compliance, integrations, and scalability compared.",
+        "Litmos's rapid deployment vs Docebo's AI-powered learning — compliance, intégrations, and scalability compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -4355,7 +4355,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-lms-software",
       title: "7 Best LMS Software (2026): Corporate Training Platforms",
       excerpt:
-        "Compare the top LMS platforms. We ranked TalentLMS, Docebo, Absorb, Litmos, LearnUpon, Thinkific Plus and 360Learning for corporate training.",
+        "Comparé the top LMS platforms. We ranked TalentLMS, Docebo, Absorb, Litmos, LearnUpon, Thinkific Plus and 360Learning for corporate training.",
       type: "best-of",
       translations: {
         fr: {
@@ -4371,7 +4371,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software LMS (2026): Top 7 Classificados",
           excerpt:
-            "Compare as melhores plataformas LMS em 2026 — TalentLMS, Docebo, Absorb e mais — classificadas por funcionalidades e preços para treinamento.",
+            "Comparé as melhores plataformas LMS em 2026 — TalentLMS, Docebo, Absorb e mais — classificadas por funcionalidades e preços para treinamento.",
         },
         de: {
           title: "Beste LMS-Software (2026): Top 7 im Vergleich",
@@ -4389,9 +4389,9 @@ export const sectorArticles: SectorArticles = {
       excerpt: "Premium clinical CEUs vs enterprise compliance training — pricing, courses, and accreditation compared.",
       type: "comparison",
       translations: {
-        fr: { title: "MedBridge vs Relias (2027) : Meilleures plateformes formation infirmiere", excerpt: "Formation clinique premium vs compliance entreprise — prix, cours et accreditation compares." },
-        es: { title: "MedBridge vs Relias (2027): Mejores plataformas educacion enfermeria", excerpt: "Formacion clinica premium vs compliance empresarial — precios, cursos y acreditacion comparados." },
-        pt: { title: "MedBridge vs Relias (2027): Melhores plataformas educacao enfermagem", excerpt: "Formacao clinica premium vs compliance empresarial — precos, cursos e acreditacao comparados." },
+        fr: { title: "MedBridge vs Relias (2027) : Meilleures plateformes formation infirmiere", excerpt: "Formation clinique premium vs compliance entreprise — prix, cours et accreditation comparés." },
+        es: { title: "MedBridge vs Relias (2027): Mejores plataformas educación enfermeria", excerpt: "Formacion clínica premium vs compliance empresarial — precios, cursos y acreditacion comparados." },
+        pt: { title: "MedBridge vs Relias (2027): Melhores plataformas educação enfermagem", excerpt: "Formacao clínica premium vs compliance empresarial — preços, cursos e acreditacao comparados." },
         de: { title: "MedBridge vs Relias (2027): Beste Pflegefortbildungsplattformen", excerpt: "Premium klinische Fortbildung vs Enterprise Compliance — Preise, Kurse und Akkreditierung." },
       },
     },
@@ -4401,9 +4401,9 @@ export const sectorArticles: SectorArticles = {
       excerpt: "Visual learning with mnemonics vs intensive question-bank drilling — pricing, content, and pass rates compared.",
       type: "comparison",
       translations: {
-        fr: { title: "SimpleNursing vs BoardVitals (2027) : Meilleure preparation NCLEX", excerpt: "Apprentissage visuel vs banque de questions intensive — prix, contenu et taux de reussite compares." },
+        fr: { title: "SimpleNursing vs BoardVitals (2027) : Meilleure preparation NCLEX", excerpt: "Apprentissage visuel vs banque de questions intensive — prix, contenu et taux de réussite comparés." },
         es: { title: "SimpleNursing vs BoardVitals (2027): Mejor preparacion NCLEX", excerpt: "Aprendizaje visual vs banco de preguntas intensivo — precios, contenido y tasas de aprobacion." },
-        pt: { title: "SimpleNursing vs BoardVitals (2027): Melhor preparacao NCLEX", excerpt: "Aprendizagem visual vs banco de questoes intensivo — precos, conteudo e taxas de aprovacao." },
+        pt: { title: "SimpleNursing vs BoardVitals (2027): Melhor preparacao NCLEX", excerpt: "Aprendizagem visual vs banco de questoes intensivo — preços, conteúdo e taxas de aprovacao." },
         de: { title: "SimpleNursing vs BoardVitals (2027): Beste NCLEX-Vorbereitung", excerpt: "Visuelles Lernen vs intensive Fragendatenbank — Preise, Inhalte und Bestehensquoten." },
       },
     },
@@ -4413,10 +4413,10 @@ export const sectorArticles: SectorArticles = {
       excerpt: "The two dominant EMR systems compared from the nursing perspective — documentation, mobile, and AI.",
       type: "comparison",
       translations: {
-        fr: { title: "Epic vs Cerner/Oracle Health (2027) : Systemes DME compares pour infirmiers", excerpt: "Les deux systemes DME dominants compares du point de vue infirmier — documentation, mobile et IA." },
-        es: { title: "Epic vs Cerner/Oracle Health (2027): Sistemas EMR comparados para enfermeros", excerpt: "Los dos sistemas EMR dominantes desde la perspectiva de enfermeria — documentacion, movil e IA." },
-        pt: { title: "Epic vs Cerner/Oracle Health (2027): Sistemas EMR comparados para enfermeiros", excerpt: "Os dois sistemas EMR dominantes na perspetiva de enfermagem — documentacao, movel e IA." },
-        de: { title: "Epic vs Cerner/Oracle Health (2027): EMR-Systeme fuer Pflegekraefte", excerpt: "Die zwei dominanten EMR-Systeme aus Pflegeperspektive — Dokumentation, Mobil und KI." },
+        fr: { title: "Epic vs Cerner/Oracle Health (2027) : Systèmes DME comparés pour infirmiers", excerpt: "Les deux systèmes DME dominants comparés du point de vue infirmier — documentation, mobile et IA." },
+        es: { title: "Epic vs Cerner/Oracle Health (2027): Sistemas EMR comparados para enfermeros", excerpt: "Los dos sistemas EMR dominantes desde la perspectiva de enfermeria — documentacion, móvil e IA." },
+        pt: { title: "Epic vs Cerner/Oracle Health (2027): Sistemas EMR comparados para enfermeiros", excerpt: "Os dois sistemas EMR dominantes na perspetiva de enfermagem — documentacao, móvel e IA." },
+        de: { title: "Epic vs Cerner/Oracle Health (2027): EMR-Système für Pflegekraefte", excerpt: "Die zwei dominanten EMR-Système aus Pflegeperspektive — Dokumentation, Mobil und KI." },
       },
     },
     {
@@ -4425,35 +4425,35 @@ export const sectorArticles: SectorArticles = {
       excerpt: "Free mobile app for nurses vs enterprise workforce management — shift swaps, compliance, and analytics.",
       type: "comparison",
       translations: {
-        fr: { title: "NurseGrid vs ShiftWizard (2027) : Meilleur logiciel planning infirmier", excerpt: "App mobile gratuite vs gestion d'effectifs enterprise — echanges de shifts et conformite." },
-        es: { title: "NurseGrid vs ShiftWizard (2027): Mejor software de programacion enfermeria", excerpt: "App movil gratuita vs gestion de personal enterprise — intercambio de turnos y cumplimiento." },
-        pt: { title: "NurseGrid vs ShiftWizard (2027): Melhor software agendamento enfermagem", excerpt: "App movel gratuita vs gestao de pessoal enterprise — troca de turnos e conformidade." },
+        fr: { title: "NurseGrid vs ShiftWizard (2027) : Meilleur logiciel planning infirmier", excerpt: "App mobile gratuite vs gestión d'effectifs enterprise — echanges de shifts et conformité." },
+        es: { title: "NurseGrid vs ShiftWizard (2027): Mejor software de programación enfermeria", excerpt: "App móvil gratuita vs gestión de personal enterprise — intercambio de turnos y cumplimiento." },
+        pt: { title: "NurseGrid vs ShiftWizard (2027): Melhor software agendamento enfermagem", excerpt: "App móvel gratuita vs gestão de pessoal enterprise — troca de turnos e conformidade." },
         de: { title: "NurseGrid vs ShiftWizard (2027): Beste Pflegedienstplanung", excerpt: "Kostenlose mobile App vs Enterprise Workforce Management — Schichttausch und Compliance." },
       },
     },
     {
       slug: "best-nursing-software-2027",
       title: "Top 10 Best Nursing Software and Apps 2027: Complete Guide",
-      excerpt: "EMR, education, NCLEX prep, scheduling, clinical references — the essential stack for every nurse.",
+      excerpt: "EMR, education, NCLEX prep, scheduling, clinical références — the essential stack for every nurse.",
       type: "best-of",
       translations: {
-        fr: { title: "Top 10 Meilleurs Logiciels et Apps pour Infirmiers 2027", excerpt: "DME, formation, preparation NCLEX, planning, references cliniques — le stack essentiel pour chaque infirmier." },
-        es: { title: "Top 10 Mejores Software y Apps para Enfermeros 2027", excerpt: "EMR, educacion, preparacion NCLEX, programacion, referencias clinicas — el stack esencial." },
-        pt: { title: "Top 10 Melhores Softwares e Apps para Enfermeiros 2027", excerpt: "EMR, educacao, preparacao NCLEX, agendamento, referencias clinicas — o stack essencial." },
-        de: { title: "Top 10 Beste Software und Apps fuer Pflegekraefte 2027", excerpt: "EMR, Fortbildung, NCLEX-Vorbereitung, Dienstplanung, klinische Referenzen — der essentielle Stack." },
+        fr: { title: "Top 10 Meilleurs Logiciels et Apps pour Infirmiers 2027", excerpt: "DME, formation, preparation NCLEX, planning, références cliniques — le stack essentiel pour chaque infirmier." },
+        es: { title: "Top 10 Mejores Software y Apps para Enfermeros 2027", excerpt: "EMR, educación, preparacion NCLEX, programación, referencias clinicas — el stack esencial." },
+        pt: { title: "Top 10 Melhores Softwares e Apps para Enfermeiros 2027", excerpt: "EMR, educação, preparacao NCLEX, agendamento, referencias clinicas — o stack essencial." },
+        de: { title: "Top 10 Beste Software und Apps für Pflegekraefte 2027", excerpt: "EMR, Fortbildung, NCLEX-Vorbereitung, Dienstplanung, klinische Referenzen — der essentielle Stack." },
       },
     },
     {
       slug: "simplepractice-vs-therapynotes",
       title: "SimplePractice vs TherapyNotes (2026): Best for Therapists?",
       excerpt:
-        "Compare telehealth, EHR, billing, and practice management tools for mental health professionals.",
+        "Comparé telehealth, EHR, billing, and practice management tools for mental health professionals.",
       type: "comparison",
       translations: {
         fr: {
           title: "SimplePractice vs TherapyNotes (2026) : Meilleur Choix pour Thérapeutes ?",
           excerpt:
-            "Comparez télésanté, DSE, facturation et outils de gestion de cabinet pour les professionnels de la santé mentale.",
+            "Comparez télésanté, DSE, facturation et outils de gestión de cabinet pour les professionnels de la santé mentale.",
         },
         es: {
           title: "SimplePractice vs TherapyNotes (2026): ¿Mejor para Terapeutas?",
@@ -4514,7 +4514,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-telehealth-software",
       title: "7 Best Telehealth Software in 2026 (Tested & Ranked)",
       excerpt:
-        "Compare the best telehealth and practice management software. SimplePractice, TherapyNotes, Doxy.me and 4 more ranked for therapists.",
+        "Comparé the best telehealth and practice management software. SimplePractice, TherapyNotes, Doxy.me and 4 more ranked for therapists.",
       type: "best-of",
       translations: {
         fr: {
@@ -4530,7 +4530,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Software de Telessaúde (2026): Top 7 Classificados",
           excerpt:
-            "Compare os melhores softwares de telessaúde em 2026 — SimplePractice, TherapyNotes, Doxy.me e mais — classificados para terapeutas.",
+            "Comparé os melhores softwares de telessaúde em 2026 — SimplePractice, TherapyNotes, Doxy.me e mais — classificados para terapeutas.",
         },
         de: {
           title: "Beste Telemedizin-Software (2026): Top 7 im Vergleich",
@@ -4546,7 +4546,7 @@ export const sectorArticles: SectorArticles = {
       slug: "1password-vs-lastpass",
       title: "1Password vs LastPass (2026): Best Password Manager?",
       excerpt:
-        "Compare security, pricing, features, and ease of use to find the best password manager for you.",
+        "Comparé security, pricing, features, and ease of use to find the best password manager for you.",
       type: "comparison",
       translations: {
         fr: {
@@ -4565,7 +4565,7 @@ export const sectorArticles: SectorArticles = {
       slug: "bitwarden-vs-1password",
       title: "Bitwarden vs 1Password (2026): Open-Source vs Premium",
       excerpt:
-        "Bitwarden's open-source value vs 1Password's polished experience — security, pricing, and family plans compared.",
+        "Bitwarden's open-source value vs 1Password's polished expérience — security, pricing, and family plans compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -4613,7 +4613,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-password-managers",
       title: "7 Best Password Managers (2026): Secure Your Accounts",
       excerpt:
-        "Compare the top password managers. We ranked 1Password, Bitwarden, Dashlane, LastPass, NordPass, Keeper and RoboForm on security, features and price.",
+        "Comparé the top password managers. We ranked 1Password, Bitwarden, Dashlane, LastPass, NordPass, Keeper and RoboForm on security, features and price.",
       type: "best-of",
       translations: {
         fr: {
@@ -4629,7 +4629,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhores Gerenciadores de Senhas (2026): Top 7 Classificados",
           excerpt:
-            "Compare os melhores gerenciadores de senhas em 2026 — 1Password, Bitwarden, Dashlane e mais — classificados por segurança, funcionalidades e preços.",
+            "Comparé os melhores gerenciadores de senhas em 2026 — 1Password, Bitwarden, Dashlane e mais — classificados por segurança, funcionalidades e preços.",
         },
         de: {
           title: "Beste Passwort-Manager (2026): Top 7 im Vergleich",
@@ -4645,7 +4645,7 @@ export const sectorArticles: SectorArticles = {
       slug: "google-drive-vs-dropbox",
       title: "Google Drive vs Dropbox (2026): Which Cloud Storage Wins?",
       excerpt:
-        "Compare storage, pricing, collaboration, and file sync to find the best cloud storage for your team.",
+        "Comparé storage, pricing, collaboration, and file sync to find the best cloud storage for your team.",
       type: "comparison",
       translations: {
         fr: {
@@ -4664,7 +4664,7 @@ export const sectorArticles: SectorArticles = {
       slug: "onedrive-vs-google-drive",
       title: "OneDrive vs Google Drive (2026): Which Cloud Storage Is Better?",
       excerpt:
-        "Microsoft's Office integration vs Google's collaboration suite — storage, pricing, and productivity features compared.",
+        "Microsoft's Office intégration vs Google's collaboration suite — storage, pricing, and productivity features compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -4688,7 +4688,7 @@ export const sectorArticles: SectorArticles = {
       slug: "box-vs-dropbox",
       title: "Box vs Dropbox (2026): Business Cloud Storage Compared",
       excerpt:
-        "Box's enterprise security vs Dropbox's simplicity — file sharing, compliance, integrations, and pricing compared.",
+        "Box's enterprise security vs Dropbox's simplicity — file sharing, compliance, intégrations, and pricing compared.",
       type: "comparison",
       translations: {
         fr: {
@@ -4712,7 +4712,7 @@ export const sectorArticles: SectorArticles = {
       slug: "best-cloud-storage",
       title: "Best Cloud Storage (2026): Top 7 Services Ranked",
       excerpt:
-        "Compare the 7 best cloud storage services in 2026 — Google Drive, Dropbox, OneDrive, and more — ranked on storage, security, and pricing.",
+        "Comparé the 7 best cloud storage services in 2026 — Google Drive, Dropbox, OneDrive, and more — ranked on storage, security, and pricing.",
       type: "best-of",
       translations: {
         fr: {
@@ -4728,7 +4728,7 @@ export const sectorArticles: SectorArticles = {
         pt: {
           title: "Melhor Armazenamento em Nuvem (2026): Top 7 Classificados",
           excerpt:
-            "Compare os 7 melhores serviços de armazenamento cloud em 2026 — Google Drive, Dropbox, OneDrive e mais — classificados por segurança e preços.",
+            "Comparé os 7 melhores serviços de armazenamento cloud em 2026 — Google Drive, Dropbox, OneDrive e mais — classificados por segurança e preços.",
         },
         de: {
           title: "Bester Cloud-Speicher (2026): Top 7 im Vergleich",
@@ -4773,9 +4773,14 @@ export function getArticlesForSector(sectorSlug: string, locale: string = "en"):
   const articles = sectorArticles[sectorSlug] || [];
   if (locale === "en") return articles;
 
-  return articles.map((article) => {
-    const t = article.translations?.[locale as "es" | "fr" | "pt" | "de"];
-    if (!t) return article;
-    return { ...article, title: t.title, excerpt: t.excerpt };
-  });
+  return articles
+    .filter((article) => {
+      // Only include articles that have a translation for this locale
+      const t = article.translations?.[locale as "es" | "fr" | "pt" | "de"];
+      return !!t;
+    })
+    .map((article) => {
+      const t = article.translations?.[locale as "es" | "fr" | "pt" | "de"]!;
+      return { ...article, title: t.title, excerpt: t.excerpt };
+    });
 }

@@ -5,7 +5,7 @@ const accounting: ResourceSector = {
   icon: "💰",
   names: {
     en: "Accounting & Bookkeeping",
-    fr: "Comptabilite & Experts-Comptables",
+    fr: "Comptabilité & Experts-Comptables",
     es: "Contabilidad & Contadores",
     pt: "Contabilidade & Contadores",
     de: "Buchhaltung & Steuerberater",
@@ -14,8 +14,8 @@ const accounting: ResourceSector = {
     en: "AI tools, accounting software comparisons, and resources for accountants and bookkeepers",
     fr: "Outils IA, comparatifs logiciels comptables et ressources pour comptables et experts-comptables",
     es: "Herramientas IA, comparativas de software contable y recursos para contadores",
-    pt: "Ferramentas IA, comparativos de software contabil e recursos para contadores",
-    de: "KI-Tools, Buchhaltungssoftware-Vergleiche und Ressourcen fuer Buchhalter und Steuerberater",
+    pt: "Ferramentas IA, comparativos de software contábil e recursos para contadores",
+    de: "KI-Tools, Buchhaltungssoftware-Vergleiche und Ressourcen für Buchhalter und Steuerberater",
   },
   tools: [],
   books: [
@@ -23,8 +23,8 @@ const accounting: ResourceSector = {
       title: {
         en: "AI Express — Accountants: The Practical Guide to Transform Your Practice with AI",
         fr: "IA Express — Comptables & Experts-Comptables : Guide Pratique pour Transformer Votre Cabinet avec l'IA",
-        es: "IA Express — Contadores: La Guia Practica para Transformar Tu Despacho con IA",
-        pt: "IA Express — Contadores: O Guia Pratico para Transformar Seu Escritorio com IA",
+        es: "IA Express — Contadores: La Guía Práctica para Transformar Tu Despacho con IA",
+        pt: "IA Express — Contadores: O Guía Prático para Transformar Seu Escritório com IA",
         de: "KI Express — Buchhalter: Der Praktische Leitfaden zur Transformation Ihrer Kanzlei mit KI",
       },
       asin: "B0HJP29GHG",
@@ -44,8 +44,8 @@ const accounting: ResourceSector = {
     title: {
       en: "Free: 10 AI Tools Every Accountant Should Use in 2027",
       fr: "Gratuit : 10 outils IA indispensables pour les comptables et experts-comptables",
-      es: "Gratis: 10 herramientas IA que todo contador deberia usar en 2027",
-      pt: "Gratis: 10 ferramentas IA que todo contador deveria usar em 2027",
+      es: "Grátis: 10 herramientas IA que todo contador deberia usar en 2027",
+      pt: "Grátis: 10 ferramentas IA que todo contador deveria usar em 2027",
       de: "Kostenlos: 10 KI-Tools die jeder Buchhalter 2027 nutzen sollte",
     },
     downloadUrl: {
@@ -60,7 +60,7 @@ const accounting: ResourceSector = {
         en: "QuickBooks vs FreshBooks — Best Accounting Software?",
         fr: "QuickBooks vs FreshBooks — Meilleur logiciel comptable ?",
         es: "QuickBooks vs FreshBooks — Mejor software contable?",
-        pt: "QuickBooks vs FreshBooks — Melhor software contabil?",
+        pt: "QuickBooks vs FreshBooks — Melhor software contábil?",
         de: "QuickBooks vs FreshBooks — Beste Buchhaltungssoftware?",
       },
       youtubeId: "",

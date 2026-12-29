@@ -7,7 +7,7 @@ const restaurants: ResourceSector = {
     en: "Restaurants & Food Service",
     fr: "Restaurants & Restauration",
     es: "Restaurantes & Servicio de Comida",
-    pt: "Restaurantes & Servico de Alimentacao",
+    pt: "Restaurantes & Serviço de Alimentacao",
     de: "Restaurants & Gastronomie",
   },
   taglines: {
@@ -15,7 +15,7 @@ const restaurants: ResourceSector = {
     fr: "Outils IA, comparatifs de caisses et ressources pour les restaurateurs",
     es: "Herramientas IA, comparativas de POS y recursos para duenos de restaurantes",
     pt: "Ferramentas IA, comparativos de POS e recursos para donos de restaurantes",
-    de: "KI-Tools, Kassensystem-Vergleiche und Ressourcen fuer Restaurantbesitzer",
+    de: "KI-Tools, Kassensystem-Vergleiche und Ressourcen für Restaurantbesitzer",
   },
   tools: [],
   books: [
@@ -23,8 +23,8 @@ const restaurants: ResourceSector = {
       title: {
         en: "AI Express — Restaurant Owners: The Practical Guide to Transform Your Restaurant with AI",
         fr: "IA Express — Restaurateurs : Le Guide Pratique pour Transformer Votre Restaurant avec l'IA",
-        es: "IA Express — Duenos de Restaurantes: La Guia Practica para Transformar Tu Restaurante con IA",
-        pt: "IA Express — Donos de Restaurantes: O Guia Pratico para Transformar Seu Restaurante com IA",
+        es: "IA Express — Duenos de Restaurantes: La Guía Práctica para Transformar Tu Restaurante con IA",
+        pt: "IA Express — Donos de Restaurantes: O Guía Prático para Transformar Seu Restaurante com IA",
         de: "KI Express — Restaurantbesitzer: Der Praktische Leitfaden zur Transformation Ihres Restaurants mit KI",
       },
       asin: "",
@@ -36,9 +36,9 @@ const restaurants: ResourceSector = {
     title: {
       en: "Free: AI Toolkit for Restaurant Owners",
       fr: "Gratuit : Boite a outils IA pour les restaurateurs",
-      es: "Gratis: Kit de herramientas IA para duenos de restaurantes",
-      pt: "Gratis: Kit de ferramentas IA para donos de restaurantes",
-      de: "Kostenlos: KI-Toolkit fuer Restaurantbesitzer",
+      es: "Grátis: Kit de herramientas IA para duenos de restaurantes",
+      pt: "Grátis: Kit de ferramentas IA para donos de restaurantes",
+      de: "Kostenlos: KI-Toolkit für Restaurantbesitzer",
     },
     status: "coming-soon",
   },

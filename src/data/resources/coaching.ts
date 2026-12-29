@@ -15,17 +15,17 @@ const coaching: ResourceSector = {
     fr: "Outils IA, prise de RDV, plateformes de cours et CRM pour coachs et consultants",
     es: "Herramientas IA, agendamiento, plataformas de cursos y CRM para coaches y consultores",
     pt: "Ferramentas IA, agendamento, plataformas de cursos e CRM para coaches e consultores",
-    de: "KI-Tools, Terminplanung, Kursplattformen und CRM fuer Coaches und Berater",
+    de: "KI-Tools, Terminplanung, Kursplattformen und CRM für Coaches und Berater",
   },
   tools: [],
   books: [
     {
       title: {
         en: "AI Express — Coaches & Consultants: The Practical Guide to Transform Your Business with AI",
-        fr: "IA Express — Coachs & Consultants : Guide Pratique pour Transformer Votre Activite avec l'IA",
-        es: "IA Express — Coaches & Consultores: La Guia Practica para Transformar Tu Negocio con IA",
-        pt: "IA Express — Coaches & Consultores: O Guia Pratico para Transformar Seu Negocio com IA",
-        de: "KI Express — Coaches & Berater: Der Praktische Leitfaden zur Transformation Ihres Geschaefts mit KI",
+        fr: "IA Express — Coachs & Consultants : Guide Pratique pour Transformer Votre Activité avec l'IA",
+        es: "IA Express — Coaches & Consultores: La Guía Práctica para Transformar Tu Negócio con IA",
+        pt: "IA Express — Coaches & Consultores: O Guía Prático para Transformar Seu Negócio com IA",
+        de: "KI Express — Coaches & Berater: Der Praktische Leitfaden zur Transformation Ihres Geschäfts mit KI",
       },
       asin: "B0HK4R6W3T",
       asinPaperback: "B0HK4Y1T5R",
@@ -44,8 +44,8 @@ const coaching: ResourceSector = {
     title: {
       en: "Free: 10 AI Tools Every Coach Should Use in 2027",
       fr: "Gratuit : 10 outils IA indispensables pour les coachs et consultants",
-      es: "Gratis: 10 herramientas IA que todo coach deberia usar en 2027",
-      pt: "Gratis: 10 ferramentas IA que todo coach deveria usar em 2027",
+      es: "Grátis: 10 herramientas IA que todo coach deberia usar en 2027",
+      pt: "Grátis: 10 ferramentas IA que todo coach deveria usar em 2027",
       de: "Kostenlos: 10 KI-Tools die jeder Coach 2027 nutzen sollte",
     },
     downloadUrl: {
@@ -61,7 +61,7 @@ const coaching: ResourceSector = {
         fr: "Calendly vs Acuity — Meilleur outil de prise de RDV pour coachs ?",
         es: "Calendly vs Acuity — Mejor herramienta de citas para coaches?",
         pt: "Calendly vs Acuity — Melhor agendamento para coaches?",
-        de: "Calendly vs Acuity — Beste Terminplanung fuer Coaches?",
+        de: "Calendly vs Acuity — Beste Terminplanung für Coaches?",
       },
       youtubeId: "",
       status: "coming-soon",
