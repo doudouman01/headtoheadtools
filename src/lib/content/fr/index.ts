@@ -58,6 +58,9 @@ registerArticleContent({
     text: "Toast et Square sont tous deux d'excellents systèmes de caisse, mais ils sont conçus pour des types de restaurants différents. Toast est le meilleur choix si vous avez besoin de fonctionnalités avancées spécifiques a la restauration, de commandes en ligne intégrées et que vous acceptez un contrat. Square l'emporte sur la simplicité, la flexibilité et le rapport qualité-prix pour les petites opérations.",
     recommendation: "Si vous gérez un restaurant avec service a table, optez pour Toast. Si vous demarrez ou gérez un comptoir, Square est le choix le plus judicieux.",
   },
+    promos: [
+    { type: "toolcraftkit", title: "Complétez votre stack restaurant", description: "Au-delà du POS, deux outils essentiels pour votre restaurant :", links: [{ label: "7shifts — Planning employés", url: "https://www.7shifts.com/partner/affiliates/?utmsource=affiliate&utmmedium=referral&utm_campaign=003OK00000yO4cgYAC" }, { label: "UpMenu — Commande en ligne", url: "https://upmenu.com/?partnerid=qxvszumhwu" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
   faq: [
     { question: "Peut-on passer de Square a Toast (ou inversement) ?", answer: "Oui, mais cela nécessité de migrer votre menu, vos parametres et vos données. Les deux plateformes offrent un accompagnement pour les entreprises qui changent de solution. L'accompagnement de Toast est plus personnalisé ; celui de Square est en libre-service." },
     { question: "Quel TPV a les frais de transaction les plus bas ?", answer: "Toast facture 2,49 % + 0,15 $ par transaction, tandis que Square facture 2,6 % + 0,15 $. Toast est légèrement moins cher sur les frais de transaction, mais la différence reste faible pour la plupart des restaurants." },
@@ -123,6 +126,9 @@ registerArticleContent({
     text: "Toast est la plateforme la plus puissante et la plus riche en fonctionnalités, notamment pour les restaurants en croissance qui ont besoin de commande en ligne, de paie et d'analyses avancées en un seul endroit. TouchBistro est le choix plus simple et plus flexible pour les petites opérations qui veulent un TPV iPad fiable sans être lie a un processeur de paiement unique.",
     recommendation: "Choisissez en fonction de la taille de votre opération, de sa complexité et de vos ambitions de croissance.",
   },
+    promos: [
+    { type: "toolcraftkit", title: "Complétez votre stack restaurant", description: "Au-delà du POS, deux outils essentiels pour votre restaurant :", links: [{ label: "7shifts — Planning employés", url: "https://www.7shifts.com/partner/affiliates/?utmsource=affiliate&utmmedium=referral&utm_campaign=003OK00000yO4cgYAC" }, { label: "UpMenu — Commande en ligne", url: "https://upmenu.com/?partnerid=qxvszumhwu" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
   faq: [
     { question: "TouchBistro fonctionne-t-il sans internet ?", answer: "Oui. TouchBistro stocke les données localement et peut continuer a prendre des commandes et a traiter les paiements même en cas de panne internet. C'est l'un de ses principaux avantages par rapport a Toast." },
     { question: "Peut-on utiliser un processeur de paiement tiers avec Toast ?", answer: "Non. Toast exige l'utilisation de Toast Payments. C'est un inconvenient pour les restaurateurs qui ont déjà negocie des taux avantageux avec un autre processeur." },
@@ -188,6 +194,9 @@ registerArticleContent({
     text: "Square l'emporte sur la simplicité, la transparence et la valeur, surtout pour les petits restaurants et les activités de restauration. Clover l'emporte sur la qualité du matériel et la personnalisation via son marketplace d'applications.",
     recommendation: "Le risque principal avec Clover est le modèle de revendeur : achetez toujours directement sur Clover.com pour eviter les mauvais contrats et les taux de transaction gonfles.",
   },
+    promos: [
+    { type: "toolcraftkit", title: "Complétez votre stack restaurant", description: "Au-delà du POS, deux outils essentiels pour votre restaurant :", links: [{ label: "7shifts — Planning employés", url: "https://www.7shifts.com/partner/affiliates/?utmsource=affiliate&utmmedium=referral&utm_campaign=003OK00000yO4cgYAC" }, { label: "UpMenu — Commande en ligne", url: "https://upmenu.com/?partnerid=qxvszumhwu" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
   faq: [
     { question: "Peut-on négocier les taux de transaction avec Clover ?", answer: "Oui, c'est l'un des avantages de Clover. Les taux varient selon le revendeur, ce qui permet de négocier. Cependant, mefiez-vous des contrats abusifs proposes par certains revendeurs tiers." },
     { question: "Square propose-t-il la commande en ligne gratuite ?", answer: "Oui. Square offre une page de commande en ligne gratuite qui s'intégré directement a votre TPV. C'est un avantage significatif pour les petits restaurants." },
@@ -7813,7 +7822,10 @@ registerArticleContent({
     toolA: { icon: "🍽️", title: "Meilleur pour les restaurants complets :", items: ["Toast pour la solution la plus complete", "Lightspeed pour les analyses avancées", "Revel pour les chaines de restaurants"], colorClass: "bg-blue-50 border-blue-200" },
     toolB: { icon: "☕", title: "Meilleur pour les petits établissements :", items: ["Square pour le plan gratuit", "TouchBistro pour l'iPad hors connexion", "SpotOn pour les prix transparents"], colorClass: "bg-orange-50 border-orange-200" },
   },
-  finalVerdict: { text: "Toast est le meilleur POS restaurant avec la solution la plus complete. Square est idéal pour debuter gratuitement. TouchBistro est le meilleur choix hors connexion.", recommendation: "Choisissez Toast pour un restaurant complet, Square pour debuter sans investissement, ou TouchBistro si vous avez besoin du mode hors connexion." },
+  finalVerdict: { text: "Toast est le meilleur POS restaurant avec la solution la plus complète. Square est idéal pour débuter gratuitement. TouchBistro est le meilleur choix hors connexion.", recommendation: "Choisissez Toast pour un restaurant complet, Square pour débuter sans investissement, ou TouchBistro si vous avez besoin du mode hors connexion." },
+  promos: [
+    { type: "toolcraftkit", title: "Complétez votre stack restaurant", description: "Au-delà du POS, deux outils essentiels pour votre restaurant :", links: [{ label: "7shifts — Planning employés", url: "https://www.7shifts.com/partner/affiliates/?utmsource=affiliate&utmmedium=referral&utm_campaign=003OK00000yO4cgYAC" }, { label: "UpMenu — Commande en ligne", url: "https://upmenu.com/?partnerid=qxvszumhwu" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
   faq: [
     { question: "Quel POS restaurant est gratuit ?", answer: "Square for Restaurants offre un plan gratuit avec prise de commande, paiement et rapports de base. Toast propose un plan Starter gratuit avec des frais de transaction plus élevés." },
     { question: "Toast ou Square pour un restaurant ?", answer: "Toast est plus complet avec des fonctionnalités spécifiques a la restauration. Square est plus simple et moins cher pour debuter. Toast pour les restaurants établis, Square pour les nouveaux." },

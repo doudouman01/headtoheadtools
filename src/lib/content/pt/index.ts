@@ -58,6 +58,9 @@ registerArticleContent({
     text: "Toast e Square sao excelentes sistemas de PDV, mas foram projetados para tipos diferentes de restaurantes. O Toast e a melhor escolha se você precisa de funcionalidades avancadas específicas para restaurantes, pedidos online integrados e aceita um contrato. O Square vence em simplicidade, flexibilidade e custo-beneficio para operações menores.",
     recommendation: "Se você gerencia um restaurante com serviço de mesa, escolha o Toast. Se esta comecando ou gerencia um balcao, o Square e a escolha mais inteligente.",
   },
+    promos: [
+    { type: "toolcraftkit", title: "Complete seu stack de restaurante", description: "Além do POS, duas ferramentas essenciais para seu restaurante:", links: [{ label: "7shifts — Escala de funcionários", url: "https://www.7shifts.com/partner/affiliates/?utmsource=affiliate&utmmedium=referral&utm_campaign=003OK00000yO4cgYAC" }, { label: "UpMenu — Pedidos online", url: "https://upmenu.com/?partnerid=qxvszumhwu" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
   faq: [
     { question: "Posso migrar do Square para o Toast (ou vice-versa)?", answer: "Sim, mas isso exige migrar seu cardapio, configurações e dados. Ambas as plataformas oferecem suporte para empresas que estao trocando de solução. O suporte do Toast e mais personalizado; o do Square e autoguiado." },
     { question: "Qual PDV tem as taxas de transação mais baixas?", answer: "O Toast cobra 2,49% + US$ 0,15 por transação, enquanto o Square cobra 2,6% + US$ 0,15. O Toast e levemente mais barato nas taxas, mas a diferenca e pequena para a maioria dos restaurantes." },
@@ -123,6 +126,9 @@ registerArticleContent({
     text: "O Toast e a plataforma mais poderosa e rica em funcionalidades, especialmente para restaurantes em crescimento que precisam de pedidos online, folha de pagamento e análises avancadas em um so lugar. O TouchBistro e a opção mais simples e flexível para operações menores que querem um PDV confiável em iPad sem depender de um único processador de pagamento.",
     recommendation: "Escolha com base no tamanho, complexidade e planos de crescimento do seu restaurante.",
   },
+    promos: [
+    { type: "toolcraftkit", title: "Complete seu stack de restaurante", description: "Além do POS, duas ferramentas essenciais para seu restaurante:", links: [{ label: "7shifts — Escala de funcionários", url: "https://www.7shifts.com/partner/affiliates/?utmsource=affiliate&utmmedium=referral&utm_campaign=003OK00000yO4cgYAC" }, { label: "UpMenu — Pedidos online", url: "https://upmenu.com/?partnerid=qxvszumhwu" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
   faq: [
     { question: "O TouchBistro funciona sem internet?", answer: "Sim. O TouchBistro armazena dados localmente e pode processar pedidos e pagamentos offline. E uma vantagem importante para restaurantes com conexão instavel." },
     { question: "Posso usar meu proprio processador de pagamento com o Toast?", answer: "Nao. O Toast exige o uso do Toast Payments como processador de pagamento. O TouchBistro permite usar o TouchBistro Payments ou processadores terceiros." },
@@ -188,6 +194,9 @@ registerArticleContent({
     text: "O Square vence em simplicidade, transparencia e custo-beneficio — especialmente para pequenos restaurantes e serviços de alimentacao. A Clover vence em qualidade de equipamentos e personalização via marketplace de apps. O principal risco da Clover e o modelo de revendedores: sempre compre diretamente de Clover.com para evitar contratos ruins e taxas inflacionadas.",
     recommendation: "Comece pelo Square se esta lancando seu restaurante. Considere a Clover se precisa de equipamentos dedicados e esta disposto a pesquisar revendedores confiaveis.",
   },
+    promos: [
+    { type: "toolcraftkit", title: "Complete seu stack de restaurante", description: "Além do POS, duas ferramentas essenciais para seu restaurante:", links: [{ label: "7shifts — Escala de funcionários", url: "https://www.7shifts.com/partner/affiliates/?utmsource=affiliate&utmmedium=referral&utm_campaign=003OK00000yO4cgYAC" }, { label: "UpMenu — Pedidos online", url: "https://upmenu.com/?partnerid=qxvszumhwu" }], colorClass: "bg-indigo-50 border-indigo-200" },
+  ],
   faq: [
     { question: "A Clover e segura para comprar de revendedores?", answer: "Depende do revendedor. Alguns oferecem otimos negócios, mas outros aplicam contratos longos e taxas abusivas. Recomendamos comprar diretamente de Clover.com para garantir preços justos." },
     { question: "O Square funciona para restaurantes completos?", answer: "Sim, com o plano Plus. Porem, para operações complexas com serviço de mesa extensivo, a Clover ou o Toast podem ser mais adequados." },

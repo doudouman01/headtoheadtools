@@ -204,6 +204,22 @@ export default function ToastVsTouchBistroPage() {
         </div>
       </section>
 
+            <section className="my-10 bg-indigo-50 border border-indigo-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-indigo-900 mb-3">Complete Your Restaurant Stack</h2>
+        <div className="grid sm:grid-cols-2 gap-6">
+          <div className="bg-white rounded-xl p-5 border border-indigo-100">
+            <h3 className="font-bold text-gray-900 mb-2">📋 7shifts — Staff Scheduling</h3>
+            <p className="text-sm text-gray-600 mb-3">The leading restaurant scheduling platform. Build schedules in minutes, track labor costs, and let your team swap shifts from their phones.</p>
+            <a href="https://www.7shifts.com/partner/affiliates/?utmsource=affiliate&utmmedium=referral&utm_campaign=003OK00000yO4cgYAC" target="_blank" rel="noopener noreferrer" className="inline-block text-sm font-semibold text-white bg-indigo-600 px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Try 7shifts Free →</a>
+          </div>
+          <div className="bg-white rounded-xl p-5 border border-indigo-100">
+            <h3 className="font-bold text-gray-900 mb-2">🍕 UpMenu — Online Ordering</h3>
+            <p className="text-sm text-gray-600 mb-3">Your own branded ordering system — no DoorDash or Uber Eats commissions. Includes website builder, loyalty program, and mobile app.</p>
+            <a href="https://upmenu.com/?partnerid=qxvszumhwu" target="_blank" rel="noopener noreferrer" className="inline-block text-sm font-semibold text-white bg-indigo-600 px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Try UpMenu Free →</a>
+          </div>
+        </div>
+      </section>
+
       <ArticleExtras url="https://www.headtoheadtools.com/restaurants/toast-vs-touchbistro" title="Toast vs TouchBistro (2026)" />
 
       {/* Disclosure */}

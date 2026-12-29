@@ -297,6 +297,22 @@ export default function BestRestaurantPosPage() {
         </div>
       </section>
 
+      <section className="my-10 bg-indigo-50 border border-indigo-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-indigo-900 mb-3">Beyond POS: Tools That Complete Your Restaurant Stack</h2>
+        <div className="grid sm:grid-cols-2 gap-6">
+          <div className="bg-white rounded-xl p-5 border border-indigo-100">
+            <h3 className="font-bold text-gray-900 mb-2">📋 7shifts — Staff Scheduling</h3>
+            <p className="text-sm text-gray-600 mb-3">The leading restaurant employee scheduling platform. Build schedules in minutes, track labor costs in real time, and let your team swap shifts from their phones. Used by 50,000+ restaurants including major chains.</p>
+            <a href="https://www.7shifts.com/partner/affiliates/?utmsource=affiliate&utmmedium=referral&utm_campaign=003OK00000yO4cgYAC" target="_blank" rel="noopener noreferrer" className="inline-block text-sm font-semibold text-white bg-indigo-600 px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Try 7shifts Free →</a>
+          </div>
+          <div className="bg-white rounded-xl p-5 border border-indigo-100">
+            <h3 className="font-bold text-gray-900 mb-2">🍕 UpMenu — Online Ordering &amp; Marketing</h3>
+            <p className="text-sm text-gray-600 mb-3">Build your own branded online ordering system — no commissions from DoorDash or Uber Eats. UpMenu includes a website builder, loyalty program, email marketing, and mobile app for your restaurant.</p>
+            <a href="https://upmenu.com/?partnerid=qxvszumhwu" target="_blank" rel="noopener noreferrer" className="inline-block text-sm font-semibold text-white bg-indigo-600 px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Try UpMenu Free →</a>
+          </div>
+        </div>
+      </section>
+
       <ArticleExtras url="https://www.headtoheadtools.com/restaurants/best-restaurant-pos" title="Best Restaurant POS Systems 2026" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
