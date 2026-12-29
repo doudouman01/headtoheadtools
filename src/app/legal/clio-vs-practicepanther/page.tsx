@@ -3,6 +3,7 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import { getAlternates } from "@/lib/hreflang";
+import ArticleBookPromo from "@/components/ArticleBookPromo";
 
 export const metadata: Metadata = {
   title: "Clio vs PracticePanther (2026): Legal Software Compared",
@@ -179,30 +180,14 @@ export default function ClioVsPracticePantherPage() {
       </section>
 
       {/* Recommended Reading */}
-      <section className="my-10 bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-200 rounded-2xl p-6 sm:p-8">
-        <h2 className="text-lg font-bold text-indigo-900 mb-3">📚 Go Deeper: Master AI for Your Practice</h2>
-        <p className="text-sm text-gray-600 mb-4">
-          Choosing the right legal software is just the start. Want to transform your entire practice with AI? <strong className='text-indigo-900'>AI Express — Lawyers</strong> covers 66 ready-to-use prompts, 5 complete workflows, and real case studies to help attorneys automate research, drafting, billing, and client communication — while staying compliant with ABA ethics rules.
-        </p>
-        <div className="flex flex-wrap gap-3">
-          <a
-            href="https://www.amazon.com/dp/B0HSH3L9YM?tag=mypagematch20-20"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-indigo-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-700 transition-colors"
-          >
-            📱 Get the Kindle Edition
-          </a>
-          <a
-            href="https://www.amazon.com/dp/B0HS9FZJRQ?tag=mypagematch20-20"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-white text-indigo-700 border border-indigo-300 px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-50 transition-colors"
-          >
-            📖 Get the Paperback
-          </a>
-        </div>
-      </section>
+      <ArticleBookPromo
+        title="📚 Go Deeper: Master AI for Your Practice"
+        description="Choosing the right legal software is just the start. Want to transform your entire practice with AI? <strong className='text-indigo-900'>AI Express — Lawyers</strong> covers 66 ready-to-use prompts, 5 complete workflows, and real case studies to help attorneys automate research, drafting, billing, and client communication — while staying compliant with ABA ethics rules."
+        kindleAsin="B0HSH3L9YM"
+        paperbackAsin="B0HS9FZJRQ"
+        kindleLabel="📱 Get the Kindle Edition"
+        paperbackLabel="📖 Get the Paperback"
+      />
 
       {/* Free Legal Tools */}
       <section className="my-10 bg-gradient-to-br from-slate-50 to-gray-100 border border-slate-200 rounded-2xl p-6 sm:p-8">

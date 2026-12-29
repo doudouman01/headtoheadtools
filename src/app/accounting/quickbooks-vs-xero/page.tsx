@@ -3,6 +3,7 @@ import Link from "next/link";
 import ArticleSchema from "@/components/ArticleSchema";
 import ArticleExtras from "@/components/ArticleExtras";
 import { getAlternates } from "@/lib/hreflang";
+import ArticleBookPromo from "@/components/ArticleBookPromo";
 
 export const metadata: Metadata = {
   title: "QuickBooks vs Xero (2026): Which Accounting Software Is Better?",
@@ -179,30 +180,14 @@ export default function QuickBooksVsXeroPage() {
       </section>
 
       {/* Recommended Reading */}
-      <section className="my-10 bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-200 rounded-2xl p-6 sm:p-8">
-        <h2 className="text-lg font-bold text-indigo-900 mb-3">📚 Go Deeper: Master AI for Your Practice</h2>
-        <p className="text-sm text-gray-600 mb-4">
-          If you&apos;re already optimizing your accounting stack, imagine what AI can do for your financial practice. <strong className='text-indigo-900'>AI for Financial Advisors</strong> covers 66 ready-to-use prompts, 5 complete workflows, and case studies for financial analysis, client reporting, compliance, and portfolio management — built with SEC/FINRA guidelines in mind.
-        </p>
-        <div className="flex flex-wrap gap-3">
-          <a
-            href="https://www.amazon.com/dp/B0HNNXQQ5Y?tag=mypagematch20-20"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-indigo-600 text-white px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-700 transition-colors"
-          >
-            📱 Get the Kindle Edition
-          </a>
-          <a
-            href="https://www.amazon.com/dp/B0HNJ5SRJS?tag=mypagematch20-20"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-white text-indigo-700 border border-indigo-300 px-5 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-50 transition-colors"
-          >
-            📖 Get the Paperback
-          </a>
-        </div>
-      </section>
+      <ArticleBookPromo
+        title="📚 Go Deeper: Master AI for Your Practice"
+        description="If you&apos;re already optimizing your accounting stack, imagine what AI can do for your financial practice. <strong className='text-indigo-900'>AI for Financial Advisors</strong> covers 66 ready-to-use prompts, 5 complete workflows, and case studies for financial analysis, client reporting, compliance, and portfolio management — built with SEC/FINRA guidelines in mind."
+        kindleAsin="B0HNNXQQ5Y"
+        paperbackAsin="B0HNJ5SRJS"
+        kindleLabel="📱 Get the Kindle Edition"
+        paperbackLabel="📖 Get the Paperback"
+      />
 
       {/* Free Business Tools */}
       <section className="my-10 bg-gradient-to-br from-slate-50 to-gray-100 border border-slate-200 rounded-2xl p-6 sm:p-8">
