@@ -258,8 +258,8 @@ export default function BestFreelancerToolsPage() {
             <h3 className="text-xl font-bold text-gray-900">AND CO (Fiverr Workspace)</h3>
           </div>
           <p className="text-gray-600 text-sm mb-3">
-            AND CO, now part of Fiverr Workspace, provides proposals, contracts, invoicing, time tracking,
-            expense management, and task boards for freelancers. Its integration with the Fiverr marketplace
+            AND CO, now part of <a href="https://www.fiverr.com/pe/xrEGKVq" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Fiverr Workspace</a>, provides proposals, contracts, invoicing, time tracking,
+            expense management, and task boards for freelancers. Its integration with the <a href="https://www.fiverr.com/pe/xrEGKVq" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Fiverr marketplace</a>
             is a unique advantage for freelancers who source clients there. The proposal-to-contract-to-invoice
             flow is smooth, and automated payment reminders keep cash flow steady. The free plan is functional
             enough for freelancers just starting out.
@@ -283,7 +283,7 @@ export default function BestFreelancerToolsPage() {
             </div>
             <div>
               <h4 className="font-semibold text-gray-700 mb-1">Pricing</h4>
-              <p className="text-gray-600">Free basic plan. Unlimited plan available through Fiverr Business.</p>
+              <p className="text-gray-600">Free basic plan. Unlimited plan available through <a href="https://www.fiverr.com/pe/xrEGKVq" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Fiverr Business</a>.</p>
             </div>
           </div>
         </div>
@@ -348,7 +348,7 @@ export default function BestFreelancerToolsPage() {
           </div>
           <div>
             <h3 className="font-semibold text-gray-900 mb-1">What is the best free tool for freelancers?</h3>
-            <p className="text-sm text-gray-600">Wave offers free accounting and invoicing with no limits. AND CO (Fiverr Workspace) provides a free plan with contracts, invoicing, and time tracking. PushPress is free if you are a freelance fitness coach.</p>
+            <p className="text-sm text-gray-600">Wave offers free accounting and invoicing with no limits. AND CO (<a href="https://www.fiverr.com/pe/xrEGKVq" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Fiverr Workspace</a>) provides a free plan with contracts, invoicing, and time tracking. PushPress is free if you are a freelance fitness coach.</p>
           </div>
           <div>
             <h3 className="font-semibold text-gray-900 mb-1">Should I use separate tools for contracts and invoicing?</h3>
