@@ -29,6 +29,9 @@ const legal: ResourceSector = {
       },
       asin: "B0HSH3L9YM",
       asinPaperback: "B0HS9FZJRQ",
+      asinByLocale: {
+        en: { kindle: "B0HSH3L9YM", paperback: "B0HS9FZJRQ" },
+      },
       status: "active",
       availableLocales: ["en"],
       coverImage: "/images/resources/legal-lawyers-cover.png",

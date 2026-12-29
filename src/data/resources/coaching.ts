@@ -73,7 +73,6 @@ const coaching: ResourceSector = {
     "kajabi-vs-teachable",
     "honeybook-vs-dubsado",
     "best-coaching-software-2027",
-    "honeybook-vs-dubsado",
     "paperbell-vs-coachaccountable",
     "simplepractice-vs-practice-better",
     "best-coaching-software",

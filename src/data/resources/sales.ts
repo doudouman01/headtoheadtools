@@ -28,6 +28,7 @@ const sales: ResourceSector = {
         de: "KI Express — Vertriebsteams: Der Praktische Leitfaden zur Transformation Ihres Vertriebs mit KI",
       },
       asin: "",
+      availableLocales: [],
       status: "coming-soon",
       format: "Kindle + Paperback",
     },

@@ -29,6 +29,9 @@ const hr: ResourceSector = {
       },
       asin: "B0HQYF99Q2",
       asinPaperback: "B0HRW2K2J8",
+      asinByLocale: {
+        en: { kindle: "B0HQYF99Q2", paperback: "B0HRW2K2J8" },
+      },
       coverImage: "/images/resources/hr-professionals-cover.png",
       status: "active",
       format: "Kindle + Paperback",

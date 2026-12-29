@@ -28,6 +28,7 @@ const restaurants: ResourceSector = {
         de: "KI Express — Restaurantbesitzer: Der Praktische Leitfaden zur Transformation Ihres Restaurants mit KI",
       },
       asin: "",
+      availableLocales: [],
       status: "coming-soon",
       format: "Kindle + Paperback",
     },

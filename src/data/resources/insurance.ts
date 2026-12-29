@@ -28,6 +28,7 @@ const insurance: ResourceSector = {
         de: "KI Express — Versicherungsmakler: Der Praktische Leitfaden zur Transformation Ihres Versicherungsgeschaefts mit KI",
       },
       asin: "",
+      availableLocales: [],
       status: "coming-soon",
       format: "Kindle + Paperback",
     },

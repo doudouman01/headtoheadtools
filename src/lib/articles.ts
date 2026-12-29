@@ -1452,6 +1452,93 @@ export const sectorArticles: SectorArticles = {
         },
       },
     },
+    {
+      slug: "pixpa-vs-squarespace",
+      title: "Pixpa vs Squarespace (2026): Best Website Builder for Photographers",
+      excerpt:
+        "Portfolio-first builder vs all-purpose platform — compared on design, galleries, SEO, pricing, and which showcases your photography best.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Pixpa vs Squarespace (2026) : Meilleur Créateur de Site pour Photographes",
+          excerpt:
+            "Créateur de portfolio vs plateforme généraliste — design, galeries, SEO, tarifs et mise en valeur de votre travail photo.",
+        },
+        es: {
+          title: "Pixpa vs Squarespace (2026): Mejor Creador de Sitios Web para Fotógrafos",
+          excerpt:
+            "Creador de portafolio vs plataforma generalista — diseño, galerías, SEO, precios y cuál muestra mejor tu fotografía.",
+        },
+        pt: {
+          title: "Pixpa vs Squarespace (2026): Melhor Criador de Sites para Fotógrafos",
+          excerpt:
+            "Criador de portfólio vs plataforma generalista — design, galerias, SEO, preços e qual exibe melhor seu trabalho fotográfico.",
+        },
+        de: {
+          title: "Pixpa vs Squarespace (2026): Bester Website-Builder für Fotografen",
+          excerpt:
+            "Portfolio-Builder vs Allzweck-Plattform — Design, Galerien, SEO, Preise und was Ihre Fotografie besser präsentiert.",
+        },
+      },
+    },
+    {
+      slug: "pixpa-vs-smugmug",
+      title: "Pixpa vs SmugMug (2026): Best Portfolio & Gallery for Photographers",
+      excerpt:
+        "All-in-one website builder vs unlimited storage gallery — compared on portfolio design, print sales, pricing, and business features.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Pixpa vs SmugMug (2026) : Meilleur Portfolio & Galerie pour Photographes",
+          excerpt:
+            "Créateur de site tout-en-un vs galerie à stockage illimité — portfolio, ventes d'impressions, tarifs et fonctionnalités business comparés.",
+        },
+        es: {
+          title: "Pixpa vs SmugMug (2026): Mejor Portafolio y Galería para Fotógrafos",
+          excerpt:
+            "Creador de sitios todo-en-uno vs galería con almacenamiento ilimitado — portafolio, ventas de impresión, precios y funciones de negocio.",
+        },
+        pt: {
+          title: "Pixpa vs SmugMug (2026): Melhor Portfólio e Galeria para Fotógrafos",
+          excerpt:
+            "Criador de sites tudo-em-um vs galeria com armazenamento ilimitado — portfólio, vendas de impressão, preços e funcionalidades de negócio.",
+        },
+        de: {
+          title: "Pixpa vs SmugMug (2026): Bestes Portfolio & Galerie für Fotografen",
+          excerpt:
+            "All-in-One Website-Builder vs Galerie mit unbegrenztem Speicher — Portfolio, Druckverkauf, Preise und Business-Funktionen.",
+        },
+      },
+    },
+    {
+      slug: "pixpa-vs-pixieset",
+      title: "Pixpa vs Pixieset (2026): Best All-in-One Platform for Photographers",
+      excerpt:
+        "Full website builder vs client gallery specialist — compared on portfolio features, client proofing, e-commerce, and total value.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "Pixpa vs Pixieset (2026) : Meilleure Plateforme Tout-en-Un pour Photographes",
+          excerpt:
+            "Créateur de site complet vs spécialiste galerie client — portfolio, proofing client, e-commerce et valeur totale comparés.",
+        },
+        es: {
+          title: "Pixpa vs Pixieset (2026): Mejor Plataforma Todo-en-Uno para Fotógrafos",
+          excerpt:
+            "Creador de sitios completo vs especialista en galerías de clientes — portafolio, proofing, e-commerce y valor total.",
+        },
+        pt: {
+          title: "Pixpa vs Pixieset (2026): Melhor Plataforma Tudo-em-Um para Fotógrafos",
+          excerpt:
+            "Criador de sites completo vs especialista em galerias de clientes — portfólio, proofing, e-commerce e valor total.",
+        },
+        de: {
+          title: "Pixpa vs Pixieset (2026): Beste All-in-One Plattform für Fotografen",
+          excerpt:
+            "Kompletter Website-Builder vs Kundengalerie-Spezialist — Portfolio, Client-Proofing, E-Commerce und Gesamtwert.",
+        },
+      },
+    },
   ],
 
   fitness: [

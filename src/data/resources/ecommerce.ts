@@ -28,6 +28,7 @@ const ecommerce: ResourceSector = {
         de: "KI Express — E-Commerce: Der Praktische Leitfaden zur Transformation Ihres Online-Shops mit KI",
       },
       asin: "",
+      availableLocales: [],
       status: "coming-soon",
       format: "Kindle + Paperback",
     },

@@ -29,6 +29,9 @@ const telehealth: ResourceSector = {
       },
       asin: "B0HS2FLDKQ",
       asinPaperback: "B0HS44B416",
+      asinByLocale: {
+        en: { kindle: "B0HS2FLDKQ", paperback: "B0HS44B416" },
+      },
       coverImage: "/images/resources/nurses-cover.png",
       status: "active",
       format: "Kindle + Paperback",

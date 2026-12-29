@@ -29,6 +29,9 @@ const financialAdvisors: ResourceSector = {
       },
       asin: "B0HNNXQQ5Y",
       asinPaperback: "B0HNJ5SRJS",
+      asinByLocale: {
+        en: { kindle: "B0HNNXQQ5Y", paperback: "B0HNJ5SRJS" },
+      },
       status: "active",
       availableLocales: ["en"],
       coverImage: "/images/resources/financial-advisors-cover.png",
