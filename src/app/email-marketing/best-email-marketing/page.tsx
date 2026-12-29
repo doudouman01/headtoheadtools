@@ -291,6 +291,17 @@ export default function BestEmailMarketingPage() {
         </div>
       </section>
 
+      <section className="my-10 bg-blue-50 border border-blue-200 rounded-2xl p-6 sm:p-8">
+        <h2 className="text-lg font-bold text-blue-900 mb-3">💡 Also Worth Considering</h2>
+        <p className="text-sm text-gray-700 mb-3">
+          <strong><a href="https://trymoo.moosend.com/s5dh9ru6e5ti" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Moosend</a></strong> — An underrated
+          email marketing platform with strong automation, a drag-and-drop editor, and competitive pricing
+          starting at $9/month. <a href="https://trymoo.moosend.com/s5dh9ru6e5ti" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Moosend</a> is
+          particularly strong for ecommerce with built-in product recommendations and abandoned cart workflows.
+          A solid alternative if Mailchimp or ActiveCampaign feel too expensive for your list size.
+        </p>
+      </section>
+
       <section className="my-10">
         <h2 className="text-2xl font-bold text-gray-900 mb-4">How We Evaluated</h2>
         <p className="text-gray-600 leading-relaxed mb-4">

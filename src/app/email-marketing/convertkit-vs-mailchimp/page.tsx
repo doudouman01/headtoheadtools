@@ -202,6 +202,14 @@ export default function ConvertkitVsMailchimpPage() {
       </section>
 
       {/* Disclosure */}
+      <section className="my-10 bg-blue-50 border border-blue-200 rounded-2xl p-6">
+        <h3 className="text-base font-bold text-blue-900 mb-2">💡 Also Consider: Moosend</h3>
+        <p className="text-sm text-gray-700">
+          Need solid automation on a tighter budget? <a href="https://trymoo.moosend.com/s5dh9ru6e5ti" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Moosend</a> starts
+          at $9/month with built-in ecommerce workflows, product recommendations, and a drag-and-drop editor.
+        </p>
+      </section>
+
       <ArticleExtras url="https://www.headtoheadtools.com/email-marketing/convertkit-vs-mailchimp" title="ConvertKit vs Mailchimp" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">

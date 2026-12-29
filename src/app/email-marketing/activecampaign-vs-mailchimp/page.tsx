@@ -200,6 +200,15 @@ export default function ActiveCampaignVsMailchimpPage() {
           </p>
         </div>
 
+        {/* Budget Alternative */}
+        <div className="bg-blue-50 border border-blue-200 rounded-2xl p-6 mb-6">
+          <h3 className="text-base font-bold text-blue-900 mb-2">💡 Budget Alternative: Moosend</h3>
+          <p className="text-sm text-gray-700">
+            If both ActiveCampaign and Mailchimp feel too expensive, <a href="https://trymoo.moosend.com/s5dh9ru6e5ti" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Moosend</a> offers
+            solid automation and a drag-and-drop editor starting at $9/month — with built-in ecommerce workflows and product recommendations included.
+          </p>
+        </div>
+
         {/* Internal Links */}
         <div className="bg-gray-50 rounded-2xl p-6">
           <h2 className="text-lg font-bold text-gray-900 mb-4">📊 Related Email Marketing Comparisons</h2>

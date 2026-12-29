@@ -205,6 +205,14 @@ export default function GetResponseVsAWeberPage() {
       </section>
 
       {/* Disclosure */}
+      <section className="my-10 bg-blue-50 border border-blue-200 rounded-2xl p-6">
+        <h3 className="text-base font-bold text-blue-900 mb-2">💡 Also Consider: Moosend</h3>
+        <p className="text-sm text-gray-700">
+          Want a modern alternative to both? <a href="https://trymoo.moosend.com/s5dh9ru6e5ti" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">Moosend</a> offers
+          automation and ecommerce workflows from $9/month with a cleaner interface than either GetResponse or AWeber.
+        </p>
+      </section>
+
       <ArticleExtras url="https://www.headtoheadtools.com/email-marketing/getresponse-vs-aweber" title="GetResponse vs AWeber" />
       <div className="border-t border-gray-100 py-6 mb-10">
         <p className="text-xs text-gray-400 leading-relaxed">
