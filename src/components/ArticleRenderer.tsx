@@ -316,12 +316,23 @@ export default function ArticleRenderer({ content }: { content: ArticleContent }
       {/* Disclosure */}
       <ArticleExtras url={url} title={content.shortTitle} locale={locale} />
       <div className="border-t border-gray-100 py-6 mb-10">
-        <p className="text-xs text-gray-400 leading-relaxed">
+        <p className="text-xs text-gray-400 leading-relaxed mb-2">
           <strong>Disclosure:</strong> {labels.disclosure}{" "}
           <Link href={`${prefix}/disclosure`} className="underline hover:text-gray-600">
             {labels.readDisclosure}
           </Link>
         </p>
+        {content.articleSlug === "freshbooks-vs-wave" && (
+          <p className="text-xs text-gray-400 leading-relaxed">
+            <strong>{locale === 'fr' ? 'Note de transparence :' : locale === 'es' ? 'Nota de transparencia:' : locale === 'pt' ? 'Nota de transparência:' : locale === 'de' ? 'Transparenzhinweis:' : 'Transparency notice:'}</strong>{" "}
+            <Link href="https://bill.toolcraftkit.com" className="underline hover:text-gray-600">BillKit</Link>
+            {locale === 'fr' ? ', un outil de facturation simple mentionné dans les vidéos Tool Face-Off, est développé par le propriétaire de HeadToHeadTools. Ce comparatif utilise la même méthodologie de notation que tous nos articles.' :
+             locale === 'es' ? ', una herramienta de facturación simple mencionada en los videos de Tool Face-Off, es desarrollada por el propietario de HeadToHeadTools. Esta comparativa usa la misma metodología de puntuación que todos nuestros artículos.' :
+             locale === 'pt' ? ', uma ferramenta de faturamento simples mencionada nos vídeos do Tool Face-Off, é desenvolvida pelo proprietário do HeadToHeadTools. Esta comparação usa a mesma metodologia de pontuação de todos os nossos artigos.' :
+             locale === 'de' ? ', ein einfaches Rechnungstool, das in Tool Face-Off-Videos erwähnt wird, wird vom Eigentümer von HeadToHeadTools entwickelt. Dieser Vergleich verwendet dieselbe Bewertungsmethodik wie alle unsere Artikel.' :
+             ', a simple invoicing tool mentioned in Tool Face-Off videos, is developed by the owner of HeadToHeadTools. This comparison uses the same scoring methodology as all our articles.'}
+          </p>
+        )}
       </div>
     </article>
   );
