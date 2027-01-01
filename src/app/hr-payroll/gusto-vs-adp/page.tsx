@@ -91,7 +91,7 @@ export default function GustoVsAdpPage() {
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-100">
-              <tr><td className="p-4 font-medium text-gray-900">Starting Price</td><td className="p-4 text-center text-green-700 font-medium">$40/mo + $6/person</td><td className="p-4 text-center">Quote-based (varies)</td></tr>
+              <tr><td className="p-4 font-medium text-gray-900">Starting Price</td><td className="p-4 text-center text-green-700 font-medium">$49/mo + $6/person</td><td className="p-4 text-center">Quote-based (varies)</td></tr>
               <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Payroll Processing</td><td className="p-4 text-center text-green-700 font-medium">Unlimited runs, auto-pilot</td><td className="p-4 text-center text-green-700 font-medium">Unlimited runs, flexible</td></tr>
               <tr><td className="p-4 font-medium text-gray-900">Tax Filing</td><td className="p-4 text-center text-green-700 font-medium">All 50 states, automatic</td><td className="p-4 text-center text-green-700 font-medium">All 50 states + international</td></tr>
               <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Benefits Admin</td><td className="p-4 text-center text-green-700 font-medium">Built-in brokerage</td><td className="p-4 text-center text-green-700 font-medium">Extensive, enterprise-grade</td></tr>
@@ -111,7 +111,7 @@ export default function GustoVsAdpPage() {
         <div>
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Pricing Breakdown</h2>
           <p className="text-gray-600 leading-relaxed mb-4">
-            Gusto is refreshingly transparent with pricing. The Simple plan costs $40/month base plus $6/person per month. The Plus plan at $80/month base plus $12/person adds PTO management, time tracking, and next-day direct deposit. The Premium plan offers custom pricing with dedicated support and compliance tools.
+            Gusto is refreshingly transparent with pricing. The Simple plan costs $49/month base plus $6/person per month. The Plus plan at $80/month base plus $12/person adds PTO management, time tracking, and next-day direct deposit. The Premium plan offers custom pricing with dedicated support and compliance tools.
           </p>
           <p className="text-gray-600 leading-relaxed mb-4">
             ADP does not publish pricing on their website, which is a common frustration. You need to contact sales for a quote. Generally, ADP Run (their small business product) starts around $59/month plus $4/employee, but pricing varies based on features, add-ons, and contract length.

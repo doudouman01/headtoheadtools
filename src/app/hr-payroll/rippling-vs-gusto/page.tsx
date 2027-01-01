@@ -86,7 +86,7 @@ export default function RipplingVsGustoPage() {
               </tr>
             </thead>
             <tbody className="divide-y divide-gray-100">
-              <tr><td className="p-4 font-medium text-gray-900">Starting Price</td><td className="p-4 text-center">$8/user/month (base)</td><td className="p-4 text-center">$46/month + $6/person</td></tr>
+              <tr><td className="p-4 font-medium text-gray-900">Starting Price</td><td className="p-4 text-center">$8/user/month (base)</td><td className="p-4 text-center">$49/month + $6/person</td></tr>
               <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Payroll</td><td className="p-4 text-center text-green-700 font-medium">US + global (150+ countries)</td><td className="p-4 text-center">US + limited international</td></tr>
               <tr><td className="p-4 font-medium text-gray-900">IT Management</td><td className="p-4 text-center text-green-700 font-medium">Device &amp; app management built-in</td><td className="p-4 text-center text-red-600">Not available</td></tr>
               <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Benefits Administration</td><td className="p-4 text-center text-green-700 font-medium">Broker + self-serve options</td><td className="p-4 text-center text-green-700 font-medium">Built-in brokerage</td></tr>
@@ -108,10 +108,10 @@ export default function RipplingVsGustoPage() {
             Rippling uses a modular pricing model starting at $8 per employee per month for the core platform, which includes an employee directory, onboarding workflows, and basic HR features. Payroll, benefits, time tracking, IT management, and other modules are priced separately — you build a custom bundle based on your needs. This flexibility means you only pay for what you use, but total costs can climb quickly as you add modules. A fully-loaded Rippling setup typically costs $20 to $35 per employee per month.
           </p>
           <p className="text-gray-600 leading-relaxed mb-4">
-            Gusto offers transparent pricing with the Simple plan at $46 per month plus $6 per person for basic payroll and onboarding. The Plus plan at $80 per month plus $12 per person adds PTO management, time tracking, and hiring tools. The Premium plan at custom pricing includes dedicated support, compliance alerts, and performance reviews. All plans include full-service payroll, tax filing, and direct deposit.
+            Gusto offers transparent pricing with the Simple plan at $49 per month plus $6 per person for basic payroll and onboarding. The Plus plan at $80 per month plus $12 per person adds PTO management, time tracking, and hiring tools. The Premium plan at custom pricing includes dedicated support, compliance alerts, and performance reviews. All plans include full-service payroll, tax filing, and direct deposit.
           </p>
           <p className="text-gray-600 leading-relaxed">
-            For a 10-person team, Gusto Simple costs $106 per month while Rippling with payroll might cost $150 to $200 per month depending on modules selected. Gusto is more affordable and predictable for small teams with straightforward needs. Rippling becomes more cost-effective as team size grows and the value of unified HR, IT, and finance management justifies the modular pricing.
+            For a 10-person team, Gusto Simple costs $109 per month while Rippling with payroll might cost $150 to $200 per month depending on modules selected. Gusto is more affordable and predictable for small teams with straightforward needs. Rippling becomes more cost-effective as team size grows and the value of unified HR, IT, and finance management justifies the modular pricing.
           </p>
         </div>
 

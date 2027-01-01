@@ -1154,7 +1154,7 @@ registerArticleContent({
     toolAHeader: "⏰ Pic-Time",
     toolBHeader: "📷 ShootProof",
     rows: [
-      { feature: "Preço inicial", toolA: "US$ 29/mes", toolB: "US$ 10/mes", winner: "b" },
+      { feature: "Preço inicial", toolA: "A partir de US$ 7/mes", toolB: "Gratuito (pago a partir de US$ 9,99/mes)", winner: "b" },
       { feature: "Design da galeria", toolA: "Moderno, cinematografico", toolB: "Limpo, funcional", winner: "a" },
       { feature: "Funcionalidades de IA", toolA: "Curadoria + slideshows com IA", toolB: "Nao disponível", winner: "a" },
       { feature: "Vendas de impressoes", toolA: "Loja integrada", toolB: "Integrações profundas com laboratorios", winner: "b" },
@@ -1168,8 +1168,8 @@ registerArticleContent({
   },
   sections: [
     { title: "Comparação de preços", paragraphs: [
-      "O Pic-Time comeca em US$ 29/mes para o plano Pro com armazenamento ilimitado, ate US$ 55/mes para o Advanced. Todos os planos incluem a loja online, slideshows e galerias mobile. Um plano gratuito permite 1 galeria para teste.",
-      "O ShootProof cobra por quantidade de fotos: US$ 10/mes para 100 fotos ate preços personalizados para alto volume. Cada plano inclui vendas de impressoes, downloads digitais, contratos e faturamento.",
+      "O Pic-Time comeca em US$ 7/mes para o plano Starter, com o plano Pro a US$ 22/mes oferecendo armazenamento ilimitado. Todos os planos pagos incluem a loja online, slideshows e galerias mobile. Um plano gratuito permite 1 galeria para teste.",
+      "O ShootProof oferece um plano gratuito com funcionalidades basicas. Planos pagos comecam em US$ 9,99/mes para 100 fotos ate preços personalizados para alto volume. Cada plano pago inclui vendas de impressoes, downloads digitais, contratos e faturamento.",
       "O Pic-Time e mais caro no nivel básico, mas inclui armazenamento ilimitado. O ShootProof e mais barato para comecar, mas os custos escalam com volume. Para fotografos gerenciando 20+ galerias, o armazenamento ilimitado do Pic-Time geralmente oferece melhor valor a longo prazo.",
     ] },
     { title: "Design da galeria e experiencia do cliente", paragraphs: [

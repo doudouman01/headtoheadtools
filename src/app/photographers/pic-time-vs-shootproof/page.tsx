@@ -47,7 +47,7 @@ export default function PicTimeVsShootProof() {
           <table className="w-full text-sm border-collapse">
             <thead><tr className="bg-gray-50"><th className="text-left p-4 font-semibold text-gray-700 border-b-2 border-gray-200">Feature</th><th className="text-center p-4 font-semibold border-b-2 border-gray-200">⏰ Pic-Time</th><th className="text-center p-4 font-semibold border-b-2 border-gray-200">📷 ShootProof</th></tr></thead>
             <tbody className="divide-y divide-gray-100">
-              <tr><td className="p-4 font-medium text-gray-900">Starting Price</td><td className="p-4 text-center">$29/month</td><td className="p-4 text-center text-green-700 font-medium">$10/month</td></tr>
+              <tr><td className="p-4 font-medium text-gray-900">Starting Price</td><td className="p-4 text-center">From $7/month</td><td className="p-4 text-center text-green-700 font-medium">Free (paid from $9.99/month)</td></tr>
               <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Gallery Design</td><td className="p-4 text-center text-green-700 font-medium">Modern, cinematic</td><td className="p-4 text-center">Clean, functional</td></tr>
               <tr><td className="p-4 font-medium text-gray-900">AI Features</td><td className="p-4 text-center text-green-700 font-medium">AI curation + slideshows</td><td className="p-4 text-center">Not available</td></tr>
               <tr className="bg-gray-50/50"><td className="p-4 font-medium text-gray-900">Print Sales</td><td className="p-4 text-center">Built-in store</td><td className="p-4 text-center text-green-700 font-medium">Deep lab integrations</td></tr>
@@ -63,9 +63,9 @@ export default function PicTimeVsShootProof() {
       <section className="my-10 space-y-10">
         <div>
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Pricing Breakdown</h2>
-          <p className="text-gray-600 leading-relaxed mb-4">Pic-Time starts at $29/month for the Pro plan with unlimited storage, up to $55/month for Advanced. All plans include the online store, slideshows, and mobile galleries. A free plan allows 1 gallery for testing.</p>
-          <p className="text-gray-600 leading-relaxed mb-4">ShootProof prices by photo count: $10/month for 100 photos up to custom pricing for high-volume users. Every paid plan includes print sales, digital downloads, contracts, and invoicing.</p>
-          <p className="text-gray-600 leading-relaxed">Pic-Time is pricier at the base level but includes unlimited storage. ShootProof is cheaper to start but costs scale with volume. For photographers managing 20+ galleries, Pic-Time&apos;s unlimited storage often provides better long-term value.</p>
+          <p className="text-gray-600 leading-relaxed mb-4">Pic-Time starts at $7/month for the Starter plan, with the Pro plan at $22/month offering unlimited storage. All paid plans include the online store, slideshows, and mobile galleries. A free plan allows 1 gallery for testing.</p>
+          <p className="text-gray-600 leading-relaxed mb-4">ShootProof offers a free plan with basic features. Paid plans start at $9.99/month for 100 photos up to custom pricing for high-volume users. Every paid plan includes print sales, digital downloads, contracts, and invoicing.</p>
+          <p className="text-gray-600 leading-relaxed">Both platforms offer free plans to get started. Pic-Time offers unlimited storage on paid plans, while ShootProof costs scale with photo volume. For photographers managing 20+ galleries, Pic-Time&apos;s unlimited storage often provides better long-term value.</p>
         </div>
         <div>
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Gallery Design &amp; Client Experience</h2>

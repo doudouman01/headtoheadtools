@@ -1301,7 +1301,7 @@ registerArticleContent({
   comparisonTable: {
     toolAHeader: "⏰ Pic-Time", toolBHeader: "📷 ShootProof",
     rows: [
-      { feature: "Precio inicial", toolA: "$29/mes", toolB: "$10/mes", winner: "b" },
+      { feature: "Precio inicial", toolA: "Desde $7/mes", toolB: "Gratis (de pago desde $9.99/mes)", winner: "b" },
       { feature: "Diseño de galerias", toolA: "Premium, cinematografico", toolB: "Limpio, funcional", winner: "a" },
       { feature: "Venta de impresiones", toolA: "Tienda integrada", toolB: "Excelente, enfocado en ventas", winner: "b" },
       { feature: "E-commerce", toolA: "Avanzado con marca personalizada", toolB: "Bueno, enfocado en impresiones", winner: "a" },
@@ -1324,7 +1324,7 @@ registerArticleContent({
     ]},
     { title: "Precios y Almacenamiento", paragraphs: [
       "ShootProof es significativamente más accesible con planes desde $10/mes. Los planes se basan en la cantidad de fotos almacenadas, lo que permite a fotografos con menor volumen mantener costos bajos.",
-      "Pic-Time empieza en $29/mes pero ofrece almacenamiento ilimitado en sus planes de pago, lo cual es una ventaja importante para fotografos de bodas que manejan grandes volumenes de imagenes por evento. A largo plazo, el almacenamiento ilimitado puede justificar el precio más alto.",
+      "Pic-Time empieza en $7/mes (Starter) con el plan Pro a $22/mes que ofrece almacenamiento ilimitado, lo cual es una ventaja importante para fotografos de bodas que manejan grandes volumenes de imagenes por evento. A largo plazo, el almacenamiento ilimitado puede justificar el precio más alto.",
     ]},
   ],
   who: {
@@ -1656,7 +1656,7 @@ registerArticleContent({
     ]},
     { title: "Precios y Accesibilidad", paragraphs: [
       "CloudSpot es significativamente más accesible con un plan gratuito generoso y planes de pago desde $10/mes. Para fotografos que estan empezando o tienen presupuesto limitado, ofrece una entrada profesional al mundo de las galerias en línea.",
-      "Pic-Time empieza en $29/mes para su plan de pago con almacenamiento ilimitado. Es una inversion mayor pero el retorno viene en forma de impresiones más vendidas y clientes más impresionados que recomiendan tu trabajo.",
+      "Pic-Time empieza en $7/mes (Starter), con el plan Pro a $22/mes que incluye almacenamiento ilimitado. Es una inversion mayor pero el retorno viene en forma de impresiones más vendidas y clientes más impresionados que recomiendan tu trabajo.",
     ]},
     { title: "E-commerce y Ventas", paragraphs: [
       "Pic-Time tiene e-commerce claramente superior con una tienda personalizable, integración con laboratorios de impresion y una experiencia de compra elegante que incentiva a los clientes a comprar más. CloudSpot ofrece funciones de e-commerce basicas que cubren lo necesario pero sin la sofisticacion de Pic-Time.",
@@ -1899,7 +1899,7 @@ registerArticleContent({
     { question: "¿Puedo usar Pixellu Galleries como mi única plataforma de galerias?", answer: "Si, si tus necesidades de galeria son basicas. Pixellu Galleries ofrece entrega funcional, pero si quieres e-commerce avanzado o galerias cinematograficas, Pic-Time o ShootProof son opciones superiores." },
     { question: "¿SmartAlbums funciona con mi laboratorio de albumes?", answer: "Probablemente si. Pixellu SmartAlbums se integra con la mayoria de los laboratorios de albumes del mundo. Verifica la compatibilidad específica en su sitio web antes de suscribirte." },
     { question: "¿Puedo usar Pic-Time para mostrar pruebas de album?", answer: "Pic-Time tiene herramientas basicas de selección de favoritos que pueden usarse para pruebas de album, pero no reemplaza el flujo de trabajo de revisión de album que ofrecen herramientas especializadas." },
-    { question: "¿Cual es el costo total si uso ambos?", answer: "Pixellu desde $9.99/mes + Pic-Time desde $29/mes = aproximadamente $39/mes como minimo. Para fotografos de bodas que venden albumes e impresiones, esta inversion combinada se justifica rapidamente." },
+    { question: "¿Cual es el costo total si uso ambos?", answer: "Pixellu desde $9.99/mes + Pic-Time desde $7/mes = aproximadamente $17/mes como minimo. Para fotografos de bodas que venden albumes e impresiones, esta inversion combinada se justifica rapidamente." },
   ],
 });
 
@@ -2836,7 +2836,7 @@ registerArticleContent({
   comparisonTable: {
     toolAHeader: "🟩 Gusto", toolBHeader: "🔵 ADP",
     rows: [
-      { feature: "Precio inicial", toolA: "$40/mes + $6/persona", toolB: "Basado en cotizacion (varia)", winner: "a" },
+      { feature: "Precio inicial", toolA: "$49/mes + $6/persona", toolB: "Basado en cotizacion (varia)", winner: "a" },
       { feature: "Procesamiento de nomina", toolA: "Ejecuciones ilimitadas, auto-pilot", toolB: "Ejecuciones ilimitadas, flexible", winner: "tie" },
       { feature: "Declaracion de impuestos", toolA: "50 estados, automática", toolB: "50 estados + internacional", winner: "b" },
       { feature: "Admin de beneficios", toolA: "Correduria integrada", toolB: "Extensa, nivel empresarial", winner: "b" },
@@ -2850,7 +2850,7 @@ registerArticleContent({
   },
   sections: [
     { title: "Desglose de Precios", paragraphs: [
-      "Gusto es refrescantemente transparente con precios. El plan Simple cuesta $40/mes base más $6/persona por mes. Plus a $80/mes base más $12/persona añade gestión de PTO, seguimiento de tiempo y depósito directo al dia siguiente.",
+      "Gusto es refrescantemente transparente con precios. El plan Simple cuesta $49/mes base más $6/persona por mes. Plus a $80/mes base más $12/persona añade gestión de PTO, seguimiento de tiempo y depósito directo al dia siguiente.",
       "ADP no publica precios en su sitio web. Generalmente, ADP Run (su producto para pequeños negocios) comienza alrededor de $59/mes más $4/empleado, pero los precios varian según funciones, complementos y duracion del contrato.",
       "Para una empresa de 10 personas, Gusto Simple cuesta aproximadamente $100/mes. ADP tipicamente cotiza en el mismo rango pero puede requerir contrato anual con penalizaciones por terminacion anticipada.",
     ]},
@@ -4926,7 +4926,7 @@ registerArticleContent({
   comparisonTable: {
     toolAHeader: "⚡ Rippling", toolBHeader: "🌱 Gusto",
     rows: [
-      { feature: "Precio inicial", toolA: "Desde $8/usuario/mes (cotizacion)", toolB: "$46/mes + $6/persona/mes", winner: "b" },
+      { feature: "Precio inicial", toolA: "Desde $8/usuario/mes (cotizacion)", toolB: "$49/mes + $6/persona/mes", winner: "b" },
       { feature: "Nomina", toolA: "Global (incluye contratistas intl.)", toolB: "EE.UU. multi-estado", winner: "a" },
       { feature: "Gestión de TI", toolA: "Dispositivos, apps, accesos", toolB: "No disponible", winner: "a" },
       { feature: "Admin de beneficios", toolA: "Integrada, flexible", toolB: "Correduria integrada, excelente", winner: "b" },
@@ -4939,7 +4939,7 @@ registerArticleContent({
     ],
   },
   sections: [
-    { title: "Desglose de Precios", paragraphs: ["Rippling comienza desde $8 por usuario por mes como precio base, pero cada modulo (nomina, beneficios, TI, gastos) tiene costo adicional. El precio real tipico es $15-$30 por usuario por mes dependiendo de los modulos seleccionados. No publica precios exactos.", "Gusto Simple cuesta $46 por mes más $6 por persona por mes. Plus a $80 por mes más $12 por persona agrega onboarding avanzado y seguimiento de tiempo. Premium tiene precios personalizados con soporte dedicado y cumplimiento avanzado.", "Gusto es más predecible en costos con precios publicados. Rippling puede ser más económico o más caro dependiendo de los modulos que necesites. Para equipos que solo necesitan nomina, Gusto es tipicamente más asequible."]},
+    { title: "Desglose de Precios", paragraphs: ["Rippling comienza desde $8 por usuario por mes como precio base, pero cada modulo (nomina, beneficios, TI, gastos) tiene costo adicional. El precio real tipico es $15-$30 por usuario por mes dependiendo de los modulos seleccionados. No publica precios exactos.", "Gusto Simple cuesta $49 por mes más $6 por persona por mes. Plus a $80 por mes más $12 por persona agrega onboarding avanzado y seguimiento de tiempo. Premium tiene precios personalizados con soporte dedicado y cumplimiento avanzado.", "Gusto es más predecible en costos con precios publicados. Rippling puede ser más económico o más caro dependiendo de los modulos que necesites. Para equipos que solo necesitan nomina, Gusto es tipicamente más asequible."]},
     { title: "Plataforma y Funciones", paragraphs: ["Rippling es único en combinar RH, TI y finanzas en una sola plataforma. Cuando contratas a un empleado, puedes configurar su nomina, enviar su laptop, configurar sus cuentas de software y crear sus accesos, todo desde un solo flujo. Cuando alguien se va, Rippling desactiva todo automaticamente.", "Gusto se enfoca en hacer la nomina increiblemente fácil. La interfaz es intuitiva, el procesamiento es automático, y los empleados tienen una experiencia de autoservicio excelente. La correduria de beneficios integrada de Gusto es una de las mejores para pequeñas empresas, ofreciendo planes de salud competitivos."]},
     { title: "Facilidad de Uso", paragraphs: ["Gusto fue disenado para ser usado por duenos de negocio y gerentes que no son profesionales de RH. La interfaz es limpia, los procesos son guiados, y el soporte es excelente. Para una empresa de 10 personas sin departamento de RH, Gusto es la opción más accesible.", "Rippling tiene una interfaz moderna pero más compleja debido a su amplitud de funciones. La configuración inicial de modulos puede requerir más tiempo. Sin embargo, la automatización a largo plazo ahorra tiempo significativo en empresas en crecimiento."]},
   ],
@@ -6612,7 +6612,7 @@ registerArticleContent({
     toolB: { icon: "⚡", toolName: "Rippling", reasons: ["Quieres RRHH, TI y finanzas en una sola plataforma", "Necesitas automatización avanzada de flujos de trabajo", "Gestionas equipos internacionales con nomina global", "Quieres administrar dispositivos y apps de empleados"] },
   },
   comparisonTable: { toolAHeader: "💰 Gusto", toolBHeader: "⚡ Rippling", rows: [
-    { feature: "Precio inicial", toolA: "Desde $40/mes + $6/persona", toolB: "Desde $8/persona/mes", winner: "b" },
+    { feature: "Precio inicial", toolA: "Desde $49/mes + $6/persona", toolB: "Desde $8/persona/mes", winner: "b" },
     { feature: "Nomina EE.UU.", toolA: "Excelente (automática)", toolB: "Excelente", winner: "tie" },
     { feature: "Nomina internacional", toolA: "Via contratistas", toolB: "150+ paises", winner: "b" },
     { feature: "Beneficios", toolA: "Seguros, 401k, HSA", toolB: "Seguros, 401k (corredor)", winner: "a" },
@@ -6624,7 +6624,7 @@ registerArticleContent({
     { feature: "Ideal para", toolA: "Pymes en EE.UU.", toolB: "Empresas tech y globales", winner: "tie" },
   ]},
   sections: [
-    { title: "Comparación de precios", paragraphs: ["Gusto ofrece el plan Simple a $40/mes más $6/persona con nomina automática, onboarding y beneficios basicos. Plus a $60/mes más $9/persona agrega seguimiento de tiempo, PTO y permisos. Premium tiene precios personalizados con soporte dedicado y cumplimiento avanzado.", "Rippling comienza desde $8/persona/mes como plataforma base, con modulos adicionales para nomina, beneficios, TI, gastos y más. El costo total depende de los modulos seleccionados. Nomina completa tipicamente cuesta $15-25/persona/mes.", "ADP es el gigante de la industria con precios personalizados (tipicamente $60+/mes base más $4-10/empleado). Paychex es la alternativa más establecida. BambooHR se enfoca en RRHH (no nomina) desde $6.19/persona/mes. Deel lidera en contratacion internacional desde $49/contratista/mes."] },
+    { title: "Comparación de precios", paragraphs: ["Gusto ofrece el plan Simple a $49/mes más $6/persona con nomina automática, onboarding y beneficios basicos. Plus a $60/mes más $9/persona agrega seguimiento de tiempo, PTO y permisos. Premium tiene precios personalizados con soporte dedicado y cumplimiento avanzado.", "Rippling comienza desde $8/persona/mes como plataforma base, con modulos adicionales para nomina, beneficios, TI, gastos y más. El costo total depende de los modulos seleccionados. Nomina completa tipicamente cuesta $15-25/persona/mes.", "ADP es el gigante de la industria con precios personalizados (tipicamente $60+/mes base más $4-10/empleado). Paychex es la alternativa más establecida. BambooHR se enfoca en RRHH (no nomina) desde $6.19/persona/mes. Deel lidera en contratacion internacional desde $49/contratista/mes."] },
     { title: "Nomina y cumplimiento", paragraphs: ["Gusto automatiza completamente la nomina en EE.UU.: calcula impuestos federales, estatales y locales, deposita pagos directamente, genera W-2 y 1099, y declara impuestos automaticamente. Es el gold standard de nomina para pymes estadounidenses.", "Rippling combina nomina con gestión de TI de forma única: cuando un empleado es contratado, automaticamente se configura su nomina, se le asignan dispositivos, se activan cuentas de apps (Google Workspace, Slack, etc.) y se completa el onboarding. Para equipos globales, procesa nomina en 150+ paises.", "ADP ofrece la mayor experiencia y fiabilidad en procesamiento de nomina con soporte para empresas de cualquier tamaño. Su cumplimiento normativo es el más robusto del mercado pero con una interfaz menos moderna."] },
     { title: "RRHH y gestión de personas", paragraphs: ["BambooHR es la mejor plataforma de RRHH puro (sin nomina integrada) con una interfaz excepcional para gestión de personal, rendimiento, encuestas de empleados, ATS y flujos de aprobacion. Es ideal si ya tienes nomina resuelta.", "Para equipos internacionales, Deel lidera con contratacion de contratistas y empleados en 150+ paises, cumplimiento legal local y gestión de pagos internacionales. Paylocity es una opción premium para empresas medianas con analytics avanzados de personal."] },
   ],

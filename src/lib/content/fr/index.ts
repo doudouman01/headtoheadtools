@@ -1158,7 +1158,7 @@ registerArticleContent({
     toolAHeader: "⏰ Pic-Time",
     toolBHeader: "📷 ShootProof",
     rows: [
-      { feature: "Prix de depart", toolA: "29 $/mois", toolB: "10 $/mois", winner: "b" },
+      { feature: "Prix de depart", toolA: "A partir de 7 $/mois", toolB: "Gratuit (payant des 9,99 $/mois)", winner: "b" },
       { feature: "Design des galeries", toolA: "Moderne, cinematique", toolB: "Propre, fonctionnel", winner: "a" },
       { feature: "Fonctionnalités IA", toolA: "Curation IA + diaporamas", toolB: "Non disponible", winner: "a" },
       { feature: "Vente de tirages", toolA: "Boutique intégrée", toolB: "Intégrations labo approfondies", winner: "b" },
@@ -1176,8 +1176,8 @@ registerArticleContent({
       "Les galeries ShootProof sont propres et professionnelles mais privilegient la fonctionnalité a l'esthetique. L'accent est mis sur la facilité de navigation, la sélection de favoris et l'achat. Si la livraison de galerie est un point de contact clé de votre marque, Pic-Time a un avantage net.",
     ] },
     { title: "Comparaison des tarifs", paragraphs: [
-      "Pic-Time demarre a 29 $/mois pour le forfait Pro avec stockage illimité, jusqu'a 55 $/mois pour Advanced. Tous les forfaits incluent la boutique en ligne, les diaporamas et les galeries mobiles. Un forfait gratuit permet de tester avec 1 galerie.",
-      "ShootProof tarifie par nombre de photos : 10 $/mois pour 100 photos jusqu'a des tarifs personnalisés pour les gros volumes. Chaque forfait payant inclut la vente de tirages, les téléchargements numériques, les contrats et la facturation. ShootProof est moins cher au depart mais le cout évolué avec le volume.",
+      "Pic-Time demarre a 7 $/mois pour le forfait Starter, et 22 $/mois pour le forfait Pro avec stockage illimité. Tous les forfaits payants incluent la boutique en ligne, les diaporamas et les galeries mobiles. Un forfait gratuit permet de tester avec 1 galerie.",
+      "ShootProof propose un forfait gratuit avec les fonctionnalités de base. Les forfaits payants demarrent a 9,99 $/mois pour 100 photos jusqu'a des tarifs personnalisés pour les gros volumes. Chaque forfait payant inclut la vente de tirages, les téléchargements numériques, les contrats et la facturation.",
     ] },
     { title: "Vente de tirages et e-commerce", paragraphs: [
       "ShootProof est conçu pour la vente. Ses intégrations labo sont profondes, les grilles tarifaires sont flexibles et le système de commande en libre-service est optimisé pour maximiser les ventes. Pour les photographes dont les tirages representent 20 % ou plus de leurs revenus, ShootProof est la plateforme la plus performante.",
@@ -1573,7 +1573,7 @@ registerArticleContent({
     ] },
     { title: "Tarification et rapport qualité-prix", paragraphs: [
       "CloudSpot est l'option la plus abordable avec un forfait gratuit de 3 Go et des forfaits payants a partir de 10 $/mois. C'est idéal pour les photographes a temps partiel ou debutants qui veulent une solution de livraison sans investissement important.",
-      "Pic-Time est plus cher a 29 $/mois mais inclut stockage illimité, boutique complete, diaporamas IA et les plus belles galeries du marché. Pour les photographes professionnels a temps plein, l'investissement se rentabilise par la qualité de l'expérience client et les ventes supplémentaires.",
+      "Pic-Time demarre a 7 $/mois et inclut stockage illimité des le forfait Pro (22 $/mois), boutique complete, diaporamas IA et les plus belles galeries du marché. Pour les photographes professionnels a temps plein, l'investissement se rentabilise par la qualité de l'expérience client et les ventes supplémentaires.",
     ] },
   ],
   who: {
@@ -1583,7 +1583,7 @@ registerArticleContent({
   finalVerdict: { text: "CloudSpot est le choix abordable et sans chichis pour la livraison de galeries. Pic-Time est l'investissement premium pour les photographes dont l'expérience client et la vente sont des priorités.", recommendation: "Debutez avec CloudSpot, passez a Pic-Time quand la qualité de vos galeries devient un avantage concurrentiel." },
   faq: [
     { question: "CloudSpot permet-il de vendre des tirages ?", answer: "Oui, mais les fonctionnalités e-commerce sont plus basiques que celles de Pic-Time. Pour des revenus significatifs de vente de tirages, Pic-Time est mieux adapte." },
-    { question: "Le stockage Pic-Time est-il vraiment illimité ?", answer: "Oui, sur tous les forfaits payants a partir de 29 $/mois. C'est un avantage énorme pour les photographes gérant 20+ galeries." },
+    { question: "Le stockage Pic-Time est-il vraiment illimité ?", answer: "Oui, sur les forfaits Pro et supérieurs a partir de 22 $/mois. C'est un avantage énorme pour les photographes gérant 20+ galeries." },
     { question: "Les deux sont-ils faciles a utiliser ?", answer: "Oui. CloudSpot est plus simple car il a moins de fonctionnalités. Pic-Time a plus d'options mais reste intuitif — la plupart des photographes sont a l'aise en une journee." },
     { question: "Lequel choisir pour un photographe debutant ?", answer: "CloudSpot avec son forfait gratuit de 3 Go. C'est le moyen le plus abordable de livrer des galeries professionnelles a vos premiers clients." },
   ],
@@ -2730,7 +2730,7 @@ registerArticleContent({
   comparisonTable: {
     toolAHeader: "🟩 Gusto", toolBHeader: "🔵 ADP",
     rows: [
-      { feature: "Prix de depart", toolA: "40 $/mois + 6 $/personne", toolB: "Sur devis (variable)", winner: "a" },
+      { feature: "Prix de depart", toolA: "49 $/mois + 6 $/personne", toolB: "Sur devis (variable)", winner: "a" },
       { feature: "Traitement de la paie", toolA: "Illimité, autopilot", toolB: "Illimité, flexible", winner: "tie" },
       { feature: "Déclarations fiscales", toolA: "50 états, automatique", toolB: "50 états + international", winner: "b" },
       { feature: "Avantages sociaux", toolA: "Courtage intégré", toolB: "Extensifs, niveau entreprise", winner: "tie" },
@@ -2744,7 +2744,7 @@ registerArticleContent({
   },
   sections: [
     { title: "Tarification et modèle economique", paragraphs: [
-      "Gusto est d'une transparence rafraichissante. Le forfait Simple coûte 40 $/mois + 6 $/personne. Le Plus a 80 $/mois + 12 $/personne ajoute la gestion des conges, le suivi du temps et les virements le jour suivant.",
+      "Gusto est d'une transparence rafraichissante. Le forfait Simple coûte 49 $/mois + 6 $/personne. Le Plus a 80 $/mois + 12 $/personne ajoute la gestion des conges, le suivi du temps et les virements le jour suivant.",
       "ADP ne publie pas ses prix — il faut contacter les ventes. ADP Run (PME) commence généralement autour de 59 $/mois + 4 $/employé, mais varie selon les fonctionnalités et la duree du contrat. Pour une équipe de 10, Gusto Simple coûte environ 100 $/mois.",
     ] },
     { title: "Paie et déclarations fiscales", paragraphs: [
@@ -4712,7 +4712,7 @@ registerArticleContent({
   comparisonTable: {
     toolAHeader: "⚙️ Rippling", toolBHeader: "💚 Gusto",
     rows: [
-      { feature: "Prix de depart", toolA: "8 $/employé/mois (base)", toolB: "40 $/mois + 6 $/employé/mois", winner: "b" },
+      { feature: "Prix de depart", toolA: "8 $/employé/mois (base)", toolB: "49 $/mois + 6 $/employé/mois", winner: "b" },
       { feature: "Paie", toolA: "Complete, multi-états", toolB: "Complete, automatique", winner: "tie" },
       { feature: "Gestion IT", toolA: "Appareils, apps, MDM intégrés", toolB: "Non disponible", winner: "a" },
       { feature: "Paie internationale", toolA: "Paie dans 185+ pays", toolB: "Via partenariats (limite)", winner: "a" },
@@ -4727,7 +4727,7 @@ registerArticleContent({
   sections: [
     { title: "Comparaison des prix", paragraphs: [
       "Rippling demarre a 8 $ par employé par mois pour la plateforme de base (Unity). Les modules supplémentaires (paie, avantages, IT, finance) sont tarifes séparément et les prix ne sont pas publies — il faut demander un devis. Le cout total peut rapidement dépasser 20-30 $ par employé par mois.",
-      "Gusto propose trois forfaits. Simple a 40 $ par mois plus 6 $ par employé. Plus a 80 $ par mois plus 12 $ par employé ajoute le suivi du temps et les avantages. Premium est sur devis avec des fonctionnalités RH avancées.",
+      "Gusto propose trois forfaits. Simple a 49 $ par mois plus 6 $ par employé. Plus a 80 $ par mois plus 12 $ par employé ajoute le suivi du temps et les avantages. Premium est sur devis avec des fonctionnalités RH avancées.",
     ] },
     { title: "Paie et avantages", paragraphs: [
       "Les deux plateformes offrent une paie complete et automatique avec le calcul des taxes, les déclarations fiscales et les dépôts directs. Gusto est repute pour la simplicité de son expérience de paie — exécuter la paie prend litteralement quelques clics.",
@@ -7194,7 +7194,7 @@ registerArticleContent({
   },
   finalVerdict: { text: "Gusto est le meilleur choix global pour les PME avec sa paie simple et ses avantages intégrés. Rippling est le plus innovant avec RH + IT + paie. Deel est le champion de l'international.", recommendation: "Choisissez Gusto pour les PME americaines, Rippling pour une plateforme tout-en-un tech, ou Deel si votre équipe est internationale." },
   faq: [
-    { question: "Combien coûte un logiciel de paie ?", answer: "De 40 $/mois + 6 $/employé (Gusto) a plusieurs centaines de dollars (ADP Enterprise). Rippling demarre a 8 $/mois par employé. Deel facture 49 $/mois par contractant ou 599 $/mois par employé international." },
+    { question: "Combien coûte un logiciel de paie ?", answer: "De 49 $/mois + 6 $/employé (Gusto) a plusieurs centaines de dollars (ADP Enterprise). Rippling demarre a 8 $/mois par employé. Deel facture 49 $/mois par contractant ou 599 $/mois par employé international." },
     { question: "Gusto ou ADP, lequel choisir ?", answer: "Gusto est plus simple et abordable pour les PME de moins de 100 employés. ADP est meilleur pour les entreprises en croissance qui ont besoin de scalabilité et de solutions sur mesure." },
     { question: "Peut-on gérer la paie internationale ?", answer: "Deel est le meilleur pour la paie internationale dans 150+ pays. Rippling propose aussi la paie globale. Gusto et ADP se concentrent principalement sur les États-Unis." },
     { question: "BambooHR inclut-il la paie ?", answer: "BambooHR propose la paie en tant qu'add-on mais c'est avant tout un outil de gestion RH (onboarding, conges, évaluations). Pour la paie comme fonction principale, Gusto ou Rippling sont meilleurs." },
