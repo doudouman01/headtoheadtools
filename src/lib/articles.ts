@@ -2196,6 +2196,35 @@ export const sectorArticles: SectorArticles = {
       },
     },
     {
+      slug: "freshbooks-vs-wave",
+      title: "FreshBooks vs Wave (2027): Best Invoicing for Freelancers?",
+      excerpt:
+        "FreshBooks premium invoicing vs Wave free accounting — pricing, features, ease of use, and scalability compared for freelancers.",
+      type: "comparison",
+      translations: {
+        fr: {
+          title: "FreshBooks vs Wave (2027) : Meilleur Outil de Facturation pour Freelances ?",
+          excerpt:
+            "FreshBooks facturation premium vs Wave comptabilité gratuite — tarifs, fonctionnalités et facilité d'utilisation comparés.",
+        },
+        es: {
+          title: "FreshBooks vs Wave (2027): ¿Mejor Facturación para Freelancers?",
+          excerpt:
+            "FreshBooks facturación premium vs Wave contabilidad gratuita — precios, funciones y facilidad de uso comparados.",
+        },
+        pt: {
+          title: "FreshBooks vs Wave (2027): Melhor Faturamento para Freelancers?",
+          excerpt:
+            "FreshBooks faturamento premium vs Wave contabilidade gratuita — preços, recursos e facilidade de uso comparados.",
+        },
+        de: {
+          title: "FreshBooks vs Wave (2027): Beste Rechnungssoftware für Freelancer?",
+          excerpt:
+            "FreshBooks Premium-Rechnungen vs Wave kostenlose Buchhaltung — Preise, Funktionen und Bedienbarkeit verglichen.",
+        },
+      },
+    },
+    {
       slug: "wave-vs-zoho-books",
       title: "Wave vs Zoho Books (2026): Free vs Affordable Accounting",
       excerpt:
